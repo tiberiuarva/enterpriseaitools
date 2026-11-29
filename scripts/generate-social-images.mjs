@@ -33,10 +33,14 @@ const color = {
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
 
+function codePoint(match, value) {
+  return Number.isInteger(value) && value >= 0 && value <= 0x10ffff ? String.fromCodePoint(value) : match;
+}
+
 function decode(text) {
   return text
-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(Number.parseInt(hex, 16)))
-    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)))
+    .replace(/&#x([0-9a-f]+);/gi, (match, hex) => codePoint(match, Number.parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (match, dec) => codePoint(match, Number(dec)))
     .replace(/&([a-z]+);/gi, (match, name) => ENTITIES[name.toLowerCase()] ?? match);
 }
 
@@ -44,10 +48,28 @@ function plain(html) {
   return decode(html.replace(/<[^>]*>/g, "")).replace(/\s+/g, " ").trim();
 }
 
+// Attributes of one start tag, by name, whatever order React emitted them in.
+function attributes(tag) {
+  const found = new Map();
+  for (const [, name, value] of tag.matchAll(/\s([a-z][a-z0-9:-]*)="([^"]*)"/gi)) found.set(name.toLowerCase(), decode(value));
+  return found;
+}
+
 function meta(html, attr, key) {
-  const tag = html.match(new RegExp(`<meta[^>]*${attr}="${key}"[^>]*>`, "i"))?.[0];
-  const content = tag?.match(/content="([^"]*)"/i)?.[1];
-  return content === undefined ? undefined : decode(content);
+  for (const [tag] of html.matchAll(/<meta\s[^>]*>/gi)) {
+    const attrs = attributes(tag);
+    if (attrs.get(attr) === key) return attrs.get("content");
+  }
+  return undefined;
+}
+
+function stats(html, route) {
+  return [...html.matchAll(/<[a-z][^>]*\sdata-og-value="[^>]*>/gi)].map(([tag]) => {
+    const attrs = attributes(tag);
+    const label = attrs.get("data-og-label");
+    if (!label) throw new Error(`${route}: data-og-value without data-og-label in ${tag}`);
+    return { value: attrs.get("data-og-value") ?? "", label };
+  });
 }
 
 async function* htmlFiles(dir) {
@@ -66,16 +88,12 @@ function routeOf(file) {
 function readPage(file, html) {
   const route = routeOf(file);
   const headline = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
-  const stats = [...html.matchAll(/data-og-value="([^"]*)"[^>]*data-og-label="([^"]*)"/g)].map(([, value, label]) => ({
-    value: decode(value),
-    label: decode(label),
-  }));
   return {
     route,
     title: headline ? plain(headline) : meta(html, "property", "og:title"),
     description: meta(html, "property", "og:description") ?? meta(html, "name", "description") ?? "",
     image: meta(html, "property", "og:image"),
-    stats: stats.slice(0, 3),
+    stats: stats(html, route).slice(0, 3),
   };
 }
 

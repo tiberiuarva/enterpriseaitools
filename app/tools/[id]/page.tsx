@@ -16,6 +16,7 @@ import { comparisonPairs } from "@/lib/comparisons";
 import { lastUpdated, snapshotDiffEvents, tools, updates } from "@/lib/data";
 import { FRESHNESS_THRESHOLD_DAYS, getFreshnessStatus } from "@/lib/freshness";
 import { buildMetadata, siteUrl } from "@/lib/metadata";
+import { socialImagePath } from "@/lib/social-card";
 import { withBasePath } from "@/lib/site";
 import { formatToolTypeLabel, toolTypeTintStyles } from "@/lib/tool-type";
 import type { ToolCategory } from "@/lib/types";
@@ -93,7 +94,7 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
       authorName: CURATOR_NAME,
       datePublished: tool.publishedAt ?? SITE_LAUNCH_DATE,
       dateModified: tool.governance.reviewedAt,
-      imageUrl: `${siteUrl}/social-preview.png`,
+      imageUrl: `${siteUrl}${socialImagePath(`/tools/${tool.id}/`)}`,
     }),
   ];
 
