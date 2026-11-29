@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SOCIAL_IMAGE_SIZE, socialImagePath } from "./social-card.ts";
 
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.enterpriseai.tools";
 const siteUrl = rawSiteUrl.endsWith("/") ? rawSiteUrl.slice(0, -1) : rawSiteUrl;
@@ -9,7 +10,6 @@ const defaultTitle = "enterpriseai.tools";
 const primaryAtomFeedPath = "/updates.xml";
 const defaultDescription =
   "Enterprise AI tooling landscape tracker comparing cloud vendor services with open source and commercial alternatives.";
-const defaultSocialImage = "/social-preview.png";
 
 /**
  * Human-readable label for an Atom feed path, used as the `title` on the
@@ -58,6 +58,7 @@ export function buildMetadata({
   const normalizedPath = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`;
   const canonicalUrl = new URL(normalizedPath, `${siteUrl}/`).toString();
   const pageTitle = title ?? defaultTitle;
+  const socialImage = socialImagePath(normalizedPath);
 
   return {
     title: pageTitle,
@@ -75,20 +76,13 @@ export function buildMetadata({
       description,
       siteName: defaultTitle,
       locale: "en_US",
-      images: [
-        {
-          url: defaultSocialImage,
-          width: 1200,
-          height: 630,
-          alt: "enterpriseai.tools social preview",
-        },
-      ],
+      images: [{ url: socialImage, ...SOCIAL_IMAGE_SIZE, alt: `${pageTitle} on enterpriseai.tools` }],
     },
     twitter: {
       card: "summary_large_image",
       title: pageTitle,
       description,
-      images: [defaultSocialImage],
+      images: [socialImage],
     },
   };
 }

@@ -72,7 +72,8 @@ export function StackHero({ overview, stats, sourcesCount }: { overview: VendorO
 
       <ul className="vo-lens-row -mx-1 flex min-w-0 gap-x-5 overflow-x-auto px-1 pb-1 max-lg:order-3 lg:col-start-1 lg:row-start-2 lg:grid lg:grid-cols-3 lg:gap-y-5 lg:overflow-visible">
         {stats.map((stat) => (
-          <li key={stat.label} className="shrink-0">
+          // data-og-* feeds the page's link-preview card (scripts/generate-social-images.mjs).
+          <li key={stat.label} className="shrink-0" data-og-value={stat.value} data-og-label={stat.label}>
             <a href={stat.href} className="group flex min-w-0 flex-col rounded-lg">
               <span className="text-[2rem] font-semibold leading-none tracking-tight text-[var(--color-text-primary)] transition group-hover:text-[var(--color-accent)]">
                 <span aria-hidden="true" className="vo-count" style={{ "--to": stat.value } as CSSProperties} />
