@@ -30,7 +30,7 @@ subagent before touching code.
 ## After any change under `app/`
 
 1. `npm run build` — must succeed and emit `.html` in `out/` for every route.
-2. `npm run check-static-export-image-paths` (runs as the post-build step) —
+2. `npm run check-static-export-image-paths` (runs as the final build step) —
    catches paths that won't resolve under static hosting.
 3. `npm run check-seo-readiness` — catches missing canonical/title drift.
 4. If routes or hub metadata changed, spawn `seo-auditor`.
