@@ -67,4 +67,12 @@ describe("buildMetadata", () => {
   it("defaults to a website OpenGraph type without a modified time", () => {
     assert.equal(openGraphType(buildMetadata({ path: "/about" })), "website");
   });
+
+  it("points each page's link preview at its own card", () => {
+    const metadata = buildMetadata({ title: "Anthropic stack overview", path: "/stacks/anthropic" });
+    const openGraph: unknown = metadata.openGraph;
+    const images = openGraph && typeof openGraph === "object" && "images" in openGraph ? (openGraph as { images?: unknown }).images : undefined;
+    assert.deepEqual(images, [{ url: "/og/stacks/anthropic.png", width: 1200, height: 630, alt: "Anthropic stack overview on enterpriseai.tools" }]);
+    assert.deepEqual(metadata.twitter?.images, ["/og/stacks/anthropic.png"]);
+  });
 });
