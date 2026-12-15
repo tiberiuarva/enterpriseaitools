@@ -116,7 +116,7 @@ find a lint error is wasteful.
 | Updates data | `npm run check-updates-data` |
 | Vendor stack data | `npm run check-stack-data` |
 | Unit tests | `npm test` in CI (every `lib/*.test.ts`); `/ship-check` runs `npm run test:eu-ai-act` |
-| Build | `npm run build` (runs `generate-seo-artifacts`, `next build`, `check-static-export-image-paths`) |
+| Build | `npm run build` (runs `generate-seo-artifacts`, `next build`, `copy-swa-config`, `generate-social-images`, `check-static-export-image-paths`) |
 | Generated artifacts | `npm run check-generated-artifacts` |
 | Open-data artifacts | `npm run check-open-data` |
 | SEO readiness | `npm run check-seo-readiness` |
