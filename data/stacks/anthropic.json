@@ -3,7 +3,7 @@
   "name": "Anthropic",
   "title": "Anthropic stack overview",
   "description": "Everything Anthropic offers in one view: Claude models, apps, Claude Code and the Developer Platform, plus open standards, research, safety and programs.",
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-12-15",
   "primarySourceHosts": [
     "anthropic.com",
     "claude.com",
@@ -5152,7 +5152,7 @@
       "tier": "Sonnet",
       "generation": "Claude 4.5",
       "releasedAt": "2025-09-29",
-      "status": "deprecated",
+      "status": "retired",
       "retiresAt": "2026-11-30",
       "contextWindow": "200K",
       "maxOutput": "64K",
@@ -5163,9 +5163,9 @@
         "currency": "USD",
         "asOf": "2026-11-26"
       },
-      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "verifiedAt": "2026-11-26",
-      "sourceTitle": "Model deprecations"
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
+      "verifiedAt": "2026-12-15",
+      "sourceTitle": "Release notes"
     },
     {
       "id": "sonnet-4",
