@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-orchestration.xml</id>
   <title>enterpriseai.tools weekly updates — orchestration</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-orchestration.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-05</id>
+    <title>Dify 1.21.0 adds MCP access for personal agents and A2A agents</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-05" />
+    <summary>Dify 1.21.0, released December 11, 2026, lets personal agents operate Dify over MCP and OpenAPI, adds opt-in external A2A 1.0 agents and CSV log export. Breaking: protected agent routes now return HTTP 503 when DIFY_AGENT_API_TOKEN is unset.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.21.0</id>
+      <title>Release 1.21.0</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.21.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-10-02</id>
+    <title>Haystack 3.6.0 adds experimental agent hooks</title>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-10-02" />
+    <summary>Haystack 3.6.0, released December 10, 2026, adds experimental BackupAnswerHook and ToolBudgetHook for Agents. Breaking: FaithfulnessEvaluator raises on mismatched statement counts, and OpenAI refusals now report finish_reason &quot;content_filter&quot;.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/deepset-ai/haystack/releases/tag/v3.6.0</id>
+      <title>Release v3.6.0</title>
+      <link href="https://github.com/deepset-ai/haystack/releases/tag/v3.6.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-02</id>
+    <title>Langflow 1.14.0 adds triggers, evaluations and security fixes</title>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-02" />
+    <summary>Langflow 1.14.0, released December 8, 2026, adds app integrations with event triggers, flow deployment packaging and evaluations. It retires the ALTK Agent, Chroma Vector Store and Local DB components, masks credentials in traces and validates saved MCP server configs.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.14.0</id>
+      <title>Release v1.14.0</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.14.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-17-02</id>
     <title>Langflow 1.13.3 patches dependencies and session handling</title>

@@ -1,6 +1,6 @@
 {
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-12-15",
   "schemaVersion": "1.0.0",
   "datasetLicense": "MIT",
   "tool": {
@@ -73,6 +73,7 @@
       "reviewedAt": "2026-09-30"
     },
     "cloudBadgeReviewedAt": "2026-09-30",
-    "pricingModel": "contact"
+    "pricingModel": "contact",
+    "statusNote": "F5 agreed on 2026-12-03 to acquire Zenity, with closing expected in F5's second quarter of fiscal 2027 subject to regulatory approvals."
   }
 }

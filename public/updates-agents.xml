@@ -2,10 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agents.xml</id>
   <title>enterpriseai.tools weekly updates — agents</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agents.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-03</id>
+    <title>Agent Framework Python 1.27.0 tightens path and runtime limits</title>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-03" />
+    <summary>Microsoft Agent Framework Python 1.27.0, released December 8, 2026, preserves MCP information-flow labels on tool results. Breaking changes reject rooted checkpoint IDs, require full paths for shells and Docker runtimes, and set a 30-second default limit for Monty guest code.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0</id>
+      <title>python-1.27.0</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-02</id>
+    <title>Foundry hosted agents can run on your own AKS cluster</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-02" />
+    <summary>Microsoft announced on December 7, 2026 that hosted agents in Foundry Agent Service can be deployed to your own Azure Kubernetes Service cluster, in public preview.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, feature, medium" />
+    <source>
+      <id>https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/</id>
+      <title>Hosted agents on your own AKS (public preview)</title>
+      <link href="https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-17-01</id>
     <title>Pydantic AI 2.70.0 fixes two high-severity harness advisories</title>

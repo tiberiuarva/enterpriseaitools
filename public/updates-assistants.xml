@@ -2,10 +2,192 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-assistants.xml</id>
   <title>enterpriseai.tools weekly updates — assistants</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-assistants.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-01</id>
+    <title>Claude Plugins API is generally available for Enterprise</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-01" />
+    <summary>Anthropic made the Plugins API generally available on December 14, 2026. Admins of eligible Claude Enterprise organizations can list and publish plugins and versions, choose which version members get, and set who can use each plugin from their own tools.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog/plugins-api-is-generally-available</id>
+      <title>Plugins API is now generally available</title>
+      <link href="https://claude.com/changelog/plugins-api-is-generally-available" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-02</id>
+    <title>Claude Auto model router enters beta for Enterprise admins</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-02" />
+    <summary>Anthropic released a beta Auto model router on December 14, 2026. Admins of eligible Enterprise organizations can turn it on so it picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and the effort level for each new chat; it overrides existing model and effort limits.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, low" />
+    <source>
+      <id>https://claude.com/changelog/auto-model-router-beta</id>
+      <title>Model router now available in beta</title>
+      <link href="https://claude.com/changelog/auto-model-router-beta" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-03</id>
+    <title>Claude Code 2.1.347 adds company sign-in through device management</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-03" />
+    <summary>Claude Code 2.1.347, released December 14, 2026, lets admins set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings so people sign in through their identity provider without an apiKeyHelper script. It also lists four breaking changes, including stricter TLS checks.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, release, medium" />
+    <source>
+      <id>https://code.claude.com/docs/en/changelog</id>
+      <title>Claude Code changelog</title>
+      <link href="https://code.claude.com/docs/en/changelog" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-04</id>
+    <title>ChatGPT merges Chat and Work; Enterprise rollout starts in beta</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-04" />
+    <summary>OpenAI merged the Chat and Work tabs into one conversation on December 14, 2026, rolling out to Plus, Pro and Business. Enterprise starts in beta, and administrators can choose which roles get the new experience.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</id>
+      <title>ChatGPT release notes</title>
+      <link href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-05</id>
+    <title>Nano Banana 3 image generation is GA in Gemini Enterprise</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-05" />
+    <summary>Google made Gemini Nano Banana 3 generally available for image generation in the Gemini Enterprise app on December 14, 2026. It runs only in the Global region, so it does not meet US or EU data residency requirements, and is off by default in Standard and Plus.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, low" />
+    <source>
+      <id>https://docs.cloud.google.com/release-notes</id>
+      <title>Google Cloud release notes</title>
+      <link href="https://docs.cloud.google.com/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-02</id>
+    <title>GPT-6.3 Astra is generally available in GitHub Copilot</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-02" />
+    <summary>GitHub made OpenAI&apos;s GPT-6.3 Astra generally available in Copilot on December 11, 2026 for Pro+, Max, Business and Enterprise plans, with a staged rollout across VS Code, Visual Studio, Copilot CLI, the coding agent and github.com.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, medium" />
+    <source>
+      <id>https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</id>
+      <title>GPT-6.3 Astra in GitHub Copilot</title>
+      <link href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-03</id>
+    <title>GPT-6.3 Astra rolls out to ChatGPT Business, Enterprise and Edu</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-03" />
+    <summary>OpenAI began a staged rollout of GPT-6.3 Astra to Plus, Pro, Business, Enterprise and Edu on December 11, 2026. Video and audio analysis are rolling out in Work and Codex, and ChatGPT Voice now uses GPT-Live by default after Advanced and Standard Voice were retired.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, high" />
+    <source>
+      <id>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</id>
+      <title>ChatGPT release notes</title>
+      <link href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-10-01</id>
+    <title>Databricks launches Genie for Financial Services</title>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-10-01" />
+    <summary>Databricks launched Genie for Financial Services on December 10, 2026, the first Genie for Industries offering, with five Context Engines including KYC and AML and Underwriting and Actuarial. Manufacturing, retail and healthcare offerings are due in January 2027.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services</id>
+      <title>Databricks Launches Genie for Financial Services</title>
+      <link href="https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-01</id>
+    <title>Cursor Cloud Agents become multiplayer</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-01" />
+    <summary>On December 7, 2026 Cursor let teammates steer Cloud Agents from Slack, Teams or GitHub pull requests. Agents run as the teammate steering them, crediting commits and billing usage to that person, and agents on shared surfaces run under team-owned service accounts.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://cursor.com/changelog/multiplayer-slack</id>
+      <title>Multiplayer Agents Everywhere you Work</title>
+      <link href="https://cursor.com/changelog/multiplayer-slack" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-30-02</id>
+    <title>Kiro seats pool credits with AWS Quick in preview</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-30-02" />
+    <summary>AWS announced a preview on November 30, 2026 in which each $20-per-month Kiro seat adds 500 monthly credits to a pool shared with AWS Quick within an AWS account and Region. It is available in US East (N. Virginia) and Europe (Frankfurt).</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/</id>
+      <title>New features for AWS Quick include Kiro integration and a shared license</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-30-03</id>
+    <title>Claude Sonnet 4.5 retired; Opus 4.8 fast mode removed</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-30-03" />
+    <summary>On November 30, 2026 Anthropic retired Claude Sonnet 4.5 on the Claude API, so requests now return an error, and recommends Claude Sonnet 5.5. Requests to Claude Opus 4.8 with fast speed also error; fast mode continues on Claude Opus 5.5.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, deprecation, medium" />
+    <source>
+      <id>https://platform.claude.com/docs/en/release-notes/overview</id>
+      <title>Claude Platform release notes</title>
+      <link href="https://platform.claude.com/docs/en/release-notes/overview" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-30-04</id>
+    <title>Claude Opus 4.8 (fast) leaves GitHub Copilot</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-30-04" />
+    <summary>GitHub deprecated Claude Opus 4.8 (fast) across all Copilot experiences on November 30, 2026, and it is no longer available in the Copilot model picker.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, deprecation, low" />
+    <source>
+      <id>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/</id>
+      <title>Claude Opus 4.8 (fast) deprecated on November 30, 2026</title>
+      <link href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-23-01</id>
+    <title>Claude Opus 4.5 to retire on the Claude API on January 22, 2027</title>
+    <updated>2026-11-23T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-23-01" />
+    <summary>Anthropic announced on November 23, 2026 that Claude Opus 4.5 will be retired on the Claude API on January 22, 2027, and recommends migrating to Claude Opus 5.5.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, deprecation, medium" />
+    <source>
+      <id>https://platform.claude.com/docs/en/release-notes/overview</id>
+      <title>Claude Platform release notes</title>
+      <link href="https://platform.claude.com/docs/en/release-notes/overview" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-20-02</id>
     <title>Claude Code 2.1.330 adds Enterprise Admin Console sign-in</title>
