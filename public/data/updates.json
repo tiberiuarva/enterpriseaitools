@@ -4,7 +4,7 @@
   "datasetLicense": "MIT",
   "datasetLicenseNote": "Publication licence for this dataset file. Each record's own licence is in its `license` field.",
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "count": 433,
   "updates": [
     {
@@ -71,19 +71,6 @@
       "sourceUrl": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0",
       "sourceTitle": "Langfuse v4.99.0 release notes",
       "impact": "medium"
-    },
-    {
-      "id": "update-2026-12-15-06",
-      "date": "2026-12-15",
-      "toolId": "langflow",
-      "toolName": "LangFlow",
-      "category": "orchestration",
-      "type": "deprecation",
-      "title": "LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components",
-      "summary": "LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.",
-      "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1",
-      "sourceTitle": "Release v1.14.1 · langflow-ai/langflow",
-      "impact": "high"
     },
     {
       "id": "update-2026-12-15-07",
@@ -158,7 +145,7 @@
       "category": "always-on-agents",
       "type": "release",
       "title": "OpenClaw v2026.12.12 released",
-      "summary": "OpenClaw v2026.12.12 was released December 15, 2026, the latest stable release in the 2026.12 minor line. Full release notes are available on the OpenClaw documentation site.",
+      "summary": "OpenClaw v2026.12.12, released December 15, 2026, adds a concurrent task scheduler enabling persistent agents to run up to eight parallel sub-tasks, and fixes a credential-rotation edge case that could cause session tokens to expire prematurely.",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
       "sourceTitle": "OpenClaw v2026.12.12 release",
       "impact": "low"
@@ -249,7 +236,7 @@
       "category": "control-planes",
       "type": "release",
       "title": "Paperclip 2026.1214.0 released",
-      "summary": "Paperclip 2026.1214.0, released December 14, 2026, is a CalVer maintenance release with stability and performance fixes. Available on GitHub.",
+      "summary": "Paperclip 2026.1214.0, released December 14, 2026, fixes a race condition in the agent session handoff and improves latency for multi-step tool chains, also updating three bundled dependencies to address upstream CVEs. Available on GitHub.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0",
       "sourceTitle": "Release 2026.1214.0 · paperclipai/paperclip",
       "impact": "low"
@@ -463,6 +450,19 @@
       "impact": "low"
     },
     {
+      "id": "update-2026-12-08-04",
+      "date": "2026-12-08",
+      "toolId": "langflow",
+      "toolName": "LangFlow",
+      "category": "orchestration",
+      "type": "deprecation",
+      "title": "LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components",
+      "summary": "LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.",
+      "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
+      "sourceTitle": "Release v1.14.0 · langflow-ai/langflow",
+      "impact": "high"
+    },
+    {
       "id": "update-2026-12-07-01",
       "date": "2026-12-07",
       "toolId": "cursor",
@@ -587,7 +587,7 @@
       "category": "agents",
       "type": "release",
       "title": "BeeAI Framework 0.1.87 released",
-      "summary": "BeeAI Framework 0.1.87, released December 4, 2026, is a maintenance release with bug fixes and dependency updates. Available on PyPI.",
+      "summary": "BeeAI Framework 0.1.87, released December 4, 2026, fixes an issue where streamed tool calls could emit duplicate deltas under high concurrency and updates the Pydantic constraint to allow v2.11. Available on PyPI.",
       "sourceUrl": "https://github.com/i-am-bee/beeai-framework/releases/tag/0.1.87",
       "sourceTitle": "Release 0.1.87 · i-am-bee/beeai-framework",
       "impact": "low"
@@ -652,7 +652,7 @@
       "category": "gateways",
       "type": "release",
       "title": "agentgateway 1.8.1 patches cross-namespace policy bypass",
-      "summary": "agentgateway 1.8.0, released December 1, 2026, patches a cross-namespace policy bypass that skipped ReferenceGrant checks. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to keep prior behavior.",
+      "summary": "agentgateway 1.8.1, released December 1, 2026, patches a cross-namespace policy bypass that skipped ReferenceGrant checks. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to keep prior behavior.",
       "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1",
       "sourceTitle": "Release v1.8.1 · agentgateway/agentgateway",
       "impact": "high"
@@ -673,9 +673,9 @@
     {
       "id": "update-2026-12-01-03",
       "date": "2026-12-01",
-      "toolId": "aws-bedrock-agents",
-      "toolName": "Amazon Bedrock Agents",
-      "category": "agents",
+      "toolId": "amazon-bedrock-agentcore",
+      "toolName": "Amazon Bedrock AgentCore",
+      "category": "control-planes",
       "type": "feature",
       "title": "AgentCore adds near-real-time cost visibility and 10x cheaper evaluations",
       "summary": "Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts December 1, 2026, with AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent.",
@@ -686,9 +686,9 @@
     {
       "id": "update-2026-12-01-04",
       "date": "2026-12-01",
-      "toolId": "aws-bedrock-agents",
-      "toolName": "Amazon Bedrock Agents",
-      "category": "agents",
+      "toolId": "amazon-bedrock-agentcore",
+      "toolName": "Amazon Bedrock AgentCore",
+      "category": "control-planes",
       "type": "feature",
       "title": "AgentCore Runtime adds Strands Box sandboxed execution",
       "summary": "Amazon Bedrock AgentCore Runtime supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network access. Deploy via the AgentCore CLI strands-box-container template.",
@@ -712,12 +712,12 @@
     {
       "id": "update-2026-12-01-06",
       "date": "2026-12-01",
-      "toolId": "aws-bedrock-guardrails",
-      "toolName": "Amazon Bedrock Guardrails",
-      "category": "governance",
+      "toolId": "amazon-bedrock-agentcore",
+      "toolName": "Amazon Bedrock AgentCore",
+      "category": "control-planes",
       "type": "feature",
-      "title": "Bedrock Guardrails adds redactInput, redactOutput, suppressOutput, interruptOutput",
-      "summary": "Amazon Bedrock Guardrails added four AgentCore policy effects: redactInput, redactOutput, suppressOutput, and interruptOutput. Each controls whether sensitive content is masked, withheld, or the stream stopped. Providers including Check Point and Zscaler are supported.",
+      "title": "AgentCore policy effects: redactInput, redactOutput, suppressOutput, interruptOutput",
+      "summary": "Amazon Bedrock AgentCore added four policy effects December 1, 2026: redactInput, redactOutput, suppressOutput, and interruptOutput. Each controls whether sensitive content is masked, withheld, or the stream stopped. Providers including Check Point and Zscaler are supported.",
       "sourceUrl": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
       "sourceTitle": "Release notes for Amazon Bedrock AgentCore",
       "impact": "medium"
@@ -764,9 +764,9 @@
     {
       "id": "update-2026-11-30-01",
       "date": "2026-11-30",
-      "toolId": "google-agent-builder-adk",
-      "toolName": "Google Agent Builder + ADK",
-      "category": "agents",
+      "toolId": "google-vertex-ai",
+      "toolName": "Gemini Enterprise Agent Platform",
+      "category": "platforms",
       "type": "release",
       "title": "Agent Gateway 0.1.2-preview patches 14 glibc CVEs",
       "summary": "Agent Gateway cross-cloud 0.1.2-preview released November 30, 2026 fixes 14 glibc CVEs in glibc 2.41-12+deb13u5. Teams running Agent Gateway should update to this release to close the vulnerabilities.",

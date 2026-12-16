@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agents.xml</id>
   <title>enterpriseai.tools weekly updates — agents</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agents.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
@@ -151,7 +151,7 @@
     <title>BeeAI Framework 0.1.87 released</title>
     <updated>2026-12-04T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-03" />
-    <summary>BeeAI Framework 0.1.87, released December 4, 2026, is a maintenance release with bug fixes and dependency updates. Available on PyPI.</summary>
+    <summary>BeeAI Framework 0.1.87, released December 4, 2026, fixes an issue where streamed tool calls could emit duplicate deltas under high concurrency and updates the Pydantic constraint to allow v2.11. Available on PyPI.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, low" />
     <source>
@@ -172,48 +172,6 @@
       <id>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</id>
       <title>Claude Managed Agents for Amazon Bedrock is now available in preview</title>
       <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-03</id>
-    <title>AgentCore adds near-real-time cost visibility and 10x cheaper evaluations</title>
-    <updated>2026-12-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-03" />
-    <summary>Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts December 1, 2026, with AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
-    <source>
-      <id>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</id>
-      <title>Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations</title>
-      <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-04</id>
-    <title>AgentCore Runtime adds Strands Box sandboxed execution</title>
-    <updated>2026-12-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-04" />
-    <summary>Amazon Bedrock AgentCore Runtime supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network access. Deploy via the AgentCore CLI strands-box-container template.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
-    <source>
-      <id>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</id>
-      <title>Amazon Bedrock AgentCore runtime now supports Strands Box</title>
-      <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-30-01</id>
-    <title>Agent Gateway 0.1.2-preview patches 14 glibc CVEs</title>
-    <updated>2026-11-30T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-30-01" />
-    <summary>Agent Gateway cross-cloud 0.1.2-preview released November 30, 2026 fixes 14 glibc CVEs in glibc 2.41-12+deb13u5. Teams running Agent Gateway should update to this release to close the vulnerabilities.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
-    <source>
-      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
-      <title>Gemini platform release notes</title>
-      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
     </source>
   </entry>
   <entry>
