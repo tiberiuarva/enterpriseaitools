@@ -1,6 +1,6 @@
 {
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "schemaVersion": "1.0.0",
   "datasetLicense": "MIT",
   "tool": {
@@ -17,7 +17,7 @@
     ],
     "license": "Apache 2.0",
     "githubUrl": "https://github.com/NVIDIA/NemoClaw",
-    "version": "0.0.145",
+    "version": "0.1.0",
     "docsUrl": "https://docs.nvidia.com/nemoclaw/latest/",
     "pricingModel": "free",
     "status": "active",
@@ -28,8 +28,8 @@
       "agent-security",
       "openclaw"
     ],
-    "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its alpha status and rapid 0.0.x release cadence make it a pilot tool, not a production control.",
-    "lastRelease": "2026-11-18",
+    "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its recent 0.1 stable release and fast release cadence make it a pilot tool, not yet a production control.",
+    "lastRelease": "2026-12-04",
     "logoKind": "fallback",
     "logoNotes": "Fallback: no reviewed logo asset sourced yet.",
     "logoReviewedAt": "2026-09-30",

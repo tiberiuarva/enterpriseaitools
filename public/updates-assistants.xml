@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-assistants.xml</id>
   <title>enterpriseai.tools weekly updates — assistants</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-assistants.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-01</id>
+    <title>Salesforce integration and SSH sessions reach GA in Claude Enterprise</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-01" />
+    <summary>Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog</id>
+      <title>Claude changelog — December 15, 2026</title>
+      <link href="https://claude.com/changelog" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-03</id>
+    <title>Copilot code review Max effort, Adaptive effort, and security scans reach GA</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-03" />
+    <summary>GitHub Copilot code review Max effort, Adaptive effort, Secret Protection AI Scan, dependency vulnerability scan, and license compliance scan reached GA December 15, 2026. Adaptive effort becomes the default review mode on January 14, 2027.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/</id>
+      <title>Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount</title>
+      <link href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-04</id>
+    <title>GitHub Copilot now supports computer use in cloud sessions</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-04" />
+    <summary>GitHub Copilot can now run, test, and debug applications in cloud sessions, interacting with desktop apps and a preinstalled browser without local setup as of December 15, 2026. Available in the Copilot app, VS Code, github.com, and GitHub Mobile.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/</id>
+      <title>GitHub Copilot now supports computer use in cloud sessions</title>
+      <link href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-10</id>
+    <title>Codex CLI 0.178.0 makes GPT-6.3 Astra the default and adds /goal</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-10" />
+    <summary>OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, release, medium" />
+    <source>
+      <id>https://github.com/openai/codex/releases/tag/rust-v0.178.0</id>
+      <title>Codex rust-v0.178.0 release notes</title>
+      <link href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-01</id>
     <title>Claude Plugins API is generally available for Enterprise</title>
@@ -77,6 +133,48 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-07</id>
+    <title>OpenAI Skydive brings 10x-faster computer use to macOS</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-07" />
+    <summary>OpenAI launched Skydive December 14, 2026, a ChatGPT macOS desktop interface that sees the screen, clicks, types, and navigates apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://openai.com/index/meet-skydive/</id>
+      <title>Meet Skydive | OpenAI</title>
+      <link href="https://openai.com/index/meet-skydive/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-08</id>
+    <title>Claude Code 2.1.347 adds /eval-builder and enterprise device sign-in</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-08" />
+    <summary>Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta, /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, release, medium" />
+    <source>
+      <id>https://code.claude.com/docs/en/changelog</id>
+      <title>Claude Code changelog</title>
+      <link href="https://code.claude.com/docs/en/changelog" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-09</id>
+    <title>Devin Bots gain Outcomes and Budgets for autonomous goal pursuit</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-09" />
+    <summary>Cognition said on December 14, 2026 that Devin Bots can now be given an outcome to own, such as reducing median CI time, with a spending budget. The Bot launches sessions to test approaches and measures each change&apos;s impact to decide what to try next.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://devin.ai/blog/outcomes-and-budgets</id>
+      <title>Outcomes and Budgets</title>
+      <link href="https://devin.ai/blog/outcomes-and-budgets" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-02</id>
     <title>GPT-6.3 Astra is generally available in GitHub Copilot</title>
     <updated>2026-12-11T00:00:00.000Z</updated>
@@ -119,6 +217,34 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-10-04</id>
+    <title>Claude Code 2.1.345 adds Entra ID and Vertex AI org sign-in</title>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-10-04" />
+    <summary>Claude Code 2.1.345, released December 10, 2026, adds Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in in /login, lets workflows be resumed with p in /workflows, and adds a permissions.webFetchAllowRulesSkipAsk setting for managed deployments.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, release, medium" />
+    <source>
+      <id>https://code.claude.com/docs/en/changelog</id>
+      <title>Claude Code changelog</title>
+      <link href="https://code.claude.com/docs/en/changelog" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-09-05</id>
+    <title>Gemini agent for business expands globally with Workspace and third-party integrations</title>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-05" />
+    <summary>Google announced December 9, 2026 that the Gemini agent for business is globally available in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</id>
+      <title>Bringing the Gemini agent to businesses everywhere</title>
+      <link href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-01</id>
     <title>Cursor Cloud Agents become multiplayer</title>
     <updated>2026-12-07T00:00:00.000Z</updated>
@@ -130,6 +256,62 @@
       <id>https://cursor.com/changelog/multiplayer-slack</id>
       <title>Multiplayer Agents Everywhere you Work</title>
       <link href="https://cursor.com/changelog/multiplayer-slack" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-07</id>
+    <title>Devin Red Teaming is generally available</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-07" />
+    <summary>Cognition said on December 7, 2026 that Devin Red Teaming is generally available. Autonomous agents test live systems like an attacker, map the attack surface, test for authorization bypasses and injections, and open pull requests with fixes verified against the live target.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://devin.ai/blog/red-teaming</id>
+      <title>Introducing Devin Red Teaming: Attack Yourself First</title>
+      <link href="https://devin.ai/blog/red-teaming" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-02-01</id>
+    <title>Claude runs on-premises in customer data centers via AWS AI Factories</title>
+    <updated>2026-12-02T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-02-01" />
+    <summary>Announced at AWS re:Invent December 2, 2026: Claude can now run fully on-premises in a customer&apos;s own data center via Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://claude.com/changelog/claude-via-aws-ai-factories</id>
+      <title>Claude via AWS AI Factories – Anthropic changelog</title>
+      <link href="https://claude.com/changelog/claude-via-aws-ai-factories" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-02-02</id>
+    <title>Devin Cloud VMs gain dedicated NVIDIA T4 GPUs</title>
+    <updated>2026-12-02T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-02-02" />
+    <summary>Cognition said on December 2, 2026 that Devin Cloud VMs now include dedicated NVIDIA T4 GPUs via PCI passthrough, with the desktop stream rebuilt on H.264 for GPU-accelerated capture. Devin can detect and request a GPU mid-session.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://devin.ai/blog/devin-gets-a-gpu</id>
+      <title>Devin Gets a GPU</title>
+      <link href="https://devin.ai/blog/devin-gets-a-gpu" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-08</id>
+    <title>Microsoft 365 Copilot now available without a Microsoft 365 subscription</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-08" />
+    <summary>From December 1, 2026, Microsoft lets organizations purchase Copilot without a Microsoft 365 subscription. The standalone SKU includes OpenAI and Anthropic models, Word/Excel/PowerPoint web apps, Chat, and enterprise security. Deeper integrations like Work IQ remain tied to M365.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077</id>
+      <title>Expanding the availability of Copilot – Microsoft Copilot Blog</title>
+      <link href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077" />
     </source>
   </entry>
   <entry>
@@ -172,6 +354,20 @@
       <id>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/</id>
       <title>Claude Opus 4.8 (fast) deprecated on November 30, 2026</title>
       <link href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-24-01</id>
+    <title>Google Workspace MCP servers and CLI reach general availability</title>
+    <updated>2026-11-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-24-01" />
+    <summary>Google made Workspace MCP servers and CLI generally available November 24, 2026, covering Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From February 1, 2027, AI agents must use these MCP servers instead of REST APIs. Scaled-tier billing begins April 1, 2027.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html</id>
+      <title>Workspace MCP servers and CLI, standardized usage tiers now available – Google Workspace Updates</title>
+      <link href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html" />
     </source>
   </entry>
   <entry>
@@ -455,20 +651,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-03</id>
-    <title>Claude Meetings rolls out in beta for Team and Enterprise</title>
-    <updated>2026-11-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-12-03" />
-    <summary>Claude Meetings began rolling out in beta on Team and Enterprise plans on November 12, 2026. Claude can join a Google Meet call as a visible participant, take notes, answer questions and create docs and slides.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, medium" />
-    <source>
-      <id>https://support.claude.com/en/articles/18325154-use-claude-meetings</id>
-      <title>Use Claude Meetings</title>
-      <link href="https://support.claude.com/en/articles/18325154-use-claude-meetings" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-01</id>
     <title>Genie ZeroOps is available in beta</title>
     <updated>2026-11-12T00:00:00.000Z</updated>
@@ -480,6 +662,20 @@
       <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
       <title>Databricks release notes, November 2026</title>
       <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-03</id>
+    <title>Claude Meetings rolls out in beta for Team and Enterprise</title>
+    <updated>2026-11-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-12-03" />
+    <summary>Claude Meetings began rolling out in beta on Team and Enterprise plans on November 12, 2026. Claude can join a Google Meet call as a visible participant, take notes, answer questions and create docs and slides.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://support.claude.com/en/articles/18325154-use-claude-meetings</id>
+      <title>Use Claude Meetings</title>
+      <link href="https://support.claude.com/en/articles/18325154-use-claude-meetings" />
     </source>
   </entry>
   <entry>
@@ -1547,20 +1743,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-03</id>
-    <title>GitHub Copilot — feature</title>
-    <updated>2026-09-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-03" />
-    <summary>GitHub Copilot added Jira-to-implementation context in the Copilot app, experimental adaptive model routing in Copilot CLI, recurring agent automations in VS Code, and centrally managed JetBrains sandbox policies.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, high" />
-    <source>
-      <id>https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/</id>
-      <title>GitHub Copilot weekly releases — September 7</title>
-      <link href="https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-02</id>
     <title>Cursor — feature</title>
     <updated>2026-09-10T00:00:00.000Z</updated>
@@ -1572,6 +1754,20 @@
       <id>https://cursor.com/changelog/projects</id>
       <title>Cursor Projects · Cursor changelog</title>
       <link href="https://cursor.com/changelog/projects" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-03</id>
+    <title>GitHub Copilot — feature</title>
+    <updated>2026-09-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-03" />
+    <summary>GitHub Copilot added Jira-to-implementation context in the Copilot app, experimental adaptive model routing in Copilot CLI, recurring agent automations in VS Code, and centrally managed JetBrains sandbox policies.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/</id>
+      <title>GitHub Copilot weekly releases — September 7</title>
+      <link href="https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/" />
     </source>
   </entry>
   <entry>
