@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-orchestration.xml</id>
   <title>enterpriseai.tools weekly updates — orchestration</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-orchestration.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-11</id>
+    <title>n8n 3.6.4 — first 3.x stable release</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-11" />
+    <summary>n8n 3.6.4 (December 14, 2026) is the first stable 3.x release. Breaking: Python and JavaScript code node runtime upgraded; eval sandbox removed. Adds native MCP client node, structured output, and tool-call inspector. See the 3.0 migration guide before upgrading from 2.x.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</id>
+      <title>Release n8n@3.6.4 · n8n-io/n8n</title>
+      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-05</id>
     <title>Dify 1.21.0 adds MCP access for personal agents and A2A agents</title>
@@ -35,6 +49,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-10-03</id>
+    <title>Haystack 3.6.0 adds agent hooks with eight breaking changes</title>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-10-03" />
+    <summary>Haystack v3.6.0, released December 10, 2026, adds BackupAnswerHook and ToolBudgetHook for agent control. Eight breaking changes include booleans no longer matching numbers in metadata filters and OpenAI refusals now reporting finish_reason content_filter.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/deepset-ai/haystack/releases/tag/v3.6.0</id>
+      <title>Haystack v3.6.0 release notes</title>
+      <link href="https://github.com/deepset-ai/haystack/releases/tag/v3.6.0" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-02</id>
     <title>Langflow 1.14.0 adds triggers, evaluations and security fixes</title>
     <updated>2026-12-08T00:00:00.000Z</updated>
@@ -46,6 +74,48 @@
       <id>https://github.com/langflow-ai/langflow/releases/tag/v1.14.0</id>
       <title>Release v1.14.0</title>
       <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.14.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-04</id>
+    <title>LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components</title>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-04" />
+    <summary>LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, deprecation, high" />
+    <source>
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.14.0</id>
+      <title>Release v1.14.0 · langflow-ai/langflow</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.14.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-05</id>
+    <title>Lakeflow Jobs multiple triggers and task-repair reach general availability</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-05" />
+    <summary>Databricks Lakeflow Jobs multiple triggers became generally available December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release allows repairing finished tasks in a running job while remaining tasks continue.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks December 2026 release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-06</id>
+    <title>Temporal v1.32.3 patches security vulnerabilities</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-06" />
+    <summary>Temporal v1.32.3, released December 7, 2026, patches security vulnerabilities in the 1.32 minor line, adds a system role check for Elasticsearch search attribute operations, and upgrades Alpine packages in Docker images.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/temporalio/temporal/releases/tag/v1.32.3</id>
+      <title>Temporal v1.32.3 release notes</title>
+      <link href="https://github.com/temporalio/temporal/releases/tag/v1.32.3" />
     </source>
   </entry>
   <entry>
@@ -105,20 +175,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-05</id>
-    <title>Lakeflow Jobs adds AI Function tasks in beta</title>
-    <updated>2026-11-04T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-04-05" />
-    <summary>In beta, Lakeflow job tasks can run ai_parse_document, ai_extract or ai_classify on files or table rows without SQL, processing only new or changed inputs and writing to a Unity Catalog table.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, feature, low" />
-    <source>
-      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
-      <title>Databricks release notes, November 2026</title>
-      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-01</id>
     <title>Langflow 1.13.1 ships about 20 security fixes</title>
     <updated>2026-11-04T00:00:00.000Z</updated>
@@ -130,6 +186,20 @@
       <id>https://github.com/langflow-ai/langflow/releases/tag/v1.13.1</id>
       <title>Release 1.13.1 · langflow-ai/langflow</title>
       <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.13.1" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-05</id>
+    <title>Lakeflow Jobs adds AI Function tasks in beta</title>
+    <updated>2026-11-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-04-05" />
+    <summary>In beta, Lakeflow job tasks can run ai_parse_document, ai_extract or ai_classify on files or table rows without SQL, processing only new or changed inputs and writing to a Unity Catalog table.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
+      <title>Databricks release notes, November 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
     </source>
   </entry>
   <entry>
@@ -399,20 +469,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-04</id>
-    <title>Dify — release</title>
-    <updated>2026-07-17T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-04" />
-    <summary>Dify 1.16.0 introduced the beta Dify Agent experience with shell-style agent capabilities and Skills packaging.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, medium" />
-    <source>
-      <id>https://github.com/langgenius/dify/releases/tag/1.16.0</id>
-      <title>Release 1.16.0 · langgenius/dify</title>
-      <link href="https://github.com/langgenius/dify/releases/tag/1.16.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-03</id>
     <title>n8n — release</title>
     <updated>2026-07-17T00:00:00.000Z</updated>
@@ -424,6 +480,20 @@
       <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7</id>
       <title>Release n8n@2.30.7 · n8n-io/n8n</title>
       <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-04</id>
+    <title>Dify — release</title>
+    <updated>2026-07-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-04" />
+    <summary>Dify 1.16.0 introduced the beta Dify Agent experience with shell-style agent capabilities and Skills packaging.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.16.0</id>
+      <title>Release 1.16.0 · langgenius/dify</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.16.0" />
     </source>
   </entry>
   <entry>
@@ -497,20 +567,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-03</id>
-    <title>Flowise — release</title>
-    <updated>2026-06-25T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-03" />
-    <summary>Flowise 3.1.3 added chatflow-as-MCP-server and custom MCP server support, expanded Agentflow client filtering and knowledge fields, added initial observe package scaffolding, and fixed clickjacking plus frame-header handling.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3</id>
-      <title>Release flowise@3.1.3 · FlowiseAI/Flowise</title>
-      <link href="https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-02</id>
     <title>Dify — release</title>
     <updated>2026-06-25T00:00:00.000Z</updated>
@@ -522,6 +578,20 @@
       <id>https://github.com/langgenius/dify/releases/tag/1.15.0</id>
       <title>Release 1.15.0 · langgenius/dify</title>
       <link href="https://github.com/langgenius/dify/releases/tag/1.15.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-03</id>
+    <title>Flowise — release</title>
+    <updated>2026-06-25T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-03" />
+    <summary>Flowise 3.1.3 added chatflow-as-MCP-server and custom MCP server support, expanded Agentflow client filtering and knowledge fields, added initial observe package scaffolding, and fixed clickjacking plus frame-header handling.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3</id>
+      <title>Release flowise@3.1.3 · FlowiseAI/Flowise</title>
+      <link href="https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3" />
     </source>
   </entry>
   <entry>
