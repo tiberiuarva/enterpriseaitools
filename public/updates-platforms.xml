@@ -2,10 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-platforms.xml</id>
   <title>enterpriseai.tools weekly updates — platforms</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-platforms.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-01</id>
+    <title>OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-01" />
+    <summary>AWS made OpenAI&apos;s GPT-6.3 Astra generally available on Amazon Bedrock on December 11, 2026.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/</id>
+      <title>OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-04</id>
+    <title>Agent Platform semantic governance policies are GA and now billed</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-04" />
+    <summary>Google made semantic governance policies generally available on the Gemini Enterprise Agent Platform on December 11, 2026, and billing for active semantic governance policy engine usage starts with this release.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, medium" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-01</id>
+    <title>Nano Banana 3 is generally available on the global endpoint</title>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-01" />
+    <summary>Google made Gemini Nano Banana 3 generally available on the Gemini Enterprise Agent Platform global endpoint on December 8, 2026, with up to 8K resolution and custom pixel dimensions. Muse Ember 1.1 is in preview on the global endpoint through the OpenAI-compatible Responses API.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-01</id>
+    <title>Amazon Bedrock Gateway and smart routing enter gated preview</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-01" />
+    <summary>AWS put Amazon Bedrock Gateway and smart routing into gated preview on December 1, 2026. Admins can set per-user and per-group model access, spend caps and fallback models, and AWS reports early results of 40 to 50% lower inference cost from smart routing.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, high" />
+    <source>
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/</id>
+      <title>Amazon Bedrock Gateway and smart routing are now available in gated preview</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-02</id>
+    <title>Claude Managed Agents for Amazon Bedrock enters preview</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-02" />
+    <summary>AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer&apos;s AWS environment, available in 14 Regions. There is no added service fee beyond model usage and AWS resources.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, high" />
+    <source>
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</id>
+      <title>Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-11-03</id>
     <title>Agent Gateway governs agents on other clouds (preview)</title>

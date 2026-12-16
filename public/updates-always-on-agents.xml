@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-always-on-agents.xml</id>
   <title>enterpriseai.tools weekly updates — always-on-agents</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-always-on-agents.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-06</id>
+    <title>Hermes Agent v1.0.4 turns plugin auto-update on by default</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-06" />
+    <summary>Hermes Agent v1.0.4, published December 14, 2026, is a stable patch release that rolls up about 146 pull requests merged since v1.0.3. Plugin auto-update is now on by default, and a security.require_https_downloads setting opts out of the plain-http npm mirror.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, release, medium" />
+    <source>
+      <id>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4</id>
+      <title>Hermes Agent v1.0.4</title>
+      <link href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-20-01</id>
     <title>NanoClaw v2026.11.0 fixes two security advisories</title>
