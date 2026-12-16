@@ -134,16 +134,16 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-04</id>
-    <title>Semantic governance policies are GA, and engine usage is now billed</title>
+    <title>Agent Platform semantic governance policies are GA and now billed</title>
     <updated>2026-12-11T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-04" />
-    <summary>Google made semantic governance policies generally available on December 11, 2026, and active semantic governance policy engine usage is now billed.</summary>
+    <summary>Google made semantic governance policies generally available on the Gemini Enterprise Agent Platform on December 11, 2026, and billing for active semantic governance policy engine usage starts with this release.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="platforms, feature, medium" />
     <source>
-      <id>https://docs.cloud.google.com/release-notes</id>
-      <title>Google Cloud release notes</title>
-      <link href="https://docs.cloud.google.com/release-notes" />
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
     </source>
   </entry>
   <entry>
@@ -207,13 +207,13 @@
     <title>Nano Banana 3 is generally available on the global endpoint</title>
     <updated>2026-12-08T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-01" />
-    <summary>Google made Gemini Nano Banana 3 generally available on the global endpoint on December 8, 2026, with up to 8K resolution and custom pixel dimensions. Meta&apos;s Muse Ember 1.1 is in preview on the global endpoint through the OpenAI-compatible Responses API.</summary>
+    <summary>Google made Gemini Nano Banana 3 generally available on the Gemini Enterprise Agent Platform global endpoint on December 8, 2026, with up to 8K resolution and custom pixel dimensions. Muse Ember 1.1 is in preview on the global endpoint through the OpenAI-compatible Responses API.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="platforms, model-addition, medium" />
     <source>
-      <id>https://docs.cloud.google.com/release-notes</id>
-      <title>Google Cloud release notes</title>
-      <link href="https://docs.cloud.google.com/release-notes" />
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
     </source>
   </entry>
   <entry>
@@ -305,7 +305,7 @@
     <title>Claude Managed Agents for Amazon Bedrock enters preview</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-02" />
-    <summary>AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer&apos;s AWS environment. There is no added service fee beyond model usage and AWS resources, in 14 Regions.</summary>
+    <summary>AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer&apos;s AWS environment, available in 14 Regions. There is no added service fee beyond model usage and AWS resources.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="platforms, feature, high" />
     <source>
@@ -333,7 +333,7 @@
     <title>SailPoint governs agent identities through AgentCore Gateway</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-04" />
-    <summary>SailPoint announced on December 1, 2026 that Agentic Fabric uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are generally available; an IAM account access manager integration is due in December 2026.</summary>
+    <summary>SailPoint announced on December 1, 2026 that its separate Agentic Fabric product uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are GA; an IAM account access manager integration is due in December 2026.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agent-identity, feature, medium" />
     <source>

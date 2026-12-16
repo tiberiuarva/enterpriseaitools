@@ -11,7 +11,7 @@
     <title>SailPoint governs agent identities through AgentCore Gateway</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-04" />
-    <summary>SailPoint announced on December 1, 2026 that Agentic Fabric uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are generally available; an IAM account access manager integration is due in December 2026.</summary>
+    <summary>SailPoint announced on December 1, 2026 that its separate Agentic Fabric product uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are GA; an IAM account access manager integration is due in December 2026.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agent-identity, feature, medium" />
     <source>
