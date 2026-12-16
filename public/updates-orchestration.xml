@@ -21,20 +21,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-12-01</id>
-    <title>LangGraph 1.3.3 deprecates v3 event streaming</title>
-    <updated>2026-12-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-12-01" />
-    <summary>LangGraph 1.3.3, released December 12, 2026, deprecates v3 event streaming and fixes two concurrency issues: concurrent runs on the same TranscriptChannel thread can now both complete, and an async run stops on the first save failure.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
-    <source>
-      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.3.3</id>
-      <title>langgraph==1.3.3 release notes</title>
-      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.3" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-03</id>
     <title>Dify 1.21.0 adds MCP server and A2A agents with breaking auth changes</title>
     <updated>2026-12-11T00:00:00.000Z</updated>
