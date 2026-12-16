@@ -1,6 +1,6 @@
 # enterpriseai.tools — full content
 
-> Complete source-backed snapshot of every tracked enterprise AI tool, platform, and recent update, for single-fetch LLM ingestion. 101 tools across 9 categories. Updated weekly; governed by data/SCHEMA.md. Generated 2026-12-16.
+> Complete source-backed snapshot of every tracked enterprise AI tool, platform, and recent update, for single-fetch LLM ingestion. 101 tools across 9 categories. Updated weekly; governed by data/SCHEMA.md. Generated 2026-12-15.
 
 Edited through a regulated-enterprise delivery lens. Every asserted governance claim links to a primary source. Analytics are consent-gated: nothing third-party loads unless a visitor opts in, and there is no sign-up, no email capture, and no advertising.
 
@@ -209,7 +209,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### Mastra
 - Page: https://www.enterpriseai.tools/tools/mastra/
 - Vendor: Mastra AI | Type: opensource | License: Apache 2.0 core + EE paths (caution: Mastra uses a dual-license model: most of the repo is Apache 2.0, while code under ee/ directories uses the Mastra Enterprise License.)
-- Status: active | Version: 1.89.0 | Last release: 2026-12-09
+- Status: active | Version: 1.89.0 | Last release: 2026-12-10
 - Agent framework focused on composable workflows, tooling, and modern developer ergonomics.
 - Strengths: Apache 2.0 plus enterprise path; Fast growth; Modern DX
 - Governance posture:
@@ -227,7 +227,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### Microsoft Agent Framework
 - Page: https://www.enterpriseai.tools/tools/microsoft-agent-framework/
 - Vendor: Microsoft | Type: opensource | License: MIT
-- Status: active | Version: 1.28.0 | Last release: 2026-12-15
+- Status: active | Version: 1.27.0 | Last release: 2026-12-08
 - Microsoft's new multi-language agent framework for building, orchestrating, and deploying agent workflows.
 - Strengths: Multi-language SDKs; Python and .NET support; Graph-based workflows and DevUI
 - Governance posture:
@@ -281,7 +281,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### Pydantic AI
 - Page: https://www.enterpriseai.tools/tools/pydantic-ai/
 - Vendor: Pydantic | Type: opensource | License: MIT
-- Status: active | Version: 2.81.0 | Last release: 2026-12-11
+- Status: active | Version: 2.71.0 | Last release: 2026-11-19
 - Type-safe Python agent framework from the Pydantic team with model-agnostic providers and durable execution integrations.
 - Strengths: Typed tools, deps and structured outputs; Temporal/DBOS/Prefect durable execution; OpenTelemetry tracing via Logfire
 - Governance posture:
@@ -317,7 +317,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### Strands Agents
 - Page: https://www.enterpriseai.tools/tools/strands-agents/
 - Vendor: AWS | Type: opensource | License: Apache 2.0
-- Status: active | Version: 1.70.0 | Last release: 2026-12-15
+- Status: active | Version: 1.65.0 | Last release: 2026-11-13
 - Amazon-maintained open-source SDK and harness for building model-driven AI agents in Python and TypeScript.
 - Strengths: Runs in-process, no hosted control plane; First-class Bedrock, Anthropic, OpenAI, Gemini; Built-in MCP and multi-agent patterns
 - Governance posture:
@@ -463,7 +463,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### LangFlow
 - Page: https://www.enterpriseai.tools/tools/langflow/
 - Vendor: LangFlow / DataStax | Type: opensource | License: MIT
-- Status: active | Version: 1.14.1 | Last release: 2026-12-15
+- Status: active | Version: 1.14.0 | Last release: 2026-12-08
 - Visual flow builder for LLM pipelines and agent workflows with self-hosting support.
 - Strengths: Visual workflow canvas; LangChain ecosystem fit; API and playground handoff
 - Governance posture:
@@ -481,7 +481,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### n8n
 - Page: https://www.enterpriseai.tools/tools/n8n/
 - Vendor: n8n | Type: opensource | License: Sustainable Use License (caution: n8n uses a Sustainable Use License, not MIT or Apache 2.0. It is more accurately described as source-available.)
-- Status: active | Version: 3.6.4 | Last release: 2026-12-14
+- Status: active | Version: 2.48.7 | Last release: 2026-11-20
 - Workflow automation platform with strong self-hosting support and broad integration coverage.
 - Strengths: Large integration catalog; Strong workflow automation ecosystem; Low-code orchestration builder
 - Governance posture:
@@ -645,7 +645,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### Paperclip
 - Page: https://www.enterpriseai.tools/tools/paperclip/
 - Vendor: Paperclip | Type: opensource | License: MIT
-- Status: active | Version: 2026.1214.0 | Last release: 2026-12-14
+- Status: active | Version: v2026.1214.0 | Last release: 2026-12-14
 - Open source control plane for orchestrating persistent AI agent teams, budgets, and approvals.
 - Strengths: Persistent multi-agent control plane; Built-in budgets and governance; Human approval gates
 - Governance posture:
@@ -1027,7 +1027,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### NVIDIA NemoClaw
 - Page: https://www.enterpriseai.tools/tools/nvidia-nemoclaw/
 - Vendor: NVIDIA | Type: opensource | License: Apache 2.0
-- Status: active | Version: 0.1.0 | Last release: 2026-12-04
+- Status: active | Version: 0.0.145 | Last release: 2026-11-18
 - Open-source reference stack that runs always-on agents like OpenClaw inside NVIDIA OpenShell sandboxes with policy and managed inference.
 - Strengths: OpenShell sandbox with network policy; Credential custody outside the agent; Local or remote inference routing
 - Governance posture:
@@ -1209,7 +1209,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### Opik
 - Page: https://www.enterpriseai.tools/tools/opik/
 - Vendor: Comet | Type: opensource | License: Apache 2.0
-- Status: active | Version: 2.4.24 | Last release: 2026-12-15
+- Status: active | Version: 2.2.152 | Last release: 2026-11-20
 - Open-source platform to trace, evaluate and monitor LLM apps, RAG systems and agents, with LLM-as-a-judge metrics and prompt optimization.
 - Strengths: Apache 2.0 server and UI self-hostable; PyTest integration for LLM CI checks; Python and TypeScript SDKs plus OpenTelemetry
 - Governance posture:
@@ -1681,7 +1681,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### OpenAI Codex
 - Page: https://www.enterpriseai.tools/tools/openai-codex/
 - Vendor: OpenAI | Type: vendor | License: Apache 2.0 (CLI); Proprietary (cloud) (caution: Only the Codex CLI in openai/codex is Apache 2.0. Codex Cloud, the ChatGPT app surfaces and the models it calls are proprietary OpenAI services under ChatGPT or API terms.)
-- Status: active | Version: 0.178.0 | Last release: 2026-12-15
+- Status: active | Version: 0.177.4 | Last release: 2026-12-12
 - OpenAI coding agent available as an open-source CLI, IDE extension, ChatGPT app surfaces and hosted Codex Cloud tasks.
 - Strengths: Apache 2.0 Rust CLI; Included in ChatGPT plans; Compliance API codex_log events
 - Governance posture:
@@ -1864,7 +1864,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 
 ### Anthropic stack overview
 
-Page: https://www.enterpriseai.tools/stacks/anthropic/ | Reviewed 2026-11-28
+Page: https://www.enterpriseai.tools/stacks/anthropic/ | Reviewed 2026-12-16
 
 Anthropic builds AI research and products with safety at the frontier. It is a public benefit corporation and has been listed on Nasdaq since November 2026. Its main product family is Claude: models sold through the Claude apps, Claude Code and the Claude Developer Platform, and distributed through Amazon Bedrock, Google Cloud and Microsoft Foundry. Around Claude, Anthropic created the MCP and Agent Skills open standards, publishes safety research and its Responsible Scaling Policy, and runs education, science and partner programs.
 
@@ -2039,7 +2039,7 @@ The Claude app on web, desktop and mobile, plus Cowork for longer agentic tasks,
 - Smart reports [beta]: Reports on how a team uses Claude and the work getting done, plus costs and friction points. [source: https://support.claude.com/en/articles/12138966-release-notes]
 - Project tags [beta]: Tag projects with existing codes, such as charge codes or client-matter numbers, to see project spend by tag. [source: https://support.claude.com/en/articles/12138966-release-notes]
 - Enterprise Analytics API [ga]: Programmatic access to Claude Enterprise usage and engagement data. [source: https://support.claude.com/en/articles/12138966-release-notes]
-- Plugins API [beta]: Inventory, publish and version a Claude Enterprise organisation's plugins, control who can use each one and check a marketplace before connecting it. [source: https://platform.claude.com/docs/en/manage-claude/plugins-api]
+- Plugins API [ga]: Inventory, publish and version a Claude Enterprise organisation's plugins, control who can use each one and check a marketplace before connecting it. [source: https://claude.com/changelog/plugins-api-is-generally-available]
 - Spend Limits API [ga]: Set a spend limit on each Claude Enterprise member, see where it is inherited from, and act on requests for a higher limit. [source: https://platform.claude.com/docs/en/manage-claude/spend-limits-api]
 
 #### Industry solutions
@@ -2171,11 +2171,12 @@ Anthropic is a public benefit corporation with a Long-Term Benefit Trust, listed
 - Claude Sonnet 5.5 (claude-sonnet-5-5): current, released 2026-09-28, 1M context, $2/$10 per MTok in/out as of 2026-11-26 [source: https://platform.claude.com/docs/en/about-claude/models/overview]
 - Claude Sonnet 5 (claude-sonnet-5): legacy, released 2026-06-30, $2/$10 per MTok in/out as of 2026-11-26 [source: https://www.anthropic.com/news/claude-sonnet-5]
 - Claude Sonnet 4.6 (claude-sonnet-4-6): legacy, released 2026-02-17, $3/$15 per MTok in/out as of 2026-11-26 [source: https://www.anthropic.com/news/claude-sonnet-4-6]
-- Claude Sonnet 4.5 (claude-sonnet-4-5-20250929): deprecated, released 2025-09-29, 200K context, $3/$15 per MTok in/out as of 2026-11-26, retires 2026-11-30 [source: https://platform.claude.com/docs/en/about-claude/model-deprecations]
 - Claude Haiku 5.5 (claude-haiku-5-5): current, released 2026-10-07, 1M context, $0.1/$0.5 per MTok in/out as of 2026-11-26 [source: https://platform.claude.com/docs/en/about-claude/pricing]
 - Claude Haiku 4.5 (claude-haiku-4-5-20251001): legacy, released 2025-10-15, $1/$5 per MTok in/out as of 2026-11-26 [source: https://www.anthropic.com/news/claude-haiku-4-5]
 
 #### Recent milestones
+- 2026-12-14 (enterprise): Plugins API generally available. Admins of eligible Claude Enterprise organisations can manage their organisation's plugins from their own tools. [source: https://claude.com/changelog/plugins-api-is-generally-available]
+- 2026-11-30 (deprecation): Claude Sonnet 4.5 retired. Claude Sonnet 4.5 was retired on Anthropic-operated platforms on 30 Nov 2026. [source: https://platform.claude.com/docs/en/about-claude/model-deprecations]
 - 2026-11-23 (enterprise): Enterprise Frontier Safeguards beta. Zero data retention for the most capable models, with sealed safety data in a customer-owned bucket. [source: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview]
 - 2026-11-23 (product): Claude Ship. A pull request suite bundling Code Review with PR Steward and Claude Approvals. [source: https://claude.com/resources/articles/introducing-claude-ship]
 - 2026-11-19 (company): Anthropic lists on Nasdaq as ANT. Anthropic's IPO priced at $83.00 per share on 18 Nov; trading began on 19 Nov and the offering closed on 20 Nov. [source: https://www.anthropic.com/news/ipo-close]
@@ -2199,8 +2200,6 @@ Anthropic is a public benefit corporation with a Long-Term Benefit Trust, listed
 - 2026-05-11 (platform): Claude Platform on AWS. The Anthropic-operated Claude API became available through AWS billing and IAM. [source: https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws]
 - 2026-04-20 (partnership): Amazon compute expansion. Up to 5 GW of capacity and more than $100B of AWS commitments over ten years. [source: https://www.anthropic.com/news/anthropic-amazon-compute]
 - 2026-04-08 (platform): Claude Managed Agents beta. A hosted agent harness with sandboxes and memory joined the Developer Platform. [source: https://platform.claude.com/docs/en/managed-agents/overview]
-- 2026-04-07 (safety-policy): Project Glasswing and Mythos Preview. An invitation-only Mythos Preview for organisations securing critical software. [source: https://www.anthropic.com/glasswing]
-- 2026-03-12 (program): Claude Partner Network. A partner program with certifications and a $100M commitment for 2026. [source: https://www.anthropic.com/news/claude-partner-network]
 
 #### Announced plans
 - Policy proposal on embedded evaluators (Due 15 Dec 2026): A Frontier Safety Roadmap goal to publish a policy proposal on embedding third-party evaluators. Stated 2026-10-19. [source: https://www.anthropic.com/responsible-scaling-policy/roadmap]
@@ -2211,7 +2210,7 @@ Anthropic is a public benefit corporation with a Long-Term Benefit Trust, listed
 - 10,000 Frontier Deployed Engineers (By end of 2027): Claude Frontier Academy aims to train 10,000 engineers, with the first badges in early 2027. Stated 2026-10-02. [source: https://www.anthropic.com/news/claude-frontier-academy]
 - Up to 5 GW of AWS capacity (From end of 2026): Nearly 1 GW of Trainium capacity by the end of 2026, growing to up to 5 GW over ten years. Stated 2026-04-20. [source: https://www.anthropic.com/news/anthropic-amazon-compute]
 - Next-generation TPU capacity (From 2027): Multiple gigawatts of next-generation Google TPU capacity through Google and Broadcom. Stated 2026-04-06. [source: https://www.anthropic.com/news/google-broadcom-partnership-compute]
-- Upcoming model retirements (30 Nov 2026 and 22 Jan 2027): Sonnet 4.5 retires on 30 Nov 2026 and Opus 4.5 on 22 Jan 2027; current models are supported until at least late 2027. Stated 2026-11-23. [source: https://platform.claude.com/docs/en/about-claude/model-deprecations]
+- Claude Opus 4.5 retirement (22 Jan 2027): Claude Opus 4.5 retires on the Claude API on 22 Jan 2027, after Claude Sonnet 4.5 retired on 30 Nov 2026. Stated 2026-11-23. [source: https://platform.claude.com/docs/en/release-notes/overview]
 - Public Benefit Fund structure and report (In the coming months): More detail on the Public Benefit Fund and a public benefit report are to be published. Stated 2026-10-18. [source: https://www.anthropic.com/news/public-benefit-fund]
 
 #### FAQ
@@ -2244,47 +2243,36 @@ Anthropic is a public benefit corporation with a Long-Term Benefit Trust, listed
 
 ## Recent updates
 
-- 2026-12-15 — Claude Enterprise (feature, medium impact): Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines. [source: https://claude.com/changelog]
-- 2026-12-15 — Claude Agent SDK (release, low impact): Claude Agent SDK v0.2.194, released December 15, 2026, adds wait_for_background_agents to track sub-agent results after ResultMessage, and ask_when_auto_mode_cannot_check to route unchecked tool calls to can_use_tool instead of refusing them. [source: https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194]
-- 2026-12-15 — GitHub Copilot (feature, high impact): GitHub Copilot code review Max effort, Adaptive effort, Secret Protection AI Scan, dependency vulnerability scan, and license compliance scan reached GA December 15, 2026. Adaptive effort becomes the default review mode on January 14, 2027. [source: https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/]
-- 2026-12-15 — GitHub Copilot (feature, high impact): GitHub Copilot can now run, test, and debug applications in cloud sessions, interacting with desktop apps and a preinstalled browser without local setup as of December 15, 2026. Available in the Copilot app, VS Code, github.com, and GitHub Mobile. [source: https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/]
-- 2026-12-15 — Langfuse (feature, medium impact): Langfuse v4.99.0, released December 15, 2026, ships a stateless MCP 2026-07-28 gateway with toolset-scoped API keys, a dockable Halo in-app agent with auto-approval mode, and post-quantum TLS key exchange in Docker web and worker images. [source: https://github.com/langfuse/langfuse/releases/tag/v4.99.0]
-- 2026-12-15 — LiteLLM (release, medium impact): LiteLLM v1.113.5, released December 15, 2026, fixes 401 errors on new virtual keys and startup failures behind PgBouncer-style transaction poolers introduced in v1.112.0, and fixes Azure Redis Workload Identity caching for AKS deployments. [source: https://github.com/BerriAI/litellm/releases/tag/v1.113.5]
-- 2026-12-15 — Microsoft Agent Framework (release, medium impact): Microsoft Agent Framework python-1.28.0, released December 15, 2026, separates shared Foundry hosting into protocol-specific packages. Breaking: apps that import from shared hosting must add their protocol package; imports now come from agent_framework.foundry. [source: https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0]
-- 2026-12-15 — Microsoft Foundry Agent Service (model-addition, medium impact): GPT-6.3 Astra became broadly available in Microsoft Foundry December 15, 2026, with stronger agentic coding and efficient high-effort reasoning versus GPT-6.2 Astra. Maintains Responses API prompt continuity. Persistent mode and audio/video perception are coming soon. [source: https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566]
-- 2026-12-15 — OpenAI Codex (release, medium impact): OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts. [source: https://github.com/openai/codex/releases/tag/rust-v0.178.0]
-- 2026-12-15 — Strands Agents (release, medium impact): Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff. [source: https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0]
-- 2026-12-15 — OpenClaw (release, low impact): OpenClaw v2026.12.12, released December 15, 2026, adds a concurrent task scheduler enabling persistent agents to run up to eight parallel sub-tasks, and fixes a credential-rotation edge case that could cause session tokens to expire prematurely. [source: https://github.com/openclaw/openclaw/releases/tag/v2026.12.12]
-- 2026-12-15 — Opik (release, low impact): Opik 2.4.24, released December 15, 2026, adds trace and span count metrics to dataset experiments and fixes LiteLLM callback compatibility. Available on PyPI. [source: https://github.com/comet-ml/opik/releases/tag/2.4.24]
-- 2026-12-14 — ChatGPT Enterprise (feature, high impact): OpenAI launched Skydive December 14, 2026, a ChatGPT macOS desktop interface that sees the screen, clicks, types, and navigates apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally. [source: https://openai.com/index/meet-skydive/]
-- 2026-12-14 — Claude Code (release, medium impact): Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta, /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents. [source: https://code.claude.com/docs/en/changelog]
-- 2026-12-14 — Devin Desktop (feature, medium impact): Cognition said on December 14, 2026 that Devin Bots can now be given an outcome to own, such as reducing median CI time, with a spending budget. The Bot launches sessions to test approaches and measures each change's impact to decide what to try next. [source: https://devin.ai/blog/outcomes-and-budgets]
-- 2026-12-14 — Claude Enterprise (feature, medium impact): Anthropic said December 14, 2026 that the Plugins API is generally available for Enterprise admins, who can now inventory and control plugins through their own tools. A model router beta lets eligible Enterprise admins have Claude auto-select the model and effort level per chat. [source: https://claude.com/changelog]
-- 2026-12-14 — n8n (release, medium impact): n8n 3.6.4 (December 14, 2026) is the first stable 3.x release. Breaking: Python and JavaScript code node runtime upgraded; eval sandbox removed. Adds native MCP client node, structured output, and tool-call inspector. See the 3.0 migration guide before upgrading from 2.x. [source: https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4]
-- 2026-12-14 — Paperclip (release, low impact): Paperclip 2026.1214.0, released December 14, 2026, fixes a race condition in the agent session handoff and improves latency for multi-step tool chains, also updating three bundled dependencies to address upstream CVEs. Available on GitHub. [source: https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0]
-- 2026-12-12 — LangGraph (release, low impact): LangGraph 1.3.3, released December 12, 2026, deprecates v3 event streaming and fixes two concurrency issues: concurrent runs on the same TranscriptChannel thread can now both complete, and an async run stops on the first save failure. [source: https://github.com/langchain-ai/langgraph/releases/tag/1.3.3]
-- 2026-12-11 — ChatGPT Enterprise (model-addition, high impact): OpenAI introduced GPT-6.3 Astra on December 11, 2026, available to Plus, Pro, Business, Edu, and Enterprise users in ChatGPT and as gpt-6.3-astra in the API at $8/M input and $40/M output tokens. It leads agentic coding benchmarks and can process hour-long videos. [source: https://openai.com/index/introducing-gpt-6-3-astra/]
-- 2026-12-11 — CrewAI (release, medium impact): CrewAI 1.15.52, released December 11, 2026, moves conversational agents and agent projects from experimental to stable, adds CLI tools for listing and comparing persisted flow states, and enables async execution for JevDecisionTool. [source: https://github.com/crewAIInc/crewAI/releases/tag/1.15.52]
-- 2026-12-11 — Dify (release, high impact): Dify v1.21.0, released December 11, 2026, adds a Dify MCP server for personal agents, A2A 1.0 agent integration, and end-user authentication. Breaking: protected dify-agent routes return HTTP 503 if DIFY_AGENT_API_TOKEN is unset; MySQL isolation level fixed to READ COMMITTED. [source: https://github.com/langgenius/dify/releases/tag/1.21.0]
-- 2026-12-11 — Arize Phoenix (release, medium impact): Arize Phoenix v23.0.0, released December 11, 2026, overhauls online project evaluations in a breaking change, adds a REST endpoint for cloning prompts, and updates arize-phoenix-client and arize-phoenix-evals to 4.0.0. [source: https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0]
-- 2026-12-11 — Pydantic AI (release, medium impact): Pydantic AI v2.81.0, released December 11, 2026, adds BedrockAgentCoreSandbox, ModalSandbox internet access control, SqliteIndexedHistorySource for full-text history search, and extends Pax with a built-in browser and compact transcript mode. [source: https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0]
-- 2026-12-10 — Claude Code (release, medium impact): Claude Code 2.1.345, released December 10, 2026, adds Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in in /login, lets workflows be resumed with p in /workflows, and adds a permissions.webFetchAllowRulesSkipAsk setting for managed deployments. [source: https://code.claude.com/docs/en/changelog]
-- 2026-12-10 — Databricks Genie Agents (feature, medium impact): Databricks launched Genie for Financial Services December 10, 2026, the first Genie for Industries offering. Five Context Engines cover credit risk, treasury, anti-money laundering, underwriting, and investment research. Available via Databricks Marketplace. [source: https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services]
-- 2026-12-10 — Haystack (release, high impact): Haystack v3.6.0, released December 10, 2026, adds BackupAnswerHook and ToolBudgetHook for agent control. Eight breaking changes include booleans no longer matching numbers in metadata filters and OpenAI refusals now reporting finish_reason content_filter. [source: https://github.com/deepset-ai/haystack/releases/tag/v3.6.0]
-- 2026-12-09 — Gemini Enterprise (feature, high impact): Google announced December 9, 2026 that the Gemini agent for business is globally available in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly. [source: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/]
-- 2026-12-09 — Mastra (release, medium impact): Mastra @mastra/core@1.89.0, released December 9, 2026, adds gateway credit balance checking and run-level model pinning. Breaking: @mastra/client-js removes BoardFlow; @mastra/factory removes the sourceClosed board option and retired review tools. [source: https://github.com/mastra-ai/mastra/releases/tag/%40mastra%2Fcore%401.89.0]
-- 2026-12-09 — MLflow (release, medium impact): MLflow 3.18.1, released December 9, 2026, upgrades probe-image-size and papaparse UI dependencies to fix vulnerabilities, adds cross-origin request blocking for AI Gateway routes, caps OTLP request body decompressed size, and tightens permission checks for gateway secrets. [source: https://github.com/mlflow/mlflow/releases/tag/v3.18.1]
-- 2026-12-08 — Hermes Agent (release, high impact): Hermes Agent v1.0.0, released December 8, 2026, is the first stable release after the 0.x series, shipping a redesigned desktop app, automatic Hermes Cloud machine integration, and always-on startup. Breaking: webhook signature must use X-Webhook-Signature-V2. [source: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0]
-- 2026-12-08 — LiteLLM (funding, high impact): LiteLLM announced a $24.7M Series A on December 8, 2026 led by Kleiner Perkins, with First Harmonic, YC, Gravity Fund, and Pioneer Fund also participating. The company reports $25M ARR (6× growth in 12 months), 500M+ Docker pulls, and use by over 50% of the Fortune 500. [source: https://docs.litellm.ai/blog/series-a-and-platform-teams]
-- 2026-12-08 — LangFlow (deprecation, high impact): LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically. [source: https://github.com/langflow-ai/langflow/releases/tag/v1.14.0]
-- 2026-12-07 — Cursor (feature, high impact): Cursor said on December 7, 2026 that Cloud Agents are built for multiplayer teamwork. Teammates can mention @Build in Slack or Microsoft Teams, or @cursor on GitHub PRs, to steer a running agent. Agents act under the steering teammate's auth, attribution, and billing. [source: https://www.cursor.com/changelog]
-- 2026-12-07 — Devin Desktop (feature, high impact): Cognition said on December 7, 2026 that Devin Red Teaming is generally available. Autonomous agents test live systems like an attacker, map the attack surface, test for authorization bypasses and injections, and open pull requests with fixes verified against the live target. [source: https://devin.ai/blog/red-teaming]
-- 2026-12-07 — Muse (feature, high impact): Meta said December 7, 2026 that Muse is available in the EU for users 18+ on iOS, Android, and muse.ai. It can send emails, book travel, build custom spaces, and connect to Instagram and calendar. Use of interactions for training is optional. [source: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/]
-- 2026-12-07 — Saviynt Zuma (feature, high impact): Saviynt announced Agent Identity Authority December 7, 2026. It gives every agent a verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when revoked. Also ships Zuma MCP and CrowdStrike integrations. [source: https://saviynt.com/blog/securing-ai-actions]
-- 2026-12-03 — Microsoft Entra Agent ID (feature, high impact): Microsoft Entra Agent ID lifecycle policies became GA December 3, 2026, requiring Entra ID P1 or M365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable ownerless agents. Local agent discovery for 60 agent types including Claude Code entered preview. [source: https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459]
-- 2026-12-02 — Claude Enterprise (feature, high impact): Announced at AWS re:Invent December 2, 2026: Claude can now run fully on-premises in a customer's own data center via Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team. [source: https://claude.com/changelog/claude-via-aws-ai-factories]
-- 2026-12-01 — agentgateway (release, high impact): agentgateway 1.8.1, released December 1, 2026, patches a cross-namespace policy bypass that skipped ReferenceGrant checks. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to keep prior behavior. [source: https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1]
-- 2026-12-01 — Amazon Bedrock Agents (feature, high impact): AWS launched Claude Managed Agents for Amazon Bedrock in preview December 1, 2026. It runs Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 Regions at no additional cost beyond model and resource fees. [source: https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/]
+- 2026-12-14 — Claude Enterprise (feature, medium impact): Anthropic made the Plugins API generally available on December 14, 2026. Admins of eligible Claude Enterprise organizations can list and publish plugins and versions, choose which version members get, and set who can use each plugin from their own tools. [source: https://claude.com/changelog/plugins-api-is-generally-available]
+- 2026-12-14 — Claude Enterprise (feature, low impact): Anthropic released a beta Auto model router on December 14, 2026. Admins of eligible Enterprise organizations can turn it on so it picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and the effort level for each new chat; it overrides existing model and effort limits. [source: https://claude.com/changelog/auto-model-router-beta]
+- 2026-12-14 — Claude Code (release, medium impact): Claude Code 2.1.347, released December 14, 2026, lets admins set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings so people sign in through their identity provider without an apiKeyHelper script. It also lists four breaking changes, including stricter TLS checks. [source: https://code.claude.com/docs/en/changelog]
+- 2026-12-14 — ChatGPT Enterprise (feature, high impact): OpenAI merged the Chat and Work tabs into one conversation on December 14, 2026, rolling out to Plus, Pro and Business. Enterprise starts in beta, and administrators can choose which roles get the new experience. [source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes]
+- 2026-12-14 — Gemini Enterprise (model-addition, low impact): Google made Gemini Nano Banana 3 generally available for image generation in the Gemini Enterprise app on December 14, 2026. It runs only in the Global region, so it does not meet US or EU data residency requirements, and is off by default in Standard and Plus. [source: https://docs.cloud.google.com/release-notes]
+- 2026-12-14 — Hermes Agent (release, medium impact): Hermes Agent v1.0.4, published December 14, 2026, is a stable patch release that rolls up about 146 pull requests merged since v1.0.3. Plugin auto-update is now on by default, and a security.require_https_downloads setting opts out of the plain-http npm mirror. [source: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4]
+- 2026-12-11 — Amazon Bedrock (model-addition, medium impact): AWS made OpenAI's GPT-6.3 Astra generally available on Amazon Bedrock on December 11, 2026. [source: https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/]
+- 2026-12-11 — GitHub Copilot (model-addition, medium impact): GitHub made OpenAI's GPT-6.3 Astra generally available in Copilot on December 11, 2026 for Pro+, Max, Business and Enterprise plans, with a staged rollout across VS Code, Visual Studio, Copilot CLI, the coding agent and github.com. [source: https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/]
+- 2026-12-11 — ChatGPT Enterprise (model-addition, high impact): OpenAI began a staged rollout of GPT-6.3 Astra to Plus, Pro, Business, Enterprise and Edu on December 11, 2026. Video and audio analysis are rolling out in Work and Codex, and ChatGPT Voice now uses GPT-Live by default after Advanced and Standard Voice were retired. [source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes]
+- 2026-12-11 — Gemini Enterprise Agent Platform (feature, medium impact): Google made semantic governance policies generally available on the Gemini Enterprise Agent Platform on December 11, 2026, and billing for active semantic governance policy engine usage starts with this release. [source: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes]
+- 2026-12-11 — Dify (release, high impact): Dify 1.21.0, released December 11, 2026, lets personal agents operate Dify over MCP and OpenAPI, adds opt-in external A2A 1.0 agents and CSV log export. Breaking: protected agent routes now return HTTP 503 when DIFY_AGENT_API_TOKEN is unset. [source: https://github.com/langgenius/dify/releases/tag/1.21.0]
+- 2026-12-10 — Databricks Genie Agents (feature, medium impact): Databricks launched Genie for Financial Services on December 10, 2026, the first Genie for Industries offering, with five Context Engines including KYC and AML and Underwriting and Actuarial. Manufacturing, retail and healthcare offerings are due in January 2027. [source: https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services]
+- 2026-12-10 — Haystack (release, medium impact): Haystack 3.6.0, released December 10, 2026, adds experimental BackupAnswerHook and ToolBudgetHook for Agents. Breaking: FaithfulnessEvaluator raises on mismatched statement counts, and OpenAI refusals now report finish_reason "content_filter". [source: https://github.com/deepset-ai/haystack/releases/tag/v3.6.0]
+- 2026-12-09 — LangSmith (feature, high impact): LangChain announced LangSmith Managed Agents on December 9, 2026. It bundles the Deep Agents harness with LangSmith Agent Server, adds memory, schedules, auth and governance controls such as egress controls and kill switches, and deploys on Cloud, BYOC or self-hosted. [source: https://www.langchain.com/blog/langsmith-managed-agents]
+- 2026-12-08 — Gemini Enterprise Agent Platform (model-addition, medium impact): Google made Gemini Nano Banana 3 generally available on the Gemini Enterprise Agent Platform global endpoint on December 8, 2026, with up to 8K resolution and custom pixel dimensions. Muse Ember 1.1 is in preview on the global endpoint through the OpenAI-compatible Responses API. [source: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes]
+- 2026-12-08 — LangFlow (release, high impact): Langflow 1.14.0, released December 8, 2026, adds app integrations with event triggers, flow deployment packaging and evaluations. It retires the ALTK Agent, Chroma Vector Store and Local DB components, masks credentials in traces and validates saved MCP server configs. [source: https://github.com/langflow-ai/langflow/releases/tag/v1.14.0]
+- 2026-12-08 — Microsoft Agent Framework (release, medium impact): Microsoft Agent Framework Python 1.27.0, released December 8, 2026, preserves MCP information-flow labels on tool results. Breaking changes reject rooted checkpoint IDs, require full paths for shells and Docker runtimes, and set a 30-second default limit for Monty guest code. [source: https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0]
+- 2026-12-07 — Cursor (feature, medium impact): On December 7, 2026 Cursor let teammates steer Cloud Agents from Slack, Teams or GitHub pull requests. Agents run as the teammate steering them, crediting commits and billing usage to that person, and agents on shared surfaces run under team-owned service accounts. [source: https://cursor.com/changelog/multiplayer-slack]
+- 2026-12-07 — Microsoft Foundry Agent Service (feature, medium impact): Microsoft announced on December 7, 2026 that hosted agents in Foundry Agent Service can be deployed to your own Azure Kubernetes Service cluster, in public preview. [source: https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/]
+- 2026-12-03 — Zenity (acquisition, high impact): F5 announced on December 3, 2026 that it will acquire Zenity for about $700 million, plus retention equity for Zenity employees. F5 expects the deal to close in its second quarter of fiscal 2027, subject to regulatory approvals. [source: https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm]
+- 2026-12-01 — Amazon Bedrock (feature, high impact): AWS put Amazon Bedrock Gateway and smart routing into gated preview on December 1, 2026. Admins can set per-user and per-group model access, spend caps and fallback models, and AWS reports early results of 40 to 50% lower inference cost from smart routing. [source: https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/]
+- 2026-12-01 — Amazon Bedrock (feature, high impact): AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer's AWS environment, available in 14 Regions. There is no added service fee beyond model usage and AWS resources. [source: https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/]
+- 2026-12-01 — Amazon Bedrock AgentCore (feature, medium impact): On December 1, 2026 AWS added preview cost estimates per agent and fleet in AgentCore Agent Registry and Observability, in three US Regions. It also cut AgentCore Evaluations prices 10x for built-in evaluators and 3x for custom ones. [source: https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/]
+- 2026-12-01 — SailPoint Agent Identity Security (feature, medium impact): SailPoint announced on December 1, 2026 that its separate Agentic Fabric product uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are GA; an IAM account access manager integration is due in December 2026. [source: https://www.sailpoint.com/press-releases/sailpoint-aws-ai-agent-identity-security]
+- 2026-11-30 — Datadog Agent Observability (feature, high impact): Datadog announced an AI Control Plane on November 30, 2026. Insights for Agent Observability, AI Guard and AI Costs for Cloud Cost Management are generally available, and AI Gateway is in limited availability. [source: https://www.datadoghq.com/newsroom/press-releases/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/]
+- 2026-11-30 — Kiro (feature, medium impact): AWS announced a preview on November 30, 2026 in which each $20-per-month Kiro seat adds 500 monthly credits to a pool shared with AWS Quick within an AWS account and Region. It is available in US East (N. Virginia) and Europe (Frankfurt). [source: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/]
+- 2026-11-30 — Claude Enterprise (deprecation, medium impact): On November 30, 2026 Anthropic retired Claude Sonnet 4.5 on the Claude API, so requests now return an error, and recommends Claude Sonnet 5.5. Requests to Claude Opus 4.8 with fast speed also error; fast mode continues on Claude Opus 5.5. [source: https://platform.claude.com/docs/en/release-notes/overview]
+- 2026-11-30 — GitHub Copilot (deprecation, low impact): GitHub deprecated Claude Opus 4.8 (fast) across all Copilot experiences on November 30, 2026, and it is no longer available in the Copilot model picker. [source: https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/]
+- 2026-11-23 — Claude Enterprise (deprecation, medium impact): Anthropic announced on November 23, 2026 that Claude Opus 4.5 will be retired on the Claude API on January 22, 2027, and recommends migrating to Claude Opus 5.5. [source: https://platform.claude.com/docs/en/release-notes/overview]
+- 2026-11-23 — Auth0 for AI Agents (feature, medium impact): Okta announced Auth for Personal Agents from Auth0 in beta on November 23, 2026. It adds consent controls and time-limited permissions for consumer AI agents that shop for people, and supports Sierra's Personal Agent Protocol. [source: https://www.okta.com/newsroom/press-releases/okta-introduces-auth-for-personal-agents-to-secure-agentic-commerce-transactions/]
 - 2026-11-17 — Pydantic AI (release, high impact): Pydantic AI 2.70.0, released November 17, 2026, fixes GHSA-m4cr-m4qc-9hh3 (quadratic-time ANSI stripping in ToolOutputLimits) and GHSA-5m5q-5qj4-gx9h (backtracking in the JWT redaction pattern), both rated high, in pydantic-ai-harness 0.70.0. [source: https://github.com/pydantic/pydantic-ai/releases/tag/v2.70.0]
 - 2026-11-17 — Microsoft Entra Agent ID (feature, high impact): Microsoft said on November 17, 2026 that Entra Agent ID for discovered local agents is in preview and automated lifecycle management of agent identities is generally available. An out-of-the-box policy disables agent identities inactive for 60 days. [source: https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-entra-helps-you-stay-ahead-/4556456]
 - 2026-11-17 — Microsoft 365 Copilot (feature, high impact): Microsoft said on November 17, 2026 that Home and Office in Copilot are generally available, while Home's Today feature is in private preview. Copilot Code is due to be generally available in the coming weeks. [source: https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/]

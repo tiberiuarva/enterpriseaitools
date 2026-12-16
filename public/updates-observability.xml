@@ -2,64 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-observability.xml</id>
   <title>enterpriseai.tools weekly updates — observability</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-observability.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-05</id>
-    <title>Langfuse 4.99.0 adds MCP gateway and dockable Halo agent</title>
-    <updated>2026-12-15T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-05" />
-    <summary>Langfuse v4.99.0, released December 15, 2026, ships a stateless MCP 2026-07-28 gateway with toolset-scoped API keys, a dockable Halo in-app agent with auto-approval mode, and post-quantum TLS key exchange in Docker web and worker images.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="observability, feature, medium" />
-    <source>
-      <id>https://github.com/langfuse/langfuse/releases/tag/v4.99.0</id>
-      <title>Langfuse v4.99.0 release notes</title>
-      <link href="https://github.com/langfuse/langfuse/releases/tag/v4.99.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-13</id>
-    <title>Opik 2.4.24 released</title>
-    <updated>2026-12-15T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-13" />
-    <summary>Opik 2.4.24, released December 15, 2026, adds trace and span count metrics to dataset experiments and fixes LiteLLM callback compatibility. Available on PyPI.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="observability, release, low" />
-    <source>
-      <id>https://github.com/comet-ml/opik/releases/tag/2.4.24</id>
-      <title>Release 2.4.24 · comet-ml/opik</title>
-      <link href="https://github.com/comet-ml/opik/releases/tag/2.4.24" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-04</id>
-    <title>Arize Phoenix 23.0.0 reworks online evaluations in a breaking change</title>
-    <updated>2026-12-11T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-04" />
-    <summary>Arize Phoenix v23.0.0, released December 11, 2026, overhauls online project evaluations in a breaking change, adds a REST endpoint for cloning prompts, and updates arize-phoenix-client and arize-phoenix-evals to 4.0.0.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="observability, release, medium" />
-    <source>
-      <id>https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0</id>
-      <title>arize-phoenix v23.0.0 release notes</title>
-      <link href="https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-09-03</id>
-    <title>MLflow 3.18.1 fixes UI CVEs and tightens AI Gateway access control</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-09-01</id>
+    <title>LangChain launches LangSmith Managed Agents</title>
     <updated>2026-12-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-03" />
-    <summary>MLflow 3.18.1, released December 9, 2026, upgrades probe-image-size and papaparse UI dependencies to fix vulnerabilities, adds cross-origin request blocking for AI Gateway routes, caps OTLP request body decompressed size, and tightens permission checks for gateway secrets.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-01" />
+    <summary>LangChain announced LangSmith Managed Agents on December 9, 2026. It bundles the Deep Agents harness with LangSmith Agent Server, adds memory, schedules, auth and governance controls such as egress controls and kill switches, and deploys on Cloud, BYOC or self-hosted.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="observability, release, medium" />
+    <category term="observability, feature, high" />
     <source>
-      <id>https://github.com/mlflow/mlflow/releases/tag/v3.18.1</id>
-      <title>MLflow v3.18.1 release notes</title>
-      <link href="https://github.com/mlflow/mlflow/releases/tag/v3.18.1" />
+      <id>https://www.langchain.com/blog/langsmith-managed-agents</id>
+      <title>Introducing LangSmith Managed Agents</title>
+      <link href="https://www.langchain.com/blog/langsmith-managed-agents" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-30-01</id>
+    <title>Datadog launches an AI Control Plane</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-30-01" />
+    <summary>Datadog announced an AI Control Plane on November 30, 2026. Insights for Agent Observability, AI Guard and AI Costs for Cloud Cost Management are generally available, and AI Gateway is in limited availability.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, feature, high" />
+    <source>
+      <id>https://www.datadoghq.com/newsroom/press-releases/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/</id>
+      <title>Datadog Makes Operations Fully Autonomous with New Bits AI Capabilities and AI Control Plane</title>
+      <link href="https://www.datadoghq.com/newsroom/press-releases/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/" />
     </source>
   </entry>
   <entry>

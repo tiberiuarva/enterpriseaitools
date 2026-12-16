@@ -2,36 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agent-identity.xml</id>
   <title>enterpriseai.tools weekly updates — agent-identity</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agent-identity.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-04</id>
-    <title>Saviynt launches Agent Identity Authority for verified agent-to-agent delegation</title>
-    <updated>2026-12-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-04" />
-    <summary>Saviynt announced Agent Identity Authority December 7, 2026. It gives every agent a verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when revoked. Also ships Zuma MCP and CrowdStrike integrations.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-04</id>
+    <title>SailPoint governs agent identities through AgentCore Gateway</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-04" />
+    <summary>SailPoint announced on December 1, 2026 that its separate Agentic Fabric product uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are GA; an IAM account access manager integration is due in December 2026.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agent-identity, feature, high" />
+    <category term="agent-identity, feature, medium" />
     <source>
-      <id>https://saviynt.com/blog/securing-ai-actions</id>
-      <title>Saviynt Launches Agent Identity Authority</title>
-      <link href="https://saviynt.com/blog/securing-ai-actions" />
+      <id>https://www.sailpoint.com/press-releases/sailpoint-aws-ai-agent-identity-security</id>
+      <title>SailPoint Collaborates with AWS to Secure and Govern AI Agent Identities in Real-time</title>
+      <link href="https://www.sailpoint.com/press-releases/sailpoint-aws-ai-agent-identity-security" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-03-01</id>
-    <title>Entra Agent ID lifecycle policies reach GA; local agent discovery in preview</title>
-    <updated>2026-12-03T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-01" />
-    <summary>Microsoft Entra Agent ID lifecycle policies became GA December 3, 2026, requiring Entra ID P1 or M365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable ownerless agents. Local agent discovery for 60 agent types including Claude Code entered preview.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-23-02</id>
+    <title>Auth0 opens a beta of Auth for Personal Agents</title>
+    <updated>2026-11-23T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-23-02" />
+    <summary>Okta announced Auth for Personal Agents from Auth0 in beta on November 23, 2026. It adds consent controls and time-limited permissions for consumer AI agents that shop for people, and supports Sierra&apos;s Personal Agent Protocol.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agent-identity, feature, high" />
+    <category term="agent-identity, feature, medium" />
     <source>
-      <id>https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459</id>
-      <title>What&apos;s new in Microsoft Entra: December 2026</title>
-      <link href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459" />
+      <id>https://www.okta.com/newsroom/press-releases/okta-introduces-auth-for-personal-agents-to-secure-agentic-commerce-transactions/</id>
+      <title>Okta introduces Auth for Personal Agents</title>
+      <link href="https://www.okta.com/newsroom/press-releases/okta-introduces-auth-for-personal-agents-to-secure-agentic-commerce-transactions/" />
     </source>
   </entry>
   <entry>

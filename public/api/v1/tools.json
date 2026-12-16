@@ -4,7 +4,7 @@
   "datasetLicense": "MIT",
   "datasetLicenseNote": "Publication licence for this dataset file. Each record's own licence is in its `license` field.",
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-15",
   "count": 101,
   "tools": [
     {
@@ -702,8 +702,8 @@
       "license": "MIT",
       "githubUrl": "https://github.com/microsoft/agent-framework",
       "githubStars": 13498,
-      "version": "1.28.0",
-      "lastRelease": "2026-12-15",
+      "version": "1.27.0",
+      "lastRelease": "2026-12-08",
       "docsUrl": "https://learn.microsoft.com/en-us/agent-framework/",
       "pricingModel": "free",
       "status": "active",
@@ -903,7 +903,7 @@
       "practitionerNote": "Promising TypeScript-first framework for product teams that want modern developer ergonomics, but enterprise proof points are still earlier than older stacks.",
       "logoSourceUrl": "https://mastra.ai/",
       "logoUrl": "/logos/mastra.png",
-      "lastRelease": "2026-12-09",
+      "lastRelease": "2026-12-10",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -1547,7 +1547,7 @@
       ],
       "githubUrl": "https://github.com/n8n-io/n8n",
       "githubStars": 204144,
-      "version": "3.6.4",
+      "version": "2.48.7",
       "docsUrl": "https://docs.n8n.io/",
       "websiteUrl": "https://n8n.io/",
       "pricingModel": "freemium",
@@ -1569,7 +1569,7 @@
         "gcp"
       ],
       "practitionerNote": "Often the fastest path for ops-heavy teams that want broad integrations and self-hosting, though complex enterprise controls may need extra discipline around change management.",
-      "lastRelease": "2026-12-14",
+      "lastRelease": "2026-11-20",
       "governance": {
         "dataResidency": {
           "status": "partial",
@@ -1637,7 +1637,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/paperclipai/paperclip",
       "githubStars": 80570,
-      "version": "2026.1214.0",
+      "version": "v2026.1214.0",
       "lastRelease": "2026-12-14",
       "docsUrl": "https://paperclip.ing/docs",
       "websiteUrl": "https://paperclip.ing/",
@@ -1723,7 +1723,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/langflow-ai/langflow",
       "githubStars": 154700,
-      "version": "1.14.1",
+      "version": "1.14.0",
       "docsUrl": "https://docs.langflow.org/",
       "pricingModel": "free",
       "status": "active",
@@ -1744,7 +1744,7 @@
         "gcp"
       ],
       "practitionerNote": "Useful for visual experimentation and internal workflow builds, though larger enterprise rollouts should validate long-term governance and platform direction after the IBM/DataStax shift.",
-      "lastRelease": "2026-12-15",
+      "lastRelease": "2026-12-08",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -4900,8 +4900,8 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/comet-ml/opik",
-      "version": "2.4.24",
-      "lastRelease": "2026-12-15",
+      "version": "2.2.152",
+      "lastRelease": "2026-11-20",
       "docsUrl": "https://www.comet.com/docs/opik/quickstart",
       "websiteUrl": "https://www.comet.com/site/pricing/",
       "pricing": "Open source is free. Cloud: Free $0 (25k spans/month, 10 members), Pro $19/month (100k spans/month), Enterprise custom.",
@@ -5328,8 +5328,8 @@
       "license": "Apache 2.0 (CLI); Proprietary (cloud)",
       "licenseWarning": "Only the Codex CLI in openai/codex is Apache 2.0. Codex Cloud, the ChatGPT app surfaces and the models it calls are proprietary OpenAI services under ChatGPT or API terms.",
       "githubUrl": "https://github.com/openai/codex",
-      "version": "0.178.0",
-      "lastRelease": "2026-12-15",
+      "version": "0.177.4",
+      "lastRelease": "2026-12-12",
       "docsUrl": "https://learn.chatgpt.com/docs",
       "websiteUrl": "https://learn.chatgpt.com/docs/pricing",
       "pricing": "Included in ChatGPT Free, Go ($8/mo), Plus ($20/mo), Pro (from $100/mo), Business ($20/user/mo annual, 2+ users) and Enterprise/Edu (contact sales); or API-key usage at API rates.",
@@ -7616,8 +7616,8 @@
       ],
       "license": "MIT",
       "githubUrl": "https://github.com/pydantic/pydantic-ai",
-      "version": "2.81.0",
-      "lastRelease": "2026-12-11",
+      "version": "2.71.0",
+      "lastRelease": "2026-11-19",
       "docsUrl": "https://pydantic.dev/docs/ai/overview/",
       "pricingModel": "freemium",
       "languages": [
@@ -7695,8 +7695,8 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/strands-agents/harness-sdk",
-      "version": "1.70.0",
-      "lastRelease": "2026-12-15",
+      "version": "1.65.0",
+      "lastRelease": "2026-11-13",
       "docsUrl": "https://strandsagents.com/",
       "pricingModel": "free",
       "languages": [
@@ -8089,7 +8089,8 @@
         "reviewedAt": "2026-09-30"
       },
       "cloudBadgeReviewedAt": "2026-09-30",
-      "pricingModel": "contact"
+      "pricingModel": "contact",
+      "statusNote": "F5 agreed on 2026-12-03 to acquire Zenity, with closing expected in F5's second quarter of fiscal 2027 subject to regulatory approvals."
     },
     {
       "id": "prisma-airs",
@@ -8183,7 +8184,7 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/NVIDIA/NemoClaw",
-      "version": "0.1.0",
+      "version": "0.0.145",
       "docsUrl": "https://docs.nvidia.com/nemoclaw/latest/",
       "pricingModel": "free",
       "status": "active",
@@ -8194,8 +8195,8 @@
         "agent-security",
         "openclaw"
       ],
-      "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its recent 0.1 stable release and fast release cadence make it a pilot tool, not yet a production control.",
-      "lastRelease": "2026-12-04",
+      "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its alpha status and rapid 0.0.x release cadence make it a pilot tool, not a production control.",
+      "lastRelease": "2026-11-18",
       "logoKind": "fallback",
       "logoNotes": "Fallback: no reviewed logo asset sourced yet.",
       "logoReviewedAt": "2026-09-30",
