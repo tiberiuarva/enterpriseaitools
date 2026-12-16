@@ -428,7 +428,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/crewAIInc/crewAI/main/LICENSE",
           "level": "low"
         },
@@ -511,7 +511,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Code MIT (docs CC BY 4.0) \u2014 permissive, OSI-approved.",
+          "detail": "Code MIT (docs CC BY 4.0) — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/microsoft/autogen/blob/main/LICENSE-CODE",
           "level": "low"
         },
@@ -592,7 +592,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/run-llama/llama_index/main/LICENSE",
           "level": "low"
         },
@@ -674,7 +674,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/microsoft/semantic-kernel/main/LICENSE",
           "level": "low"
         },
@@ -762,7 +762,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/microsoft/agent-framework/main/LICENSE",
           "level": "low"
         },
@@ -843,7 +843,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/langchain-ai/langgraph/main/LICENSE",
           "level": "low"
         },
@@ -1018,7 +1018,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/openai/openai-agents-python/main/LICENSE",
           "level": "low"
         },
@@ -1097,7 +1097,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/Eigenwise/atomic-agents/main/LICENSE",
           "level": "low"
         },
@@ -1180,7 +1180,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
+          "detail": "Apache-2.0 — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/i-am-bee/beeai-framework/blob/main/LICENSE",
           "level": "low"
         },
@@ -1695,7 +1695,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/paperclipai/paperclip?tab=MIT-1-ov-file",
           "level": "low"
         },
@@ -1776,7 +1776,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/langflow-ai/langflow/blob/main/LICENSE",
           "level": "low"
         },
@@ -1861,7 +1861,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Modified Apache-2.0 \u2014 adds multi-tenant and branding restrictions, outside OSI Apache-2.0.",
+          "detail": "Modified Apache-2.0 — adds multi-tenant and branding restrictions, outside OSI Apache-2.0.",
           "sourceUrl": "https://github.com/langgenius/dify/blob/main/LICENSE",
           "level": "medium"
         },
@@ -1889,7 +1889,7 @@
           "direction": "restrictive",
           "sourceUrl": "https://github.com/FlowiseAI/Flowise/commits/main/LICENSE.md",
           "sourceTitle": "FlowiseAI/Flowise LICENSE.md commit history",
-          "notes": "Both licenses are permissive and OSI-approved \u2014 a minor technical tightening (NOTICE preservation, explicit patent grant), not a source-available shift."
+          "notes": "Both licenses are permissive and OSI-approved — a minor technical tightening (NOTICE preservation, explicit patent grant), not a source-available shift."
         }
       ],
       "githubUrl": "https://github.com/FlowiseAI/Flowise",
@@ -2036,7 +2036,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
+          "detail": "Apache-2.0 — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/deepset-ai/haystack/blob/main/LICENSE",
           "level": "low"
         },
@@ -2116,7 +2116,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/Ironclad/rivet/blob/main/LICENSE",
           "level": "low"
         },
@@ -2532,7 +2532,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
+          "detail": "Apache-2.0 — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails/blob/main/LICENSE.md",
           "level": "low"
         },
@@ -2613,7 +2613,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
+          "detail": "Apache-2.0 — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/guardrails-ai/guardrails/blob/main/LICENSE",
           "level": "low"
         },
@@ -2693,7 +2693,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive; note maintenance-mode operational risk.",
+          "detail": "MIT — permissive; note maintenance-mode operational risk.",
           "sourceUrl": "https://github.com/protectai/llm-guard/blob/main/LICENSE",
           "level": "low"
         },
@@ -2772,7 +2772,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 \u2014 permissive; archived (abandonment risk).",
+          "detail": "Apache-2.0 — permissive; archived (abandonment risk).",
           "sourceUrl": "https://github.com/protectai/rebuff/blob/main/LICENSE",
           "level": "low"
         },
@@ -4077,7 +4077,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT (Copyright OpenClaw Foundation) \u2014 permissive, OSI-approved.",
+          "detail": "MIT (Copyright OpenClaw Foundation) — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/LICENSE",
           "level": "low"
         },
@@ -4534,7 +4534,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT (Copyright Nous Research) \u2014 permissive, OSI-approved.",
+          "detail": "MIT (Copyright Nous Research) — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
           "level": "low"
         },
@@ -4613,7 +4613,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://github.com/nanocoai/nanoclaw/blob/main/LICENSE",
           "level": "low"
         },
@@ -6432,7 +6432,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT (main branch LICENSE) \u2014 permissive, OSI-approved. Paid features are in the hosted plans, not the repo.",
+          "detail": "MIT (main branch LICENSE) — permissive, OSI-approved. Paid features are in the hosted plans, not the repo.",
           "sourceUrl": "https://raw.githubusercontent.com/Portkey-AI/gateway/main/LICENSE",
           "level": "low"
         },
@@ -6750,7 +6750,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache 2.0 \u2014 permissive, OSI-approved; Linux Foundation project.",
+          "detail": "Apache 2.0 — permissive, OSI-approved; Linux Foundation project.",
           "sourceUrl": "https://raw.githubusercontent.com/agentgateway/agentgateway/main/LICENSE",
           "level": "low"
         },
@@ -6829,7 +6829,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved (copyright Docker).",
+          "detail": "MIT — permissive, OSI-approved (copyright Docker).",
           "sourceUrl": "https://raw.githubusercontent.com/docker/mcp-gateway/main/LICENSE",
           "level": "low"
         },
@@ -7667,7 +7667,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT \u2014 permissive, OSI-approved.",
+          "detail": "MIT — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/pydantic/pydantic-ai/main/LICENSE",
           "level": "low"
         },
@@ -7750,7 +7750,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache 2.0 (LICENSE.APACHE, copyright Amazon.com, Inc.) \u2014 permissive, OSI-approved.",
+          "detail": "Apache 2.0 (LICENSE.APACHE, copyright Amazon.com, Inc.) — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/strands-agents/harness-sdk/main/LICENSE.APACHE",
           "level": "low"
         },
@@ -7920,7 +7920,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT server \u2014 permissive, OSI-approved; Temporal Cloud is proprietary SaaS.",
+          "detail": "MIT server — permissive, OSI-approved; Temporal Cloud is proprietary SaaS.",
           "sourceUrl": "https://raw.githubusercontent.com/temporalio/temporal/main/LICENSE",
           "level": "low"
         },
@@ -8188,7 +8188,7 @@
         "agent-security",
         "openclaw"
       ],
-      "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its alpha status and rapid 0.0.x release cadence make it a pilot tool, not a production control.",
+      "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its recent 0.1 stable release and fast release cadence make it a pilot tool, not yet a production control.",
       "lastRelease": "2026-12-04",
       "logoKind": "fallback",
       "logoNotes": "Fallback: no reviewed logo asset sourced yet.",
@@ -8231,7 +8231,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache 2.0 \u2014 permissive, OSI-approved.",
+          "detail": "Apache 2.0 — permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/NemoClaw/main/LICENSE",
           "level": "low"
         },

@@ -9,9 +9,9 @@
       "category": "assistants",
       "type": "feature",
       "title": "Salesforce integration and SSH sessions reach GA in Claude Enterprise",
-      "summary": "Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines. Voice in Claude Code entered beta.",
+      "summary": "Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines.",
       "sourceUrl": "https://claude.com/changelog",
-      "sourceTitle": "Claude changelog \u2014 December 15, 2026",
+      "sourceTitle": "Claude changelog — December 15, 2026",
       "impact": "medium"
     },
     {
@@ -35,7 +35,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Copilot code review Max effort, Adaptive effort, and security scans reach GA",
-      "summary": "GitHub Copilot code review Max effort, Adaptive effort (auto-selects review depth by PR complexity), Secret Protection AI Scan, dependency vulnerability scan, and license compliance scan all reached general availability on December 15, 2026. Adaptive effort becomes the default review mode on January 14, 2027.",
+      "summary": "GitHub Copilot code review Max effort, Adaptive effort, Secret Protection AI Scan, dependency vulnerability scan, and license compliance scan reached GA December 15, 2026. Adaptive effort becomes the default review mode on January 14, 2027.",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
       "sourceTitle": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
       "impact": "high"
@@ -74,9 +74,9 @@
       "category": "orchestration",
       "type": "deprecation",
       "title": "LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components",
-      "summary": "LangFlow 1.14.0, released December 8, 2026 (latest stable 1.14.1), retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.",
-      "sourceUrl": "https://github.com/langflow-ai/langflow/releases",
-      "sourceTitle": "LangFlow releases",
+      "summary": "LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.",
+      "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1",
+      "sourceTitle": "Release v1.14.1 · langflow-ai/langflow",
       "impact": "high"
     },
     {
@@ -111,9 +111,9 @@
       "toolId": "microsoft-foundry-agent-service",
       "toolName": "Microsoft Foundry Agent Service",
       "category": "agents",
-      "type": "feature",
+      "type": "model-addition",
       "title": "GPT-6.3 Astra broadly available in Microsoft Foundry",
-      "summary": "GPT-6.3 Astra became broadly available in Microsoft Foundry on December 15, 2026, offering stronger agentic coding and more efficient high-effort reasoning versus GPT-6.2 Astra. It maintains continuity with existing Responses API prompts. Persistent mode and audio/video perception are listed as coming soon.",
+      "summary": "GPT-6.3 Astra became broadly available in Microsoft Foundry December 15, 2026, with stronger agentic coding and efficient high-effort reasoning versus GPT-6.2 Astra. Maintains Responses API prompt continuity. Persistent mode and audio/video perception are coming soon.",
       "sourceUrl": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
       "sourceTitle": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
       "impact": "medium"
@@ -126,7 +126,7 @@
       "category": "assistants",
       "type": "release",
       "title": "Codex CLI 0.178.0 makes GPT-6.3 Astra the default and adds /goal",
-      "summary": "OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts at 70% and 85% of limit.",
+      "summary": "OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts.",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
       "sourceTitle": "Codex rust-v0.178.0 release notes",
       "impact": "medium"
@@ -139,7 +139,7 @@
       "category": "agents",
       "type": "release",
       "title": "Strands Agents 1.70.0 (Python) and 1.29.0 (TypeScript) ship breaking changes",
-      "summary": "Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff with jitter.",
+      "summary": "Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff.",
       "sourceUrl": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0",
       "sourceTitle": "Strands Agents python/v1.70.0 release notes",
       "impact": "medium"
@@ -158,6 +158,19 @@
       "impact": "low"
     },
     {
+      "id": "update-2026-12-15-13",
+      "date": "2026-12-15",
+      "toolId": "opik",
+      "toolName": "Opik",
+      "category": "observability",
+      "type": "release",
+      "title": "Opik 2.4.24 released",
+      "summary": "Opik 2.4.24, released December 15, 2026, adds trace and span count metrics to dataset experiments and fixes LiteLLM callback compatibility. Available on PyPI.",
+      "sourceUrl": "https://github.com/comet-ml/opik/releases/tag/2.4.24",
+      "sourceTitle": "Release 2.4.24 · comet-ml/opik",
+      "impact": "low"
+    },
+    {
       "id": "update-2026-12-14-01",
       "date": "2026-12-14",
       "toolId": "chatgpt-enterprise",
@@ -165,7 +178,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "OpenAI Skydive brings 10x-faster computer use to macOS",
-      "summary": "OpenAI launched Skydive on December 14, 2026, a new interface in the ChatGPT macOS desktop app that lets ChatGPT see the screen, click, type, and navigate apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.",
+      "summary": "OpenAI launched Skydive December 14, 2026, a ChatGPT macOS desktop interface that sees the screen, clicks, types, and navigates apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.",
       "sourceUrl": "https://openai.com/index/meet-skydive/",
       "sourceTitle": "Meet Skydive | OpenAI",
       "impact": "high"
@@ -178,7 +191,7 @@
       "category": "assistants",
       "type": "release",
       "title": "Claude Code 2.1.347 adds /eval-builder and enterprise device sign-in",
-      "summary": "Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta (tests /code-review against past pull requests on paid plans), /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents.",
+      "summary": "Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta, /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents.",
       "sourceUrl": "https://code.claude.com/docs/en/changelog",
       "sourceTitle": "Claude Code changelog",
       "impact": "medium"
@@ -204,10 +217,36 @@
       "category": "assistants",
       "type": "feature",
       "title": "Claude Enterprise Plugins API reaches general availability",
-      "summary": "Anthropic said on December 14, 2026 that the Plugins API is generally available for Enterprise admins, who can now inventory and control plugins through their own tools. A model router beta also lets eligible Enterprise admins have Claude select the model and effort level for each chat.",
+      "summary": "Anthropic said December 14, 2026 that the Plugins API is generally available for Enterprise admins, who can now inventory and control plugins through their own tools. A model router beta lets eligible Enterprise admins have Claude auto-select the model and effort level per chat.",
       "sourceUrl": "https://claude.com/changelog",
-      "sourceTitle": "Claude changelog \u2014 December 14, 2026",
+      "sourceTitle": "Claude changelog — December 14, 2026",
       "impact": "medium"
+    },
+    {
+      "id": "update-2026-12-14-05",
+      "date": "2026-12-14",
+      "toolId": "n8n",
+      "toolName": "n8n",
+      "category": "orchestration",
+      "type": "release",
+      "title": "n8n 3.6.4 — first 3.x stable release",
+      "summary": "n8n 3.6.4 (December 14, 2026) is the first stable 3.x release. Breaking: Python and JavaScript code node runtime upgraded; eval sandbox removed. Adds native MCP client node, structured output, and tool-call inspector. See the 3.0 migration guide before upgrading from 2.x.",
+      "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4",
+      "sourceTitle": "Release n8n@3.6.4 · n8n-io/n8n",
+      "impact": "medium"
+    },
+    {
+      "id": "update-2026-12-14-06",
+      "date": "2026-12-14",
+      "toolId": "paperclip",
+      "toolName": "Paperclip",
+      "category": "control-planes",
+      "type": "release",
+      "title": "Paperclip 2026.1214.0 released",
+      "summary": "Paperclip 2026.1214.0, released December 14, 2026, is a CalVer maintenance release with stability and performance fixes. Available on GitHub.",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0",
+      "sourceTitle": "Release 2026.1214.0 · paperclipai/paperclip",
+      "impact": "low"
     },
     {
       "id": "update-2026-12-12-01",
@@ -228,7 +267,7 @@
       "toolId": "chatgpt-enterprise",
       "toolName": "ChatGPT Enterprise",
       "category": "assistants",
-      "type": "release",
+      "type": "model-addition",
       "title": "GPT-6.3 Astra is available in ChatGPT and the API",
       "summary": "OpenAI introduced GPT-6.3 Astra on December 11, 2026, available to Plus, Pro, Business, Edu, and Enterprise users in ChatGPT and as gpt-6.3-astra in the API at $8/M input and $40/M output tokens. It leads agentic coding benchmarks and can process hour-long videos.",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -308,7 +347,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Databricks Genie for Financial Services generally available on Marketplace",
-      "summary": "Databricks launched Genie for Financial Services on December 10, 2026, the first Genie for Industries offering. Five Genie Context Engines cover credit risk, finance and treasury, anti-money laundering, underwriting and actuarial, and investment research. Available via Databricks Marketplace.",
+      "summary": "Databricks launched Genie for Financial Services December 10, 2026, the first Genie for Industries offering. Five Context Engines cover credit risk, treasury, anti-money laundering, underwriting, and investment research. Available via Databricks Marketplace.",
       "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services",
       "sourceTitle": "Databricks Launches Genie for Financial Services",
       "impact": "medium"
@@ -334,7 +373,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Gemini agent for business expands globally with Workspace and third-party integrations",
-      "summary": "Google CEO Sundar Pichai announced on December 9, 2026 that the Gemini agent for business is now available globally in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack without file transfers. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly.",
+      "summary": "Google announced December 9, 2026 that the Gemini agent for business is globally available in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly.",
       "sourceUrl": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
       "sourceTitle": "Bringing the Gemini agent to businesses everywhere",
       "impact": "high"
@@ -373,7 +412,7 @@
       "category": "agents",
       "type": "release",
       "title": "OpenAI Agents SDK 0.27.0 adds call_id to realtime tool events",
-      "summary": "OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry, and SQLite history skips JSON null rows.",
+      "summary": "OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
       "sourceTitle": "OpenAI Agents SDK v0.27.0 release notes",
       "impact": "low"
@@ -399,9 +438,9 @@
       "category": "gateways",
       "type": "funding",
       "title": "LiteLLM raises $24.7M Series A led by Kleiner Perkins",
-      "summary": "LiteLLM announced a $24.7M Series A on December 8, 2026 led by Kleiner Perkins, with First Harmonic, YC, Gravity Fund, and Pioneer Fund also participating. The company reports $25M ARR (6\u00d7 growth in 12 months), 500M+ Docker pulls, and use by over 50% of the Fortune 500.",
+      "summary": "LiteLLM announced a $24.7M Series A on December 8, 2026 led by Kleiner Perkins, with First Harmonic, YC, Gravity Fund, and Pioneer Fund also participating. The company reports $25M ARR (6× growth in 12 months), 500M+ Docker pulls, and use by over 50% of the Fortune 500.",
       "sourceUrl": "https://docs.litellm.ai/blog/series-a-and-platform-teams",
-      "sourceTitle": "Series A and Platform Teams \u2013 LiteLLM blog",
+      "sourceTitle": "Series A and Platform Teams – LiteLLM blog",
       "impact": "high"
     },
     {
@@ -427,7 +466,7 @@
       "title": "Cursor Cloud Agents gain multiplayer steering from Slack, Teams, and GitHub",
       "summary": "Cursor said on December 7, 2026 that Cloud Agents are built for multiplayer teamwork. Teammates can mention @Build in Slack or Microsoft Teams, or @cursor on GitHub PRs, to steer a running agent. Agents act under the steering teammate's auth, attribution, and billing.",
       "sourceUrl": "https://www.cursor.com/changelog",
-      "sourceTitle": "Cursor changelog \u2014 December 7, 2026",
+      "sourceTitle": "Cursor changelog — December 7, 2026",
       "impact": "high"
     },
     {
@@ -451,7 +490,7 @@
       "category": "always-on-agents",
       "type": "feature",
       "title": "Meta Muse launches in the European Union",
-      "summary": "Meta said on December 7, 2026 that Muse is available in the EU from that date for users aged 18 or older on iOS, Android, and muse.ai. Muse can send emails, book travel, build custom spaces, and connect to services such as Instagram and calendar. Use of interactions for training is optional.",
+      "summary": "Meta said December 7, 2026 that Muse is available in the EU for users 18+ on iOS, Android, and muse.ai. It can send emails, book travel, build custom spaces, and connect to Instagram and calendar. Use of interactions for training is optional.",
       "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
       "sourceTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
       "impact": "high"
@@ -464,7 +503,7 @@
       "category": "agent-identity",
       "type": "feature",
       "title": "Saviynt launches Agent Identity Authority for verified agent-to-agent delegation",
-      "summary": "Saviynt announced Agent Identity Authority at Gartner IAM on December 7, 2026. It gives every agent a cryptographically verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when an agent's authority is revoked. Also ships Zuma MCP and CrowdStrike integrations.",
+      "summary": "Saviynt announced Agent Identity Authority December 7, 2026. It gives every agent a verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when revoked. Also ships Zuma MCP and CrowdStrike integrations.",
       "sourceUrl": "https://saviynt.com/blog/securing-ai-actions",
       "sourceTitle": "Saviynt Launches Agent Identity Authority",
       "impact": "high"
@@ -477,7 +516,7 @@
       "category": "orchestration",
       "type": "feature",
       "title": "Lakeflow Jobs multiple triggers and task-repair reach general availability",
-      "summary": "Databricks Lakeflow Jobs multiple triggers became generally available on December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release made it possible to repair finished tasks in a running job while remaining tasks continue executing.",
+      "summary": "Databricks Lakeflow Jobs multiple triggers became generally available December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release allows repairing finished tasks in a running job while remaining tasks continue.",
       "sourceUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
       "sourceTitle": "Databricks December 2026 release notes",
       "impact": "low"
@@ -516,7 +555,7 @@
       "category": "gateways",
       "type": "feature",
       "title": "AI guardrails on Unity Gateway model and MCP services now in Beta",
-      "summary": "Databricks added AI guardrails as ABAC policies on Unity Gateway model, model provider, and MCP services on December 4, 2026 (Beta). Guardrails can be attached at catalog, schema, metastore, or service level, bringing governance parity between Unity Catalog data controls and AI gateway traffic.",
+      "summary": "Databricks added AI guardrails as ABAC policies on Unity Gateway model, model provider, and MCP services December 4, 2026 (Beta). Attachable at catalog, schema, metastore, or service level, bringing governance parity between Unity Catalog data controls and AI gateway traffic.",
       "sourceUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
       "sourceTitle": "Databricks December 2026 release notes",
       "impact": "medium"
@@ -535,6 +574,19 @@
       "impact": "medium"
     },
     {
+      "id": "update-2026-12-04-03",
+      "date": "2026-12-04",
+      "toolId": "beeai-framework",
+      "toolName": "BeeAI Framework",
+      "category": "agents",
+      "type": "release",
+      "title": "BeeAI Framework 0.1.87 released",
+      "summary": "BeeAI Framework 0.1.87, released December 4, 2026, is a maintenance release with bug fixes and dependency updates. Available on PyPI.",
+      "sourceUrl": "https://github.com/i-am-bee/beeai-framework/releases/tag/0.1.87",
+      "sourceTitle": "Release 0.1.87 · i-am-bee/beeai-framework",
+      "impact": "low"
+    },
+    {
       "id": "update-2026-12-03-01",
       "date": "2026-12-03",
       "toolId": "microsoft-entra-agent-id",
@@ -542,7 +594,7 @@
       "category": "agent-identity",
       "type": "feature",
       "title": "Entra Agent ID lifecycle policies reach GA; local agent discovery in preview",
-      "summary": "Microsoft Entra Agent ID lifecycle policies became generally available on December 3, 2026, requiring Entra ID P1 or Microsoft 365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable or delete ownerless agents. Local agent discovery for 60 agent types including Claude Code and Copilot CLI entered public preview.",
+      "summary": "Microsoft Entra Agent ID lifecycle policies became GA December 3, 2026, requiring Entra ID P1 or M365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable ownerless agents. Local agent discovery for 60 agent types including Claude Code entered preview.",
       "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
       "sourceTitle": "What's new in Microsoft Entra: December 2026",
       "impact": "high"
@@ -568,9 +620,9 @@
       "category": "assistants",
       "type": "feature",
       "title": "Claude runs on-premises in customer data centers via AWS AI Factories",
-      "summary": "Announced at AWS re:Invent on December 2, 2026, Claude can now run fully on-premises in a customer's own data center through Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team.",
+      "summary": "Announced at AWS re:Invent December 2, 2026: Claude can now run fully on-premises in a customer's own data center via Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team.",
       "sourceUrl": "https://claude.com/changelog/claude-via-aws-ai-factories",
-      "sourceTitle": "Claude via AWS AI Factories \u2013 Anthropic changelog",
+      "sourceTitle": "Claude via AWS AI Factories – Anthropic changelog",
       "impact": "high"
     },
     {
@@ -593,10 +645,10 @@
       "toolName": "agentgateway",
       "category": "gateways",
       "type": "release",
-      "title": "agentgateway 1.8.0 patches cross-namespace policy bypass",
+      "title": "agentgateway 1.8.1 patches cross-namespace policy bypass",
       "summary": "agentgateway 1.8.0, released December 1, 2026, patches a cross-namespace policy bypass that skipped ReferenceGrant checks. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to keep prior behavior.",
-      "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0",
-      "sourceTitle": "agentgateway v1.8.0 release notes",
+      "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1",
+      "sourceTitle": "Release v1.8.1 · agentgateway/agentgateway",
       "impact": "high"
     },
     {
@@ -607,7 +659,7 @@
       "category": "agents",
       "type": "feature",
       "title": "Claude Managed Agents for Amazon Bedrock enters preview",
-      "summary": "AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026. The fully managed service runs Anthropic Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 AWS Regions at no additional charge beyond model and resource costs.",
+      "summary": "AWS launched Claude Managed Agents for Amazon Bedrock in preview December 1, 2026. It runs Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 Regions at no additional cost beyond model and resource fees.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
       "sourceTitle": "Claude Managed Agents for Amazon Bedrock is now available in preview",
       "impact": "high"
@@ -620,7 +672,7 @@
       "category": "agents",
       "type": "feature",
       "title": "AgentCore adds near-real-time cost visibility and 10x cheaper evaluations",
-      "summary": "Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts on December 1, 2026, alongside AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent 2026.",
+      "summary": "Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts December 1, 2026, with AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
       "sourceTitle": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
       "impact": "medium"
@@ -633,7 +685,7 @@
       "category": "agents",
       "type": "feature",
       "title": "AgentCore Runtime adds Strands Box sandboxed execution",
-      "summary": "Amazon Bedrock AgentCore Runtime now supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network activity. Deploy via the AgentCore CLI with the agent-python-strands-box-container template.",
+      "summary": "Amazon Bedrock AgentCore Runtime supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network access. Deploy via the AgentCore CLI strands-box-container template.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
       "sourceTitle": "Amazon Bedrock AgentCore runtime now supports Strands Box",
       "impact": "medium"
@@ -641,14 +693,14 @@
     {
       "id": "update-2026-12-01-05",
       "date": "2026-12-01",
-      "toolId": "aws-bedrock-agents",
-      "toolName": "Amazon Bedrock Agents",
-      "category": "agents",
-      "type": "feature",
+      "toolId": "aws-bedrock",
+      "toolName": "Amazon Bedrock",
+      "category": "platforms",
+      "type": "model-addition",
       "title": "Amazon Ergo open-weights model launches on Bedrock at AWS re:Invent",
-      "summary": "Amazon Ergo, an open-weights model for software engineering and agentic workflows, became available on Amazon Bedrock on December 1, 2026 at $1 per million input tokens and $3 per million output tokens. It runs on Trainium3 at over 400 output tokens per second and is also available via Hugging Face.",
+      "summary": "Amazon Ergo, an open-weights model for software engineering and agentic workflows, became available on Amazon Bedrock December 1, 2026 at $1/M input and $3/M output tokens. Runs on Trainium3 at over 400 output tokens per second; also available via Hugging Face.",
       "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-      "sourceTitle": "AWS re:Invent 2026 AI news updates \u2013 About Amazon",
+      "sourceTitle": "AWS re:Invent 2026 AI news updates – About Amazon",
       "impact": "medium"
     },
     {
@@ -659,7 +711,7 @@
       "category": "governance",
       "type": "feature",
       "title": "Bedrock Guardrails adds redactInput, redactOutput, suppressOutput, interruptOutput",
-      "summary": "Amazon Bedrock Guardrails added four new AgentCore policy effects in December 2026: redactInput masks sensitive data before forwarding, redactOutput masks detected data in responses, suppressOutput withholds a full response, and interruptOutput halts a stream. Third-party guardrail providers including Check Point and Zscaler are also supported.",
+      "summary": "Amazon Bedrock Guardrails added four AgentCore policy effects: redactInput, redactOutput, suppressOutput, and interruptOutput. Each controls whether sensitive content is masked, withheld, or the stream stopped. Providers including Check Point and Zscaler are supported.",
       "sourceUrl": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
       "sourceTitle": "Release notes for Amazon Bedrock AgentCore",
       "impact": "medium"
@@ -672,7 +724,7 @@
       "category": "gateways",
       "type": "feature",
       "title": "Databricks Marketplace launches Skills as a new asset type (Beta)",
-      "summary": "Databricks introduced Skills as a new Databricks Marketplace asset type on December 1, 2026, built on Unity Gateway Skills. Providers can publish skill collections, customers install them into their own Unity Catalog, and they become usable in Genie and coding agents. NVIDIA is the first contributor.",
+      "summary": "Databricks introduced Skills as a new Marketplace asset type December 1, 2026, built on Unity Gateway Skills. Providers publish collections, customers install them into their Unity Catalog, and they become usable in Genie and coding agents. NVIDIA is the first contributor.",
       "sourceUrl": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
       "sourceTitle": "Make your agents experts with Databricks Marketplace skills",
       "impact": "medium"
@@ -685,9 +737,9 @@
       "category": "assistants",
       "type": "feature",
       "title": "Microsoft 365 Copilot now available without a Microsoft 365 subscription",
-      "summary": "Starting December 1, 2026, Microsoft lets organizations purchase Copilot without a Microsoft 365 base subscription. The standalone SKU includes models from OpenAI and Anthropic, Word/Excel/PowerPoint web apps, Chat, and enterprise security. Deeper integrations such as Work IQ remain tied to M365 licensing.",
+      "summary": "From December 1, 2026, Microsoft lets organizations purchase Copilot without a Microsoft 365 subscription. The standalone SKU includes OpenAI and Anthropic models, Word/Excel/PowerPoint web apps, Chat, and enterprise security. Deeper integrations like Work IQ remain tied to M365.",
       "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
-      "sourceTitle": "Expanding the availability of Copilot \u2013 Microsoft Copilot Blog",
+      "sourceTitle": "Expanding the availability of Copilot – Microsoft Copilot Blog",
       "impact": "medium"
     },
     {
@@ -698,7 +750,7 @@
       "category": "control-planes",
       "type": "feature",
       "title": "AI Control Tower integrates with Amazon Bedrock AgentCore at re:Invent",
-      "summary": "ServiceNow announced on December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. Capabilities are in select-customer testing.",
+      "summary": "ServiceNow announced December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. In select-customer testing.",
       "sourceUrl": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx",
       "sourceTitle": "ServiceNow brings real-time governance and management to AI agents built on AWS",
       "impact": "medium"
@@ -724,9 +776,9 @@
       "category": "assistants",
       "type": "feature",
       "title": "Google Workspace MCP servers and CLI reach general availability",
-      "summary": "Google made Workspace MCP servers and CLI generally available on November 24, 2026, covering Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From February 1, 2027, AI agents must use these MCP servers instead of REST APIs directly. Scaled-tier billing begins April 1, 2027.",
+      "summary": "Google made Workspace MCP servers and CLI generally available November 24, 2026, covering Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From February 1, 2027, AI agents must use these MCP servers instead of REST APIs. Scaled-tier billing begins April 1, 2027.",
       "sourceUrl": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-      "sourceTitle": "Workspace MCP servers and CLI, standardized usage tiers now available \u2013 Google Workspace Updates",
+      "sourceTitle": "Workspace MCP servers and CLI, standardized usage tiers now available – Google Workspace Updates",
       "impact": "medium"
     },
     {
@@ -739,7 +791,7 @@
       "title": "OpenAI Agents SDK v0.26.0 breaks Docker storage mounts",
       "summary": "OpenAI Agents SDK v0.26.0, released November 24, 2026, replaces in-container Docker storage mounts with DockerVolumeMountStrategy, requires existing sessions to be recreated, and makes JSON parameter validation opt-in. Input guardrail rejections now stop queued function tools.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
-      "sourceTitle": "Release v0.26.0 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.26.0 · openai/openai-agents-python",
       "impact": "medium"
     },
     {
@@ -830,7 +882,7 @@
       "title": "Arize Phoenix 22.0.0 adds cost tracking for decision and embedding spans",
       "summary": "Arize Phoenix 22.0.0, released November 20, 2026, calculates costs for decision and embedding spans. The release links migration notes for upgrading from v21, and the project's migration guide lists no manual steps.",
       "sourceUrl": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.0",
-      "sourceTitle": "Release arize-phoenix: v22.0.0 \u00b7 Arize-ai/phoenix",
+      "sourceTitle": "Release arize-phoenix: v22.0.0 · Arize-ai/phoenix",
       "impact": "low"
     },
     {
@@ -1363,7 +1415,7 @@
       "title": "Haystack 3.5.0 raises minimums and changes defaults",
       "summary": "Haystack 3.5.0 raises the minimum openai and pydantic versions, changes the Excel NA-handling default and the default OpenAI model (OpenAI retires gpt-5-mini on December 11, 2026), and adds OpenAI Decisions API routers.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v3.5.0",
-      "sourceTitle": "Release v3.5.0 \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Release v3.5.0 · deepset-ai/haystack",
       "impact": "medium"
     },
     {
@@ -1376,7 +1428,7 @@
       "title": "Langflow 1.13.2 continues security hardening",
       "summary": "Langflow 1.13.2 ships further security fixes, including image security updates, flow-permission enforcement for events and MCP client authentication in auto-login mode. No advisory ids are given.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.2",
-      "sourceTitle": "Release 1.13.2 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.13.2 · langflow-ai/langflow",
       "impact": "medium"
     },
     {
@@ -1753,7 +1805,7 @@
       "title": "Pydantic AI 2.66.0 fixes nine security advisories",
       "summary": "Pydantic AI 2.66.0 fixes nine advisories, two rated high: memory exhaustion from nested JSON in web fetch (GHSA-m5vj-8mcw-82qx) and a regex backtracking flaw in harness secret redaction (GHSA-mfx5-pc32-32m8). Embedding traces could record credentials.",
       "sourceUrl": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.66.0",
-      "sourceTitle": "Release v2.66.0 \u00b7 pydantic/pydantic-ai",
+      "sourceTitle": "Release v2.66.0 · pydantic/pydantic-ai",
       "impact": "high"
     },
     {
@@ -1818,7 +1870,7 @@
       "title": "Langflow 1.13.1 ships about 20 security fixes",
       "summary": "Langflow 1.13.1 lists about 20 security fixes, including MCP reserved-field protection and destination policy, confining Git and Oracle loader file access, and credential redaction in logs. 1.13.0 (October 22, 2026) added admin team and user APIs.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.1",
-      "sourceTitle": "Release 1.13.1 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.13.1 · langflow-ai/langflow",
       "impact": "high"
     },
     {
@@ -1831,7 +1883,7 @@
       "title": "MLflow 3.18.0 needs a database upgrade",
       "summary": "MLflow 3.18.0 changes search_logged_models metric sorting and drops registered_model_meta from models:/ downloads; run mlflow db upgrade before restarting. It adds an experimental Skill Registry and automatic issue detection.",
       "sourceUrl": "https://github.com/mlflow/mlflow/releases/tag/v3.18.0",
-      "sourceTitle": "Release v3.18.0 \u00b7 mlflow/mlflow",
+      "sourceTitle": "Release v3.18.0 · mlflow/mlflow",
       "impact": "medium"
     },
     {
@@ -1935,7 +1987,7 @@
       "title": "Phoenix 21.0 turns on authentication by default",
       "summary": "Arize Phoenix 21.0.0 enables authentication by default without requiring PHOENIX_SECRET, applies the configured initial admin password on upgrade, and changes the API-key and password-reset schema. A migration guide covers the upgrade.",
       "sourceUrl": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v21.0.0",
-      "sourceTitle": "Release arize-phoenix: v21.0.0 \u00b7 Arize-ai/phoenix",
+      "sourceTitle": "Release arize-phoenix: v21.0.0 · Arize-ai/phoenix",
       "impact": "high"
     },
     {
@@ -2143,7 +2195,7 @@
       "title": "agentgateway 1.7 encrypts MCP sessions by default",
       "summary": "agentgateway 1.7.0 always encrypts MCP sessions in standalone mode (older sessions are rejected), extends prompt guards to tool outputs by default, and blocks dynamic backends from reaching loopback and link-local addresses such as cloud metadata.",
       "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.7.0",
-      "sourceTitle": "Release v1.7.0 \u00b7 agentgateway/agentgateway",
+      "sourceTitle": "Release v1.7.0 · agentgateway/agentgateway",
       "impact": "high"
     },
     {
@@ -2351,7 +2403,7 @@
       "title": "Dify 1.18.0 needs a coordinated upgrade",
       "summary": "Dify 1.18.0 requires upgrading the API, workers, Agent Backend and Agent runtime images together. /runs rejects v1 requests, the old Agent AskHuman tool is removed, local sandboxes need an auth token, and source installs need Python 3.13.",
       "sourceUrl": "https://github.com/langgenius/dify/releases/tag/1.18.0",
-      "sourceTitle": "Release 1.18.0 \u00b7 langgenius/dify",
+      "sourceTitle": "Release 1.18.0 · langgenius/dify",
       "impact": "medium"
     },
     {
@@ -2364,7 +2416,7 @@
       "title": "Paperclip widens Operator role and adds model gateways",
       "summary": "Paperclip v2026.1023.0 grants the Operator role many new permissions, so member roles need review. Budgets now hold on unpriced usage by default, and teams can bring their own model gateways such as OpenRouter, Bedrock and Gemini.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1023.0",
-      "sourceTitle": "Release v2026.1023.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.1023.0 · paperclipai/paperclip",
       "impact": "medium"
     },
     {
@@ -2416,7 +2468,7 @@
       "title": "OpenClaw 2026.10.6 requires patched Node releases",
       "summary": "OpenClaw 2026.10.6 requires Node 24.22.1+ or 26.12.1+, following the October 2026 Node.js security release. `openclaw update` refuses to install on older Node versions and prints recovery guidance instead.",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.6",
-      "sourceTitle": "Release openclaw 2026.10.6 \u00b7 openclaw/openclaw",
+      "sourceTitle": "Release openclaw 2026.10.6 · openclaw/openclaw",
       "impact": "high"
     },
     {
@@ -2429,7 +2481,7 @@
       "title": "Langflow 1.12.7 ships a batch of security fixes",
       "summary": "Langflow 1.12.7 labels most of its 15 fixes as security fixes, including enforcing admin policy on public component builds and rejecting process and code loader capabilities. 1.12.8 followed on October 22, 2026 with two bug fixes.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.12.7",
-      "sourceTitle": "Release 1.12.7 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.12.7 · langflow-ai/langflow",
       "impact": "high"
     },
     {
@@ -2442,7 +2494,7 @@
       "title": "Haystack 3.4.1 drops trust in compromised emSign CAs",
       "summary": "Haystack 3.4.1 requires certifi 2026.10.19 or later (GHSA-6q48-6c7w-9gw2), because earlier certifi versions trust eMudhra/emSign certificate authorities whose private keys were compromised. Users who pin certifi should raise the pin.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v3.4.1",
-      "sourceTitle": "Release v3.4.1 \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Release v3.4.1 · deepset-ai/haystack",
       "impact": "medium"
     },
     {
@@ -2455,7 +2507,7 @@
       "title": "Phoenix 20.24.0 tightens dependency security",
       "summary": "Arize Phoenix 20.24.0 requires certifi 2026.10.18 to drop the emSign root whose intermediates were compromised, requires Node releases from the October 2026 security release, and excludes a litellm release its changelog describes as compromised.",
       "sourceUrl": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.24.0",
-      "sourceTitle": "Release arize-phoenix: v20.24.0 \u00b7 Arize-ai/phoenix",
+      "sourceTitle": "Release arize-phoenix: v20.24.0 · Arize-ai/phoenix",
       "impact": "medium"
     },
     {
@@ -2468,7 +2520,7 @@
       "title": "Strands Agents 1.62.0 makes middleware public",
       "summary": "Strands Agents Python 1.62.0 makes its middleware system public, applies invocation limits and usage tracking across a whole agent tree, adds swarm tooling and an experimental OpenAI Live provider.",
       "sourceUrl": "https://github.com/strands-agents/harness-sdk/releases/tag/python/v1.62.0",
-      "sourceTitle": "Release python/v1.62.0 \u00b7 strands-agents/harness-sdk",
+      "sourceTitle": "Release python/v1.62.0 · strands-agents/harness-sdk",
       "impact": "medium"
     },
     {
@@ -2481,7 +2533,7 @@
       "title": "Atomic Agents 2.15.0 emits OpenTelemetry GenAI spans",
       "summary": "Atomic Agents 2.15.0 tracing emits OpenTelemetry GenAI semantic-convention spans readable by any OTLP backend, depends only on opentelemetry-api, and can hide inputs and outputs. Phoenix and OpenInference become optional.",
       "sourceUrl": "https://github.com/Eigenwise/atomic-agents/releases/tag/v2.15.0",
-      "sourceTitle": "Release v2.15.0 \u00b7 Eigenwise/atomic-agents",
+      "sourceTitle": "Release v2.15.0 · Eigenwise/atomic-agents",
       "impact": "medium"
     },
     {
@@ -2598,7 +2650,7 @@
       "title": "Pydantic AI 2.58.0 fixes MCP credential leak in traces",
       "summary": "Pydantic AI 2.58.0 fixes advisory GHSA-xv4x-g8mx-ch56 (moderate): provider-native MCP configuration could expose server URLs, authorization tokens and custom headers in OpenTelemetry traces, even with include_content=False. Rotate exposed credentials.",
       "sourceUrl": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.58.0",
-      "sourceTitle": "Release v2.58.0 \u00b7 pydantic/pydantic-ai",
+      "sourceTitle": "Release v2.58.0 · pydantic/pydantic-ai",
       "impact": "high"
     },
     {
@@ -2702,7 +2754,7 @@
       "title": "OpenAI Agents SDK 0.24.0 changes saved-run format",
       "summary": "OpenAI Agents SDK 0.24.0 adds run-wide tool error formatting and MCP annotations on converted tools. RunState snapshots move to schema 1.21, which older SDKs cannot read; finish older saved runs on their original SDK.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0",
-      "sourceTitle": "Release v0.24.0 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.24.0 · openai/openai-agents-python",
       "impact": "medium"
     },
     {
@@ -2936,7 +2988,7 @@
       "title": "Paperclip lets Claude Code, Codex and MCP clients join",
       "summary": "Paperclip v2026.1012.0 adds an experimental, off-by-default option for Claude Code, Codex, OpenCode and other MCP clients to connect as signed-in users via OAuth or device-code consent, with opt-out write access.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1012.0",
-      "sourceTitle": "Release v2026.1012.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.1012.0 · paperclipai/paperclip",
       "impact": "medium"
     },
     {
@@ -2999,7 +3051,7 @@
       "type": "release",
       "summary": "NanoClaw v2026.10.0 moved to calendar versioning with stable, beta and edge update channels. OneCLI installs must upgrade the gateway to 1.42.0 to close a credential-injection bypass, and a WhatsApp message-spoofing flaw was patched.",
       "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
-      "sourceTitle": "Release v2026.10.0 \u00b7 nanocoai/nanoclaw",
+      "sourceTitle": "Release v2026.10.0 · nanocoai/nanoclaw",
       "impact": "high"
     },
     {
@@ -3011,7 +3063,7 @@
       "type": "release",
       "summary": "Pydantic AI 2.55.0 requires Python 3.11+ in every package, adds a Conversation object and Postgres step and media stores, and supports Claude Haiku 5.5.",
       "sourceUrl": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.55.0",
-      "sourceTitle": "Release v2.55.0 \u00b7 pydantic/pydantic-ai",
+      "sourceTitle": "Release v2.55.0 · pydantic/pydantic-ai",
       "impact": "medium"
     },
     {
@@ -3023,7 +3075,7 @@
       "type": "release",
       "summary": "n8n 2.42.6 blocks creating or updating workflows that use deprecated nodes and adds Gemini image models.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.42.6",
-      "sourceTitle": "Release n8n@2.42.6 \u00b7 n8n-io/n8n",
+      "sourceTitle": "Release n8n@2.42.6 · n8n-io/n8n",
       "impact": "medium"
     },
     {
@@ -3035,7 +3087,7 @@
       "type": "release",
       "summary": "Langfuse 4.55 added FIPS-mode Docker images, a Google Cloud Storage export target and batch score ingestion; 4.56.0 adds spend alerts and moves score reads to read replicas.",
       "sourceUrl": "https://github.com/langfuse/langfuse/releases/tag/v4.56.0",
-      "sourceTitle": "Release v4.56.0 \u00b7 langfuse/langfuse",
+      "sourceTitle": "Release v4.56.0 · langfuse/langfuse",
       "impact": "medium"
     },
     {
@@ -3047,7 +3099,7 @@
       "type": "feature",
       "summary": "Arize Phoenix 20.20.0 adds a Docker Sandboxes provider and MCP GraphQL tools.",
       "sourceUrl": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v20.20.0",
-      "sourceTitle": "Release arize-phoenix-v20.20.0 \u00b7 Arize-ai/phoenix",
+      "sourceTitle": "Release arize-phoenix-v20.20.0 · Arize-ai/phoenix",
       "impact": "medium"
     },
     {
@@ -3071,7 +3123,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.27 adds DeepInfra as an OpenAI-compatible provider and stops sending stop sequences to GPT-6, GPT-5.6 and gpt-oss models.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.27",
-      "sourceTitle": "Release 1.15.27 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.27 · crewAIInc/crewAI",
       "impact": "low"
     },
     {
@@ -3083,7 +3135,7 @@
       "type": "release",
       "summary": "Opik 2.2.96 is the latest release; the 2.2.92 line added a free-form SQL post-run check and a native Ollama integration.",
       "sourceUrl": "https://github.com/comet-ml/opik/releases/tag/2.2.96",
-      "sourceTitle": "Release 2.2.96 \u00b7 comet-ml/opik",
+      "sourceTitle": "Release 2.2.96 · comet-ml/opik",
       "impact": "low"
     },
     {
@@ -3131,7 +3183,7 @@
       "type": "release",
       "summary": "Hermes Agent 0.21.6 is the first release from the new stable pipeline and fixes dashboard auth, automatic execution of repo git filters, and an email allowlist bypass.",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.6",
-      "sourceTitle": "Release v0.21.6 \u00b7 NousResearch/hermes-agent",
+      "sourceTitle": "Release v0.21.6 · NousResearch/hermes-agent",
       "impact": "medium"
     },
     {
@@ -3143,7 +3195,7 @@
       "type": "release",
       "summary": "Agent Framework python-1.21.0 adds Purview policy evaluation for streamed responses and an alpha Oracle vector store. python-1.20.0 added hosting of native workflows over Foundry, with breaking changes to Foundry hosting settings.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.21.0",
-      "sourceTitle": "Release python-1.21.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.21.0 · microsoft/agent-framework",
       "impact": "medium"
     },
     {
@@ -3155,7 +3207,7 @@
       "type": "release",
       "summary": "Strands Agents Python 1.59.0 and TypeScript 1.20.0 add Agent.shutdown(), agent.cancel() and a vended subagent tool, and graduate TypeScript bidirectional streaming.",
       "sourceUrl": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.59.0",
-      "sourceTitle": "Release python/v1.59.0 \u00b7 strands-agents/harness-sdk",
+      "sourceTitle": "Release python/v1.59.0 · strands-agents/harness-sdk",
       "impact": "medium"
     },
     {
@@ -3167,7 +3219,7 @@
       "type": "release",
       "summary": "OpenClaw stable 2026.9.9 shipped with 185 commits; a 2026.10.1 beta hotfix for update recovery and plugin loading followed the same day.",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.9.9",
-      "sourceTitle": "Release v2026.9.9 \u00b7 openclaw/openclaw",
+      "sourceTitle": "Release v2026.9.9 · openclaw/openclaw",
       "impact": "medium"
     },
     {
@@ -3179,7 +3231,7 @@
       "type": "release",
       "summary": "LiteLLM 1.104.2 is the latest stable release and backports the /v1/systemone and OpenAI-format /v1/decisions endpoints.",
       "sourceUrl": "https://github.com/BerriAI/litellm/releases/tag/v1.104.2",
-      "sourceTitle": "Release v1.104.2 \u00b7 BerriAI/litellm",
+      "sourceTitle": "Release v1.104.2 · BerriAI/litellm",
       "impact": "medium"
     },
     {
@@ -3191,7 +3243,7 @@
       "type": "release",
       "summary": "Temporal 1.32.1 patches Standalone Activity task routing, task-queue user data and fair task garbage collection.",
       "sourceUrl": "https://github.com/temporalio/temporal/releases/tag/v1.32.1",
-      "sourceTitle": "Release v1.32.1 \u00b7 temporalio/temporal",
+      "sourceTitle": "Release v1.32.1 · temporalio/temporal",
       "impact": "low"
     },
     {
@@ -3203,7 +3255,7 @@
       "type": "release",
       "summary": "Claude Agent SDK 0.2.165 bundles Claude Code CLI 2.1.294.",
       "sourceUrl": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.165",
-      "sourceTitle": "Release v0.2.165 \u00b7 anthropics/claude-agent-sdk-python",
+      "sourceTitle": "Release v0.2.165 · anthropics/claude-agent-sdk-python",
       "impact": "low"
     },
     {
@@ -3228,7 +3280,7 @@
       "type": "release",
       "summary": "MLflow 3.17.0 adds typed judge decisions, fine-grained permissions for shared resources and faster SQL trace analytics. It requires a coordinated database upgrade.",
       "sourceUrl": "https://github.com/mlflow/mlflow/releases/tag/v3.17.0",
-      "sourceTitle": "Release v3.17.0 \u00b7 mlflow/mlflow",
+      "sourceTitle": "Release v3.17.0 · mlflow/mlflow",
       "impact": "high"
     },
     {
@@ -3300,7 +3352,7 @@
       "type": "release",
       "summary": "Mastra core 1.75.0 adds a span query API, token and cost analytics, and @mastra/connect 1.0 with Microsoft Teams. Breaking: integrations is renamed providers.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.75.0",
-      "sourceTitle": "Release @mastra/core@1.75.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.75.0 · mastra-ai/mastra",
       "impact": "medium"
     },
     {
@@ -3372,7 +3424,7 @@
       "type": "release",
       "summary": "LangFlow 1.12.5 fixes MCP session leaks and timeouts, restricts built-in code execution to administrators and upgrades vulnerable dependencies.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.12.5",
-      "sourceTitle": "Release v1.12.5 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release v1.12.5 · langflow-ai/langflow",
       "impact": "medium"
     },
     {
@@ -3384,7 +3436,7 @@
       "type": "release",
       "summary": "Semantic Kernel python-1.45.0 removes an unsupported auth mode from the Copilot Studio agent (breaking) and hardens request validation; dotnet-1.81.0 shipped the same day.",
       "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.45.0",
-      "sourceTitle": "Release python-1.45.0 \u00b7 microsoft/semantic-kernel",
+      "sourceTitle": "Release python-1.45.0 · microsoft/semantic-kernel",
       "impact": "low"
     },
     {
@@ -3396,7 +3448,7 @@
       "type": "release",
       "summary": "LangGraph 1.2.14 fixes update_state and checkpoint branching issues.",
       "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.14",
-      "sourceTitle": "Release langgraph==1.2.14 \u00b7 langchain-ai/langgraph",
+      "sourceTitle": "Release langgraph==1.2.14 · langchain-ai/langgraph",
       "impact": "low"
     },
     {
@@ -3420,7 +3472,7 @@
       "type": "release",
       "summary": "Paperclip v2026.1005.0 adds Grok Build on the native runner, persistent agent files, GitHub skill sync and two-way Slack. Breaking: @-mentioning an agent no longer starts a run.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1005.0",
-      "sourceTitle": "Release v2026.1005.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.1005.0 · paperclipai/paperclip",
       "impact": "medium"
     },
     {
@@ -3466,7 +3518,7 @@
       "toolName": "Gemini Enterprise",
       "category": "assistants",
       "type": "feature",
-      "summary": "Gemini Enterprise federated query mode (Preview) queries AlloyDB, BigQuery, Cloud SQL and Spanner data in place through MCP using each user\u2019s credentials.",
+      "summary": "Gemini Enterprise federated query mode (Preview) queries AlloyDB, BigQuery, Cloud SQL and Spanner data in place through MCP using each user’s credentials.",
       "sourceUrl": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
       "sourceTitle": "Gemini Enterprise release notes",
       "impact": "medium"
@@ -3492,7 +3544,7 @@
       "type": "release",
       "summary": "agentgateway 1.6.0 adds more resilient LLM routing, built-in cost tracking and enables the AgentgatewayModel API by default.",
       "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.6.0",
-      "sourceTitle": "Release v1.6.0 \u00b7 agentgateway/agentgateway",
+      "sourceTitle": "Release v1.6.0 · agentgateway/agentgateway",
       "impact": "medium"
     },
     {
@@ -3504,7 +3556,7 @@
       "type": "release",
       "summary": "ADK for Python 2.11.0 adds graceful cancellation, approval pauses for tool nodes in workflows, a SQLite memory service and opt-in MCP SDK 2.x.",
       "sourceUrl": "https://github.com/google/adk-python/releases/tag/v2.11.0",
-      "sourceTitle": "Release v2.11.0 \u00b7 google/adk-python",
+      "sourceTitle": "Release v2.11.0 · google/adk-python",
       "impact": "medium"
     },
     {
@@ -3516,7 +3568,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.23.x adds configurable MCP listing page limits and opt-in Docker removal protection for sandboxes.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.23.1",
-      "sourceTitle": "Release v0.23.1 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.23.1 · openai/openai-agents-python",
       "impact": "low"
     },
     {
@@ -3541,7 +3593,7 @@
       "type": "release",
       "summary": "Haystack 3.3.0 makes SentenceWindowRetriever query the document store once per call; BM25 retrieval now returns only documents matching a query term.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v3.3.0",
-      "sourceTitle": "Release v3.3.0 \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Release v3.3.0 · deepset-ai/haystack",
       "impact": "low"
     },
     {
@@ -3565,7 +3617,7 @@
       "type": "release",
       "summary": "Pydantic AI 2.53.0 fixed high-severity advisory GHSA-6fqq-452j-qhrp, where a streamed request through ConcurrencyLimitedModel could keep its concurrency slot and block other requests sharing the limiter. Pydantic AI v1 is not affected.",
       "sourceUrl": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.53.0",
-      "sourceTitle": "Release v2.53.0 \u00b7 pydantic/pydantic-ai",
+      "sourceTitle": "Release v2.53.0 · pydantic/pydantic-ai",
       "impact": "medium"
     },
     {
@@ -3601,7 +3653,7 @@
       "type": "release",
       "summary": "n8n 2.41.4 added an n8n Assistant onboarding thread for new Cloud sign-ups and usage-based credit top-ups, alongside execution and queue-handling fixes.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.41.4",
-      "sourceTitle": "Release n8n@2.41.4 \u00b7 n8n-io/n8n",
+      "sourceTitle": "Release n8n@2.41.4 · n8n-io/n8n",
       "impact": "low"
     },
     {
@@ -3613,7 +3665,7 @@
       "type": "release",
       "summary": "Langflow 1.12.4 shipped a security-hardening patch covering authentication, DNS validation, privilege enforcement, and sanitisation fixes.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/1.12.4",
-      "sourceTitle": "Release 1.12.4 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.12.4 · langflow-ai/langflow",
       "impact": "medium"
     },
     {
@@ -3625,7 +3677,7 @@
       "type": "release",
       "summary": "Mastra core 1.72.0 added live channel resolvers for connecting channels without redeploying, persisted ownership leases for multi-worker background tasks, and a Microsoft Teams channel.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.72.0",
-      "sourceTitle": "Release @mastra/core@1.72.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.72.0 · mastra-ai/mastra",
       "impact": "medium"
     },
     {
@@ -3649,7 +3701,7 @@
       "type": "feature",
       "summary": "xAI opened Team Bots, shared always-on bots for Grok Teams and Enterprise plans, as a public beta.",
       "sourceUrl": "https://x.ai/news/team-bots",
-      "sourceTitle": "Team Bots \u00b7 xAI",
+      "sourceTitle": "Team Bots · xAI",
       "impact": "medium"
     },
     {
@@ -3661,7 +3713,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.23 added native Gemini 3.8 Flash support, evaluation of the last traced run through AMP, and richer task spans in tracing.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.23",
-      "sourceTitle": "Release 1.15.23 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.23 · crewAIInc/crewAI",
       "impact": "medium"
     },
     {
@@ -3673,7 +3725,7 @@
       "type": "rename",
       "summary": "Microsoft renamed its always-on agent Microsoft Scout to Autopilot in the new Copilot, with usage-based billing and a private preview expanding to more Frontier customers at the end of September.",
       "sourceUrl": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
-      "sourceTitle": "Introducing the new Copilot with Home, Code and Autopilot \u00b7 Official Microsoft Blog",
+      "sourceTitle": "Introducing the new Copilot with Home, Code and Autopilot · Official Microsoft Blog",
       "impact": "high"
     },
     {
@@ -3685,7 +3737,7 @@
       "type": "release",
       "summary": "Haystack 3.2.0 added an experimental SummarizationCompactor and TokenBudgetHook for agents, plus fluent Pipeline.add_components and connect_many helpers.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v3.2.0",
-      "sourceTitle": "Release v3.2.0 \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Release v3.2.0 · deepset-ai/haystack",
       "impact": "medium"
     },
     {
@@ -3697,7 +3749,7 @@
       "type": "model-addition",
       "summary": "Claude Opus 5.5 became selectable in GitHub Copilot for Pro+, Max, Business, and Enterprise plans across IDEs, GitHub.com, Copilot CLI, and the coding agent.",
       "sourceUrl": "https://github.blog/changelog/2026-09-22-claude-opus-5-5-is-now-available-in-github-copilot",
-      "sourceTitle": "Claude Opus 5.5 is now available in GitHub Copilot \u00b7 GitHub Changelog",
+      "sourceTitle": "Claude Opus 5.5 is now available in GitHub Copilot · GitHub Changelog",
       "impact": "medium"
     },
     {
@@ -3709,7 +3761,7 @@
       "type": "release",
       "summary": "LlamaIndex 0.14.25 resolved a large batch of security alerts and added Claude Opus 5 and Sonnet 5 support in the Anthropic and Bedrock Converse integrations.",
       "sourceUrl": "https://github.com/run-llama/llama_index/releases/tag/v0.14.25",
-      "sourceTitle": "Release v0.14.25 \u00b7 run-llama/llama_index",
+      "sourceTitle": "Release v0.14.25 · run-llama/llama_index",
       "impact": "medium"
     },
     {
@@ -3721,7 +3773,7 @@
       "type": "feature",
       "summary": "AWS released the new AgentCore Runtime (V2) with consumption-based memory billing and about 2-second P75 cold starts, in five regions.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/09/new-agentcore-runtime-generally-available/",
-      "sourceTitle": "The new AgentCore Runtime is now available in Amazon Bedrock AgentCore \u00b7 AWS What\u2019s New",
+      "sourceTitle": "The new AgentCore Runtime is now available in Amazon Bedrock AgentCore · AWS What’s New",
       "impact": "high"
     },
     {
@@ -3733,7 +3785,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.19.0 added generic vector-store provider protocols with MongoDB and Azure DocumentDB connectors, with breaking changes to cookie persistence and MCP skill archives.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.19.0",
-      "sourceTitle": "Release python-1.19.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.19.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -3745,7 +3797,7 @@
       "type": "release",
       "summary": "MLflow 3.16.1 removed the default basic-auth admin password (a security fix for self-hosted servers) and added scorer timeouts.",
       "sourceUrl": "https://github.com/mlflow/mlflow/releases/tag/v3.16.1",
-      "sourceTitle": "Release v3.16.1 \u00b7 mlflow/mlflow",
+      "sourceTitle": "Release v3.16.1 · mlflow/mlflow",
       "impact": "medium"
     },
     {
@@ -3757,7 +3809,7 @@
       "type": "release",
       "summary": "NeMo Guardrails 0.24.1 fixed benchmark concurrency measurement, Nemotron 3.5 response parsing, server overload handling, and combined-config loading.",
       "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails/releases/tag/v0.24.1",
-      "sourceTitle": "Release v0.24.1 \u00b7 NVIDIA-NeMo/Guardrails",
+      "sourceTitle": "Release v0.24.1 · NVIDIA-NeMo/Guardrails",
       "impact": "low"
     },
     {
@@ -3769,7 +3821,7 @@
       "type": "release",
       "summary": "Temporal Server 1.32.0 made Standalone Activities generally available and added Serverless Workers support for Amazon Bedrock AgentCore Runtime.",
       "sourceUrl": "https://github.com/temporalio/temporal/releases/tag/v1.32.0",
-      "sourceTitle": "Release v1.32.0 \u00b7 temporalio/temporal",
+      "sourceTitle": "Release v1.32.0 · temporalio/temporal",
       "impact": "medium"
     },
     {
@@ -3781,7 +3833,7 @@
       "type": "release",
       "summary": "Mastra core 1.66.0 added deploy-scoped worker manifests, richer trace and feedback queries, observability-signal deletion, observational-memory transform hooks, and a first-chunk streaming timeout.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.66.0",
-      "sourceTitle": "Release @mastra/core@1.66.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.66.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -3793,7 +3845,7 @@
       "type": "feature",
       "summary": "GitHub Copilot added Jira-to-implementation context in the Copilot app, experimental adaptive model routing in Copilot CLI, recurring agent automations in VS Code, and centrally managed JetBrains sandbox policies.",
       "sourceUrl": "https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/",
-      "sourceTitle": "GitHub Copilot weekly releases \u2014 September 7",
+      "sourceTitle": "GitHub Copilot weekly releases — September 7",
       "impact": "high"
     },
     {
@@ -3805,7 +3857,7 @@
       "type": "feature",
       "summary": "Cursor launched Projects in beta for long-lived bodies of work, with a coordinator that delegates to parallel cloud and local agents, shared project context, and scheduled or event-driven subscriptions.",
       "sourceUrl": "https://cursor.com/changelog/projects",
-      "sourceTitle": "Cursor Projects \u00b7 Cursor changelog",
+      "sourceTitle": "Cursor Projects · Cursor changelog",
       "impact": "high"
     },
     {
@@ -3817,7 +3869,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.18.0 added shared vector-store abstractions and Azure AI Search, Redis, Qdrant, and pgvector connectors, plus bounded tool-loop duration and several credential, file, and checkpoint hardening changes.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.18.0",
-      "sourceTitle": "Release python-1.18.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.18.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -3842,7 +3894,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.21 added telemetry for checkpoint runtime and CLI usage and fixed gateway-error reporting, UTF-8 JSON checkpoints, streaming tool-call arguments, and JSON Schema type-array handling.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.21",
-      "sourceTitle": "Release 1.15.21 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.21 · crewAIInc/crewAI",
       "impact": "medium"
     },
     {
@@ -3854,7 +3906,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.22.2 added current image-generation tool options and hardened UnixLocal sandbox file handling against symlink races, following the broader MCP guardrail and isolation work in 0.22.1.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.22.2",
-      "sourceTitle": "Release v0.22.2 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.22.2 · openai/openai-agents-python",
       "impact": "high"
     },
     {
@@ -3890,7 +3942,7 @@
       "type": "release",
       "summary": "Meta launched Muse in the US, a personal AI agent that runs tasks in its own secure VM and is reachable in the Muse app and WhatsApp.",
       "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
-      "sourceTitle": "Introducing Muse \u00b7 Meta Newsroom",
+      "sourceTitle": "Introducing Muse · Meta Newsroom",
       "impact": "medium"
     },
     {
@@ -3902,7 +3954,7 @@
       "type": "release",
       "summary": "agentgateway 1.5.0 added API-key-scoped LLM budgets, native Gemini APIs, and guardrails on tool calls, with breaking JWT and token-count changes.",
       "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.5.0",
-      "sourceTitle": "Release v1.5.0 \u00b7 agentgateway/agentgateway",
+      "sourceTitle": "Release v1.5.0 · agentgateway/agentgateway",
       "impact": "medium"
     },
     {
@@ -3914,7 +3966,7 @@
       "type": "feature",
       "summary": "Cursor now states that it holds ISO/IEC 27001:2022 and ISO/IEC 42001:2023 certifications, alongside its SOC 2 Type II attestation and AIUC-1 certification.",
       "sourceUrl": "https://cursor.com/security#certifications-and-third-party-assessments",
-      "sourceTitle": "Certifications and third-party assessments \u00b7 Cursor Security",
+      "sourceTitle": "Certifications and third-party assessments · Cursor Security",
       "impact": "high"
     },
     {
@@ -3926,7 +3978,7 @@
       "type": "feature",
       "summary": "Okta made Agent SSO generally available, built on the Cross App Access standard and included in core Okta SSO.",
       "sourceUrl": "https://www.okta.com/newsroom/press-releases/okta-brings-first-class-identity-to-ai-agents-with-agent-sso/",
-      "sourceTitle": "Okta brings first-class identity to AI agents with Agent SSO \u00b7 Okta",
+      "sourceTitle": "Okta brings first-class identity to AI agents with Agent SSO · Okta",
       "impact": "medium"
     },
     {
@@ -3938,7 +3990,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.15.0 added optional A2UI support for agent-generated interfaces, first-class middleware failure signaling, and broader runtime and integration updates.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.15.0",
-      "sourceTitle": "Release python-1.15.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.15.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -3950,7 +4002,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.17 expanded declarative conversational flows, improved oversized-message chunking, and fixed MCP HTTP and SSE server naming plus failed-attempt scope cleanup.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.17",
-      "sourceTitle": "Release 1.15.17 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.17 · crewAIInc/crewAI",
       "impact": "medium"
     },
     {
@@ -3962,7 +4014,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.22.0 hardened runtime state and guardrail handling, including redaction of rejected terminal tool output, and tightened explicit OpenAI client configuration rules.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.22.0",
-      "sourceTitle": "Release v0.22.0 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.22.0 · openai/openai-agents-python",
       "impact": "high"
     },
     {
@@ -3974,7 +4026,7 @@
       "type": "release",
       "summary": "Mastra core 1.60.0 added durable execution for Agents API-created agents without redeployment and introduced a Cloudflare Sandbox provider for remote workspaces.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.60.0",
-      "sourceTitle": "Release @mastra/core@1.60.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.60.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -3986,7 +4038,7 @@
       "type": "release",
       "summary": "Paperclip v2026.817.0 delivered its first stable release through the new canary-to-stable channels, adding a first-class decisions workflow, full-fidelity company import/export, and managed CLI installation.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.817.0",
-      "sourceTitle": "Release v2026.817.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.817.0 · paperclipai/paperclip",
       "impact": "high"
     },
     {
@@ -3998,7 +4050,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.21.0 added provider-neutral deterministic testing utilities, OpenAI Python 3 compatibility, and hardened interruption snapshots, approvals, MCP lifecycle isolation, and sensitive-error redaction.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.21.0",
-      "sourceTitle": "Release v0.21.0 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.21.0 · openai/openai-agents-python",
       "impact": "high"
     },
     {
@@ -4023,7 +4075,7 @@
       "type": "deprecation",
       "summary": "Guardrails AI 0.11.0 deprecated its Hub CLI and private validator registry as the project moved validator distribution to public PyPI.",
       "sourceUrl": "https://github.com/guardrails-ai/guardrails/releases/tag/v0.11.0",
-      "sourceTitle": "Release v0.11.0 \u00b7 guardrails-ai/guardrails",
+      "sourceTitle": "Release v0.11.0 · guardrails-ai/guardrails",
       "impact": "high"
     },
     {
@@ -4035,7 +4087,7 @@
       "type": "deprecation",
       "summary": "Flowise archived its GitHub repository (read-only) ahead of the project end of life on August 31, 2026; the Apache-2.0 source remains available for forks.",
       "sourceUrl": "https://github.com/FlowiseAI/Flowise/discussions/6727",
-      "sourceTitle": "Future of Flowise \u00b7 FlowiseAI/Flowise discussion #6727",
+      "sourceTitle": "Future of Flowise · FlowiseAI/Flowise discussion #6727",
       "impact": "high"
     },
     {
@@ -4047,7 +4099,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.14.0 added Mistral support, opt-in AGENT-HOOKS enforcement middleware, AG-UI checkpoint resume, and Foundry state stores, alongside experimental and beta breaking changes.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.14.0",
-      "sourceTitle": "Release python-1.14.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.14.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -4059,7 +4111,7 @@
       "type": "release",
       "summary": "Mastra core 1.58.0 added file-based agent schedules, Oracle Database storage and vector support, an in-process QuickJS transport, and dynamic workflow APIs, with stored-workflow naming and channel-format breaking changes.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.58.0",
-      "sourceTitle": "Release @mastra/core@1.58.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.58.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -4071,7 +4123,7 @@
       "type": "release",
       "summary": "Atomic Agents 2.10.0 added typed video URL input support for OpenAI-compatible multimodal providers, including nested chat-history extraction and serialization.",
       "sourceUrl": "https://github.com/Eigenwise/atomic-agents/releases/tag/v2.10.0",
-      "sourceTitle": "Release v2.10.0 \u00b7 Eigenwise/atomic-agents",
+      "sourceTitle": "Release v2.10.0 · Eigenwise/atomic-agents",
       "impact": "medium"
     },
     {
@@ -4083,7 +4135,7 @@
       "type": "release",
       "summary": "Langflow 1.11.3 shipped a security-focused patch set covering SQL target overrides, path containment, symlink handling, ambiguous URL authorities, admin-only component builds, and MCP redirect-based SSRF exposure.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.11.3",
-      "sourceTitle": "Release 1.11.3 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.11.3 · langflow-ai/langflow",
       "impact": "high"
     },
     {
@@ -4143,7 +4195,7 @@
       "type": "release",
       "summary": "Saviynt launched Zuma, an AI identity security platform with agent discovery, runtime intent-aware access, and governance for AI agents and non-human identities.",
       "sourceUrl": "https://saviynt.com/press-release/saviynt-launches-zuma-ai-security-platform",
-      "sourceTitle": "Saviynt launches Zuma \u00b7 Saviynt",
+      "sourceTitle": "Saviynt launches Zuma · Saviynt",
       "impact": "medium"
     },
     {
@@ -4179,7 +4231,7 @@
       "type": "release",
       "summary": "Dify 1.16.0 introduced the beta Dify Agent experience with shell-style agent capabilities and Skills packaging.",
       "sourceUrl": "https://github.com/langgenius/dify/releases/tag/1.16.0",
-      "sourceTitle": "Release 1.16.0 \u00b7 langgenius/dify",
+      "sourceTitle": "Release 1.16.0 · langgenius/dify",
       "impact": "medium"
     },
     {
@@ -4191,7 +4243,7 @@
       "type": "release",
       "summary": "n8n 2.30.7 added provenance-attested source linting for community packages and fixed SES request signing.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7",
-      "sourceTitle": "Release n8n@2.30.7 \u00b7 n8n-io/n8n",
+      "sourceTitle": "Release n8n@2.30.7 · n8n-io/n8n",
       "impact": "low"
     },
     {
@@ -4203,7 +4255,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.18.3 added configurable task/turn tracing spans and realtime response usage tracking in session context.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.18.3",
-      "sourceTitle": "Release v0.18.3 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.18.3 · openai/openai-agents-python",
       "impact": "low"
     },
     {
@@ -4215,7 +4267,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.4 promoted the Skills Repository out of experimental status and added Flows in Studio documentation.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.4",
-      "sourceTitle": "Release 1.15.4 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.4 · crewAIInc/crewAI",
       "impact": "low"
     },
     {
@@ -4227,7 +4279,7 @@
       "type": "release",
       "summary": "n8n 2.30.6 required execution mode for MCP workflow executions, tightening workflow execution behavior.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.6",
-      "sourceTitle": "Release n8n@2.30.6 \u00b7 n8n-io/n8n",
+      "sourceTitle": "Release n8n@2.30.6 · n8n-io/n8n",
       "impact": "low"
     },
     {
@@ -4239,7 +4291,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.3 added execution-boundary interception hooks, an organization ID parameter, and declarative flows on the TUI.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.3",
-      "sourceTitle": "Release 1.15.3 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.3 · crewAIInc/crewAI",
       "impact": "low"
     },
     {
@@ -4251,7 +4303,7 @@
       "type": "release",
       "summary": "Mastra core 1.51.0 added durable agent crash recovery APIs and opt-in boot-time recovery for orphaned running runs.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.51.0",
-      "sourceTitle": "Release @mastra/core@1.51.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.51.0 · mastra-ai/mastra",
       "impact": "medium"
     },
     {
@@ -4263,7 +4315,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.18.2 added GPT-5.6 request controls and hosted multi-agent beta support, plus sandbox and usage fixes.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.18.2",
-      "sourceTitle": "Release v0.18.2 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.18.2 · openai/openai-agents-python",
       "impact": "medium"
     },
     {
@@ -4275,7 +4327,7 @@
       "type": "release",
       "summary": "n8n released 2.29.10 with an editor bug fix to keep AI Assistant thread state intact during editor hand-off.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.10",
-      "sourceTitle": "Release n8n@2.29.10 \u00b7 n8n-io/n8n",
+      "sourceTitle": "Release n8n@2.29.10 · n8n-io/n8n",
       "impact": "low"
     },
     {
@@ -4287,7 +4339,7 @@
       "type": "release",
       "summary": "LangGraph CLI 0.4.31 allowed langgraph-api versions up to 1.0.0 and updated CLI dependencies.",
       "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.31",
-      "sourceTitle": "Release cli==0.4.31 \u00b7 langchain-ai/langgraph",
+      "sourceTitle": "Release cli==0.4.31 · langchain-ai/langgraph",
       "impact": "low"
     },
     {
@@ -4299,7 +4351,7 @@
       "type": "release",
       "summary": "LangGraph 1.2.9 fixed updateState metadata and counters for delta channels.",
       "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.9",
-      "sourceTitle": "Release 1.2.9 \u00b7 langchain-ai/langgraph",
+      "sourceTitle": "Release 1.2.9 · langchain-ai/langgraph",
       "impact": "low"
     },
     {
@@ -4311,7 +4363,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.11.0 added message injection middleware for enqueuing messages into active runs.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.11.0",
-      "sourceTitle": "Release python-1.11.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.11.0 · microsoft/agent-framework",
       "impact": "medium"
     },
     {
@@ -4323,7 +4375,7 @@
       "type": "deprecation",
       "summary": "Protect AI archived the LLM Guard repository; the project and its Hugging Face models are no longer under active development.",
       "sourceUrl": "https://github.com/protectai/llm-guard/blob/main/README.md",
-      "sourceTitle": "LLM Guard README (archive notice) \u00b7 protectai/llm-guard",
+      "sourceTitle": "LLM Guard README (archive notice) · protectai/llm-guard",
       "impact": "high"
     },
     {
@@ -4335,7 +4387,7 @@
       "type": "release",
       "summary": "n8n 2.29.9 shipped as a maintenance release following the 2.29 line, with release metadata published on GitHub.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.9",
-      "sourceTitle": "Release n8n@2.29.9 \u00b7 n8n-io/n8n",
+      "sourceTitle": "Release n8n@2.29.9 · n8n-io/n8n",
       "impact": "low"
     },
     {
@@ -4347,7 +4399,7 @@
       "type": "release",
       "summary": "Atomic Agents 2.9.0 added pluggable chat history via BaseChatHistory for custom or persistent memory backends.",
       "sourceUrl": "https://github.com/Eigenwise/atomic-agents/releases/tag/v2.9.0",
-      "sourceTitle": "Release v2.9.0 \u00b7 Eigenwise/atomic-agents",
+      "sourceTitle": "Release v2.9.0 · Eigenwise/atomic-agents",
       "impact": "low"
     },
     {
@@ -4359,7 +4411,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.18.1 added GPT-5.6 model defaults and migrated examples, with cache-write usage fixes.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.18.1",
-      "sourceTitle": "Release v0.18.1 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.18.1 · openai/openai-agents-python",
       "impact": "medium"
     },
     {
@@ -4371,7 +4423,7 @@
       "type": "rename",
       "summary": "Databricks renamed Genie Spaces to Genie Agents and moved Genie to pay-as-you-go billing with 150 free DBUs of LLM usage per month.",
       "sourceUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/july",
-      "sourceTitle": "Databricks platform release notes \u00b7 July 2026",
+      "sourceTitle": "Databricks platform release notes · July 2026",
       "impact": "medium"
     },
     {
@@ -4383,7 +4435,7 @@
       "type": "release",
       "summary": "Haystack 2.31.0 began moving components out of core into dedicated packages ahead of 3.0.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v2.31.0",
-      "sourceTitle": "Release v2.31.0 \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Release v2.31.0 · deepset-ai/haystack",
       "impact": "high"
     },
     {
@@ -4395,7 +4447,7 @@
       "type": "release",
       "summary": "Mastra 1.50.0 added a LiveKit package for realtime voice agents and workflow-backed voice turns.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.50.0",
-      "sourceTitle": "Release @mastra/core@1.50.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.50.0 · mastra-ai/mastra",
       "impact": "low"
     },
     {
@@ -4407,7 +4459,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.2 added dynamic LLM model loading in the crew wizard, inline skill definitions, and generated Flow Definition auth updates.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.2",
-      "sourceTitle": "Release 1.15.2 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.2 · crewAIInc/crewAI",
       "impact": "low"
     },
     {
@@ -4419,7 +4471,7 @@
       "type": "release",
       "summary": "LangFlow 1.10.2 added global variable model overrides and other workflow/runtime improvements.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.10.2",
-      "sourceTitle": "Release v1.10.2 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release v1.10.2 · langflow-ai/langflow",
       "impact": "medium"
     },
     {
@@ -4431,7 +4483,7 @@
       "type": "release",
       "summary": "Paperclip v2026.707.0 added user-specific runtime secrets and other workflow/runtime updates across 89 commits.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.707.0",
-      "sourceTitle": "Release v2026.707.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.707.0 · paperclipai/paperclip",
       "impact": "low"
     },
     {
@@ -4443,7 +4495,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.18.0 changed the default RealtimeAgent model to gpt-realtime-2.1.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.18.0",
-      "sourceTitle": "Release v0.18.0 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.18.0 · openai/openai-agents-python",
       "impact": "medium"
     },
     {
@@ -4455,7 +4507,7 @@
       "type": "release",
       "summary": "Mastra 1.49.0 added opt-in storage retention policies and storage.prune() across core and supported storage backends.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.49.0",
-      "sourceTitle": "Release @mastra/core@1.49.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.49.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -4467,7 +4519,7 @@
       "type": "release",
       "summary": "Semantic Kernel .NET 1.78.0 updated package versions and included runtime and connector fixes.",
       "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.78.0",
-      "sourceTitle": "Release dotnet-1.78.0 \u00b7 microsoft/semantic-kernel",
+      "sourceTitle": "Release dotnet-1.78.0 · microsoft/semantic-kernel",
       "impact": "low"
     },
     {
@@ -4479,7 +4531,7 @@
       "type": "release",
       "summary": "Semantic Kernel Python 1.44.0 updated dependency versions, including tornado and pyjwt bumps.",
       "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.44.0",
-      "sourceTitle": "Release python-1.44.0 \u00b7 microsoft/semantic-kernel",
+      "sourceTitle": "Release python-1.44.0 · microsoft/semantic-kernel",
       "impact": "low"
     },
     {
@@ -4491,7 +4543,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.17.8 added invalid final-output recovery handling and fixed realtime session cancellation propagation.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.17.8",
-      "sourceTitle": "Release v0.17.8 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.17.8 · openai/openai-agents-python",
       "impact": "low"
     },
     {
@@ -4503,7 +4555,7 @@
       "type": "release",
       "summary": "LangGraph 1.2.8 fixed updateState behavior for delta channels on fresh threads.",
       "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.8",
-      "sourceTitle": "Release 1.2.8 \u00b7 langchain-ai/langgraph",
+      "sourceTitle": "Release 1.2.8 · langchain-ai/langgraph",
       "impact": "low"
     },
     {
@@ -4515,7 +4567,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework .NET 1.13.0 added Foundry Hosting per-user session isolation, skill approval options, public skill-source APIs, configurable default-approval harness behavior, and new file-editing tools.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.13.0",
-      "sourceTitle": "Release dotnet-1.13.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release dotnet-1.13.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -4527,7 +4579,7 @@
       "type": "feature",
       "summary": "IBM added an Agentic Control Plane to watsonx Orchestrate with operations dashboards, policy and access governance, and a shared agent catalog, on AWS and IBM Cloud.",
       "sourceUrl": "https://www.ibm.com/new/announcements/introducing-the-agentic-control-plane",
-      "sourceTitle": "Introducing the Agentic Control Plane \u00b7 IBM",
+      "sourceTitle": "Introducing the Agentic Control Plane · IBM",
       "impact": "medium"
     },
     {
@@ -4539,7 +4591,7 @@
       "type": "release",
       "summary": "Mastra 1.47.0 added AI SDK v7 model support, DurableAgent API parity for stream/resume/generate, gateway-first model discovery, AgentController routing, and eval quality gates.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.47.0",
-      "sourceTitle": "Release @mastra/core@1.47.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.47.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -4551,7 +4603,7 @@
       "type": "release",
       "summary": "NeMo Guardrails 0.23.0 expanded IORails with streaming and non-streaming tool-call validation, added a standalone /v1/checks validation endpoint, and improved OpenTelemetry observability for production guardrail pipelines.",
       "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails/releases/tag/v0.23.0",
-      "sourceTitle": "Release v0.23.0 \u00b7 NVIDIA-NeMo/Guardrails",
+      "sourceTitle": "Release v0.23.0 · NVIDIA-NeMo/Guardrails",
       "impact": "high"
     },
     {
@@ -4563,7 +4615,7 @@
       "type": "release",
       "summary": "Mastra 1.48.0 added cron-scheduled agent heartbeats, file-based agent and subagent auto-registration, durable suspended-run recovery, and stronger auth-context propagation across durable and Inngest execution paths.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.48.0",
-      "sourceTitle": "Release @mastra/core@1.48.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.48.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -4575,7 +4627,7 @@
       "type": "release",
       "summary": "LangGraph 1.2.7 fixed DeltaChannel overwrite snapshotting, preserved Overwrite values through JSON round trips, emitted valid exit-mode delta task IDs, and refreshed Redis, LangSmith, cryptography, Tornado, and PyJWT dependencies.",
       "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.7",
-      "sourceTitle": "Release langgraph==1.2.7 \u00b7 langchain-ai/langgraph",
+      "sourceTitle": "Release langgraph==1.2.7 · langchain-ai/langgraph",
       "impact": "medium"
     },
     {
@@ -4587,7 +4639,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.10.0 added Foundry conversation-session helpers and adaptive eval support, standalone Durable Task worker hosting, and stricter approval defaults for experimental file-access tools.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.10.0",
-      "sourceTitle": "Release python-1.10.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.10.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -4599,7 +4651,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.1 required explicit CrewAI project definitions, initialized Git repositories for generated projects, improved CLI deploy handoff, and fixed an SSRF redirect bypass in scraping fetches.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.1",
-      "sourceTitle": "Release 1.15.1 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.1 · crewAIInc/crewAI",
       "impact": "high"
     },
     {
@@ -4611,7 +4663,7 @@
       "type": "release",
       "summary": "Paperclip v2026.626.0 made Hermes a built-in local and remote gateway adapter, added task watchdogs for long-running agent work, and surfaced sandbox runtime status directly in issue threads.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.626.0",
-      "sourceTitle": "Release v2026.626.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.626.0 · paperclipai/paperclip",
       "impact": "high"
     },
     {
@@ -4623,7 +4675,7 @@
       "type": "release",
       "summary": "Flowise 3.1.3 added chatflow-as-MCP-server and custom MCP server support, expanded Agentflow client filtering and knowledge fields, added initial observe package scaffolding, and fixed clickjacking plus frame-header handling.",
       "sourceUrl": "https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3",
-      "sourceTitle": "Release flowise@3.1.3 \u00b7 FlowiseAI/Flowise",
+      "sourceTitle": "Release flowise@3.1.3 · FlowiseAI/Flowise",
       "impact": "high"
     },
     {
@@ -4635,7 +4687,7 @@
       "type": "release",
       "summary": "Dify 1.15.0 introduced difyctl for terminal, script, and CI workflow runs, added richer human-in-the-loop workflow forms, and fixed CVE-2026-41948 in plugin-daemon forwarding.",
       "sourceUrl": "https://github.com/langgenius/dify/releases/tag/1.15.0",
-      "sourceTitle": "Release 1.15.0 \u00b7 langgenius/dify",
+      "sourceTitle": "Release 1.15.0 · langgenius/dify",
       "impact": "high"
     },
     {
@@ -4647,7 +4699,7 @@
       "type": "release",
       "summary": "CrewAI 1.15.0 added declarative flow loading and CLI support for conversational flows, while also fixing credential-file permission enforcement and a skill-archive path-traversal issue.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.0",
-      "sourceTitle": "Release 1.15.0 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.15.0 · crewAIInc/crewAI",
       "impact": "high"
     },
     {
@@ -4659,7 +4711,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.17.7 exposed configurable WebSocket size limits, added buffered Chat Completions tool-call streaming, made AdvancedSQLiteSession add_items atomic, and tightened sandbox, guardrail, and Realtime multi-agent edge cases.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.17.7",
-      "sourceTitle": "Release v0.17.7 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.17.7 · openai/openai-agents-python",
       "impact": "high"
     },
     {
@@ -4671,7 +4723,7 @@
       "type": "release",
       "summary": "LlamaIndex 0.14.23 advanced multimodal synthesis, preserved URL-backed video and document memory blocks, added document/video block parsing for FunctionTool output, and fixed workflow state mutation leaks.",
       "sourceUrl": "https://github.com/run-llama/llama_index/releases/tag/v0.14.23",
-      "sourceTitle": "Release v0.14.23 \u00b7 run-llama/llama_index",
+      "sourceTitle": "Release v0.14.23 · run-llama/llama_index",
       "impact": "medium"
     },
     {
@@ -4683,7 +4735,7 @@
       "type": "release",
       "summary": "Mastra 1.46.0 reworked Harness around isolated sessions with remote HTTP and JS-client control, enabling safer concurrent multi-user agent hosting and deterministic tool-mocked experiments.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.46.0",
-      "sourceTitle": "Release @mastra/core@1.46.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "Release @mastra/core@1.46.0 · mastra-ai/mastra",
       "impact": "high"
     },
     {
@@ -4695,7 +4747,7 @@
       "type": "release",
       "summary": "LangFlow 1.10.1 added first-class local-model support for the assistant, created stable bundle release plumbing, fixed agent tool-calling model handling, revalidated redirects in the URL component to reduce SSRF risk, and limited private flow stream exposure.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.10.1",
-      "sourceTitle": "Release 1.10.1 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.10.1 · langflow-ai/langflow",
       "impact": "high"
     },
     {
@@ -4707,7 +4759,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.17.6 added pre-approval tool-input guardrails and SDK-only custom tool-output metadata, tightening human approval control points around agent tool execution.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.17.6",
-      "sourceTitle": "Release v0.17.6 \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Release v0.17.6 · openai/openai-agents-python",
       "impact": "high"
     },
     {
@@ -4719,7 +4771,7 @@
       "type": "deprecation",
       "summary": "Gemini Code Assist stopped serving the individuals, Google AI Pro, and Google AI Ultra tiers; those users are directed to Antigravity, leaving Standard and Enterprise editions.",
       "sourceUrl": "https://docs.cloud.google.com/gemini/docs/codeassist/overview",
-      "sourceTitle": "Gemini Code Assist overview \u00b7 Google Cloud",
+      "sourceTitle": "Gemini Code Assist overview · Google Cloud",
       "impact": "medium"
     },
     {
@@ -4731,7 +4783,7 @@
       "type": "release",
       "summary": "Haystack 2.30.2 fixed Agent exit behavior so invalid or discarded tool calls no longer cause premature termination under the default text exit condition, allowing the agent loop to recover on the next iteration.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v2.30.2",
-      "sourceTitle": "Release v2.30.2 \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Release v2.30.2 · deepset-ai/haystack",
       "impact": "medium"
     },
     {
@@ -4743,7 +4795,7 @@
       "type": "release",
       "summary": "Paperclip v2026.618.0 added a Skills Store, self-hostable Kubernetes sandbox execution, per-company tenant isolation, workspace artifact viewing, and opt-in OpenTelemetry instrumentation.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.618.0",
-      "sourceTitle": "Release v2026.618.0 \u00b7 paperclipai/paperclip",
+      "sourceTitle": "Release v2026.618.0 · paperclipai/paperclip",
       "impact": "high"
     },
     {
@@ -4755,7 +4807,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.9.0 added tool-approval middleware, integrated approvals into Harness agents, denied MCP server-initiated sampling by default, and promoted orchestrations to stable.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.9.0",
-      "sourceTitle": "Release python-1.9.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.9.0 · microsoft/agent-framework",
       "impact": "high"
     },
     {
@@ -4767,7 +4819,7 @@
       "type": "release",
       "summary": "Semantic Kernel Python 1.43.1 added function_choice_behavior support to Azure AI and OpenAI Assistant agents, fixed MessagePack handling, and rejected encoded dot-segment paths in OpenAPI plugins.",
       "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.43.1",
-      "sourceTitle": "Release python-1.43.1 \u00b7 microsoft/semantic-kernel",
+      "sourceTitle": "Release python-1.43.1 · microsoft/semantic-kernel",
       "impact": "high"
     },
     {
@@ -4791,7 +4843,7 @@
       "type": "release",
       "summary": "Mastra 1.42.0 added trusted system-actor execution for background workflows, tool suspension primitives across agents, thread-state durability, and new observability/storage options for production agent operations.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.42.0",
-      "sourceTitle": "June 12, 2026 \u00b7 @mastra/core@1.42.0 \u00b7 mastra-ai/mastra",
+      "sourceTitle": "June 12, 2026 · @mastra/core@1.42.0 · mastra-ai/mastra",
       "impact": "medium"
     },
     {
@@ -4803,7 +4855,7 @@
       "type": "release",
       "summary": "CrewAI 1.14.7 added pluggable backends for memory, knowledge, RAG, and flow, plus a chat API, Snowflake Cortex provider support, and dependency CVE fixes.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.14.7",
-      "sourceTitle": "Release 1.14.7 \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Release 1.14.7 · crewAIInc/crewAI",
       "impact": "medium"
     },
     {
@@ -4815,7 +4867,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.8.1 added MCP long-running task support and OpenTelemetry spans aligned to GenAI semantic conventions, while tightening MCP tool-argument filtering.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.8.1",
-      "sourceTitle": "Release python-1.8.1 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "Release python-1.8.1 · microsoft/agent-framework",
       "impact": "medium"
     },
     {
@@ -4827,7 +4879,7 @@
       "type": "release",
       "summary": "LangFlow 1.10.0 added memory base APIs and UI components, sandboxed file-system support for agents, and native structured output on its Agent component.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.10.0",
-      "sourceTitle": "Release 1.10.0 \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Release 1.10.0 · langflow-ai/langflow",
       "impact": "medium"
     },
     {
@@ -4863,7 +4915,7 @@
       "type": "rename",
       "summary": "Cognition renamed the Windsurf editor to Devin Desktop, keeping plans, settings, and extensions, and made an Agent Command Center the default surface.",
       "sourceUrl": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
-      "sourceTitle": "Windsurf is now Devin Desktop \u00b7 Devin",
+      "sourceTitle": "Windsurf is now Devin Desktop · Devin",
       "impact": "high"
     },
     {
@@ -4875,7 +4927,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework 1.7.0 added harness agents, A2A session support, and new Foundry integration hooks, extending the framework's orchestration and inter-agent workflow surface.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.7.0",
-      "sourceTitle": "python-1.7.0 \u00b7 microsoft/agent-framework",
+      "sourceTitle": "python-1.7.0 · microsoft/agent-framework",
       "impact": "medium"
     },
     {
@@ -4923,7 +4975,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework 1.4.0 introduced experimental skills API breaking changes, migrated its A2A layer to a2a-sdk v1.0, and tightened default DevUI access controls and CORS posture.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.4.0",
-      "sourceTitle": "Release python-1.4.0 \u00b7 microsoft/agent-framework \u00b7 GitHub",
+      "sourceTitle": "Release python-1.4.0 · microsoft/agent-framework · GitHub",
       "impact": "high"
     },
     {
@@ -4935,7 +4987,7 @@
       "type": "release",
       "summary": "LangFlow 1.9.3 shipped as a critical security release with SSRF protection, DNS rebinding prevention, dependency CVE fixes, and an explicit immediate-upgrade recommendation.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.9.3",
-      "sourceTitle": "Release 1.9.3 \u00b7 langflow-ai/langflow \u00b7 GitHub",
+      "sourceTitle": "Release 1.9.3 · langflow-ai/langflow · GitHub",
       "impact": "high"
     },
     {
@@ -4959,7 +5011,7 @@
       "type": "release",
       "summary": "Dify 1.14.1 hardened self-hosted SECRET_KEY handling, protected internal metrics endpoints, fixed tenant-isolation issues, and refreshed dependencies for CVE-2026-42208 and related risks.",
       "sourceUrl": "https://github.com/langgenius/dify/releases/tag/1.14.1",
-      "sourceTitle": "Security hardening, workflow stability, and cleaner self-hosted deployments \u00b7 langgenius/dify \u00b7 GitHub",
+      "sourceTitle": "Security hardening, workflow stability, and cleaner self-hosted deployments · langgenius/dify · GitHub",
       "impact": "high"
     },
     {
@@ -4971,7 +5023,7 @@
       "type": "release",
       "summary": "LangGraph 1.2.0 promoted its alpha packages to official releases and added durable error-handler resume across host crashes, improving reliability for stateful production agent workflows.",
       "sourceUrl": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.0",
-      "sourceTitle": "Release langgraph==1.2.0 \u00b7 langchain-ai/langgraph \u00b7 GitHub",
+      "sourceTitle": "Release langgraph==1.2.0 · langchain-ai/langgraph · GitHub",
       "impact": "medium"
     },
     {
@@ -4981,7 +5033,7 @@
       "toolName": "Microsoft Foundry",
       "category": "platforms",
       "type": "feature",
-      "summary": "Foundry Local 1.1 added live transcription, embeddings, and Responses API support, expanding Microsoft\u2019s local/no-cloud deployment path for speech, RAG, and tool-calling workloads.",
+      "summary": "Foundry Local 1.1 added live transcription, embeddings, and Responses API support, expanding Microsoft’s local/no-cloud deployment path for speech, RAG, and tool-calling workloads.",
       "sourceUrl": "https://devblogs.microsoft.com/foundry/foundry-local-v1-1/",
       "sourceTitle": "Foundry Local 1.1: Live Transcription, Embeddings, and Responses API",
       "impact": "medium"
@@ -4995,7 +5047,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.3.0 added class-based skill definitions plus experimental session-mode and todo-list harness context providers, expanding structured agent composition patterns.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.3.0",
-      "sourceTitle": "Release python-1.3.0 \u00b7 microsoft/agent-framework \u00b7 GitHub",
+      "sourceTitle": "Release python-1.3.0 · microsoft/agent-framework · GitHub",
       "impact": "medium"
     },
     {
@@ -5007,7 +5059,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.16.0 changed the default model to gpt-5.4-mini for runs without an explicit model, altering baseline behavior, reasoning defaults, and potential cost/perf expectations.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.16.0",
-      "sourceTitle": "Release v0.16.0 \u00b7 openai/openai-agents-python \u00b7 GitHub",
+      "sourceTitle": "Release v0.16.0 · openai/openai-agents-python · GitHub",
       "impact": "high"
     },
     {
@@ -5019,7 +5071,7 @@
       "type": "release",
       "summary": "Mastra 1.32.0 introduced fine-grained authorization checks across agent runs, tool and workflow execution, memory thread access, server adapters, and MCP paths.",
       "sourceUrl": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.32.0",
-      "sourceTitle": "Release @mastra/core@1.32.0 \u00b7 mastra-ai/mastra \u00b7 GitHub",
+      "sourceTitle": "Release @mastra/core@1.32.0 · mastra-ai/mastra · GitHub",
       "impact": "high"
     },
     {
@@ -5041,9 +5093,9 @@
       "toolName": "AWS Bedrock Agents",
       "category": "agents",
       "type": "feature",
-      "summary": "AWS announced Amazon Bedrock AgentCore availability in the South America (S\u00e3o Paulo) Region, extending managed agent runtime coverage into an additional geography.",
+      "summary": "AWS announced Amazon Bedrock AgentCore availability in the South America (São Paulo) Region, extending managed agent runtime coverage into an additional geography.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/05/agentcore-sao-paulo-region/",
-      "sourceTitle": "Amazon Bedrock AgentCore is now available in the South America (S\u00e3o Paulo) Region",
+      "sourceTitle": "Amazon Bedrock AgentCore is now available in the South America (São Paulo) Region",
       "impact": "medium"
     },
     {
@@ -5055,7 +5107,7 @@
       "type": "release",
       "summary": "LangFlow 1.9.2 added telemetry to deployment APIs and shipped fixes across env var resolution, Google embeddings dimensions, and related deployment/runtime paths.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.9.2",
-      "sourceTitle": "Release 1.9.2 \u00b7 langflow-ai/langflow \u00b7 GitHub",
+      "sourceTitle": "Release 1.9.2 · langflow-ai/langflow · GitHub",
       "impact": "medium"
     },
     {
@@ -5067,7 +5119,7 @@
       "type": "release",
       "summary": "OpenAI Agents SDK 0.15.0 changed refusal handling to raise ModelRefusalError explicitly instead of surfacing empty outputs, a behavior change that can affect run-loop integrations.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.15.0",
-      "sourceTitle": "Release v0.15.0 \u00b7 openai/openai-agents-python \u00b7 GitHub",
+      "sourceTitle": "Release v0.15.0 · openai/openai-agents-python · GitHub",
       "impact": "high"
     },
     {
@@ -5079,7 +5131,7 @@
       "type": "deprecation",
       "summary": "AWS announced end of support for Amazon Q Developer IDE plugins and paid subscriptions on April 30, 2027, blocked new signups from May 15, 2026, and recommended Kiro.",
       "sourceUrl": "https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/",
-      "sourceTitle": "Amazon Q Developer end-of-support announcement \u00b7 AWS DevOps Blog",
+      "sourceTitle": "Amazon Q Developer end-of-support announcement · AWS DevOps Blog",
       "impact": "high"
     },
     {
@@ -5091,7 +5143,7 @@
       "type": "release",
       "summary": "CrewAI 1.14.4 added Azure OpenAI Responses API support, Azure AI Inference credential-scope forwarding, Vertex AI workload identity guidance, and new research/search tools integrations.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.14.4",
-      "sourceTitle": "Release 1.14.4 \u00b7 crewAIInc/crewAI \u00b7 GitHub",
+      "sourceTitle": "Release 1.14.4 · crewAIInc/crewAI · GitHub",
       "impact": "medium"
     },
     {
@@ -5103,7 +5155,7 @@
       "type": "release",
       "summary": "Dify 1.14.0 introduced collaborative workflow editing with synced graph updates and presence indicators, while keeping collaboration disabled by default for self-hosted deployments.",
       "sourceUrl": "https://github.com/langgenius/dify/releases/tag/1.14.0",
-      "sourceTitle": "Release v1.14.0 \u00b7 langgenius/dify \u00b7 GitHub",
+      "sourceTitle": "Release v1.14.0 · langgenius/dify · GitHub",
       "impact": "medium"
     },
     {
@@ -5115,7 +5167,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.2.2 added an Azure AI Content Understanding context provider for documents, images, audio, and video, expanding enterprise attachment analysis paths.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.2.2",
-      "sourceTitle": "Release python-1.2.2 \u00b7 microsoft/agent-framework \u00b7 GitHub",
+      "sourceTitle": "Release python-1.2.2 · microsoft/agent-framework · GitHub",
       "impact": "medium"
     },
     {
@@ -5127,7 +5179,7 @@
       "type": "release",
       "summary": "Paperclip v2026.428.0 added pause/resume controls for agents in the sidebar and improved handling for long issue threads, extending day-2 control-plane usability.",
       "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/v2026.428.0",
-      "sourceTitle": "Release v2026.428.0 \u00b7 paperclipai/paperclip \u00b7 GitHub",
+      "sourceTitle": "Release v2026.428.0 · paperclipai/paperclip · GitHub",
       "impact": "medium"
     },
     {
@@ -5139,7 +5191,7 @@
       "type": "release",
       "summary": "Semantic Kernel Python 1.41.3 added SQL Server field and table name escaping and extended in-memory collection filter blocklists, tightening connector safety for production use.",
       "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.41.3",
-      "sourceTitle": "Release python-1.41.3 \u00b7 microsoft/semantic-kernel \u00b7 GitHub",
+      "sourceTitle": "Release python-1.41.3 · microsoft/semantic-kernel · GitHub",
       "impact": "medium"
     },
     {
@@ -5151,7 +5203,7 @@
       "type": "release",
       "summary": "LangFlow 1.9.1 shipped security fixes for MCP path traversal, cross-user disclosure, upload auth, IDOR, XSS handling, and webhook auth defaults, alongside Gemini 3 tool-calling updates.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.9.1",
-      "sourceTitle": "Release 1.9.1 \u00b7 langflow-ai/langflow \u00b7 GitHub",
+      "sourceTitle": "Release 1.9.1 · langflow-ai/langflow · GitHub",
       "impact": "high"
     },
     {
@@ -5163,7 +5215,7 @@
       "type": "release",
       "summary": "CrewAI 1.14.3 added Bedrock V4 support, checkpoint and fork support for standalone agents, Azure DefaultAzureCredential fallback, and security dependency patches.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.14.3",
-      "sourceTitle": "Release 1.14.3 \u00b7 crewAIInc/crewAI \u00b7 GitHub",
+      "sourceTitle": "Release 1.14.3 · crewAIInc/crewAI · GitHub",
       "impact": "medium"
     },
     {
@@ -5175,7 +5227,7 @@
       "type": "release",
       "summary": "Microsoft Agent Framework Python 1.2.0 added a functional workflow API, OpenTelemetry support for GitHubCopilotAgent, and an A2A bridge, extending interoperability and observability for production agent deployments.",
       "sourceUrl": "https://github.com/microsoft/agent-framework/releases/tag/python-1.2.0",
-      "sourceTitle": "Release python-1.2.0 \u00b7 microsoft/agent-framework \u00b7 GitHub",
+      "sourceTitle": "Release python-1.2.0 · microsoft/agent-framework · GitHub",
       "impact": "high"
     },
     {
@@ -5211,7 +5263,7 @@
       "type": "release",
       "summary": "Haystack 2.28.0 introduced breaking API changes around request exception handling, LLM initialization, and agent invocation signatures, with new runtime State injection for tools.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases/tag/v2.28.0",
-      "sourceTitle": "Release v2.28.0 \u00b7 deepset-ai/haystack \u00b7 GitHub",
+      "sourceTitle": "Release v2.28.0 · deepset-ai/haystack · GitHub",
       "impact": "high"
     },
     {
@@ -5223,7 +5275,7 @@
       "type": "release",
       "summary": "Flowise's April 14 release focused on security hardening, including a fix for a hardcoded CORS wildcard on the TTS endpoint and additional MCP server configuration protections.",
       "sourceUrl": "https://github.com/FlowiseAI/Flowise/releases",
-      "sourceTitle": "Releases \u00b7 FlowiseAI/Flowise",
+      "sourceTitle": "Releases · FlowiseAI/Flowise",
       "impact": "high",
       "title": "Flowise release tightens security around CORS and MCP config"
     },
@@ -5236,7 +5288,7 @@
       "type": "release",
       "summary": "CrewAI posted a new pre-release on April 14 with resume hints for devtools failure handling and a Bedrock Converse API strict-mode fix, extending its agent runtime integrations.",
       "sourceUrl": "https://github.com/crewAIInc/crewAI/releases",
-      "sourceTitle": "Releases \u00b7 crewAIInc/crewAI",
+      "sourceTitle": "Releases · crewAIInc/crewAI",
       "impact": "medium",
       "title": "CrewAI pre-release adds Bedrock strict-mode fixes"
     },
@@ -5249,7 +5301,7 @@
       "type": "release",
       "summary": "n8n published pre-release 2.17.0 on April 13 with AI-builder credential-context changes plus fixes across PostHog, NASA, Peekalink, Clearbit, and Uptime Robot integrations.",
       "sourceUrl": "https://github.com/n8n-io/n8n/releases",
-      "sourceTitle": "Releases \u00b7 n8n-io/n8n",
+      "sourceTitle": "Releases · n8n-io/n8n",
       "impact": "medium",
       "title": "n8n 2.17.0 pre-release expands AI-builder integration fixes"
     },
@@ -5262,7 +5314,7 @@
       "type": "release",
       "summary": "The OpenAI Agents SDK April 9 release hardened SQLite and SQLAlchemy session handling and expanded tracing documentation, signaling continued stabilization of the production agent stack.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases",
-      "sourceTitle": "Releases \u00b7 openai/openai-agents-python",
+      "sourceTitle": "Releases · openai/openai-agents-python",
       "impact": "medium",
       "title": "OpenAI Agents SDK release hardens tracing and SQL session handling"
     },
@@ -5275,7 +5327,7 @@
       "type": "release",
       "summary": "Semantic Kernel's April 8 release included prompt-template serialization improvements and dependency updates, keeping Microsoft's orchestration SDK active as Agent Framework work continues.",
       "sourceUrl": "https://github.com/microsoft/semantic-kernel/releases",
-      "sourceTitle": "Releases \u00b7 microsoft/semantic-kernel",
+      "sourceTitle": "Releases · microsoft/semantic-kernel",
       "impact": "medium",
       "title": "Semantic Kernel refreshes prompt serialization and dependencies"
     },
@@ -5288,7 +5340,7 @@
       "type": "release",
       "summary": "Langflow's April 7 release added Windows Playwright coverage to nightly builds and refreshed desktop documentation, indicating continued maintenance after the DataStax-to-IBM deal.",
       "sourceUrl": "https://github.com/langflow-ai/langflow/releases",
-      "sourceTitle": "Releases \u00b7 langflow-ai/langflow",
+      "sourceTitle": "Releases · langflow-ai/langflow",
       "impact": "medium",
       "title": "Langflow release adds Windows Playwright coverage"
     },
@@ -5301,7 +5353,7 @@
       "type": "release",
       "summary": "Haystack's April 1 release highlighted automatic list joining inside pipelines, simplifying multi-input workflow construction without extra glue components.",
       "sourceUrl": "https://github.com/deepset-ai/haystack/releases",
-      "sourceTitle": "Releases \u00b7 deepset-ai/haystack",
+      "sourceTitle": "Releases · deepset-ai/haystack",
       "impact": "medium",
       "title": "Haystack simplifies multi-input pipelines with automatic list joining"
     },
@@ -5314,7 +5366,7 @@
       "type": "release",
       "summary": "Dify v1.13.3 shipped on March 27 with workflow, streaming, and knowledge-retrieval stability fixes, reinforcing its push toward more reliable production orchestration.",
       "sourceUrl": "https://github.com/langgenius/dify/releases",
-      "sourceTitle": "Releases \u00b7 langgenius/dify",
+      "sourceTitle": "Releases · langgenius/dify",
       "impact": "medium",
       "title": "Dify 1.13.3 ships workflow and retrieval stability fixes"
     },
@@ -5340,7 +5392,7 @@
       "type": "release",
       "summary": "LlamaIndex's March 16 release notes show coordinated package updates across the agent stack, including AgentMesh and Azure-related modules, alongside deprecation of Python 3.9 support.",
       "sourceUrl": "https://github.com/run-llama/llama_index/releases",
-      "sourceTitle": "Releases \u00b7 run-llama/llama_index",
+      "sourceTitle": "Releases · run-llama/llama_index",
       "impact": "medium",
       "title": "LlamaIndex coordinates agent-stack package updates and drops Python 3.9"
     },
@@ -5353,7 +5405,7 @@
       "type": "release",
       "summary": "NeMo Guardrails' March 12 release introduced IORails for parallel input/output safety execution, plus OpenAI-compatible server support and standalone async rail validation.",
       "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails/releases",
-      "sourceTitle": "Releases \u00b7 NVIDIA-NeMo/Guardrails",
+      "sourceTitle": "Releases · NVIDIA-NeMo/Guardrails",
       "impact": "medium",
       "title": "NeMo Guardrails adds parallel IORails safety execution"
     },
