@@ -11,13 +11,27 @@
     <title>LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-06" />
-    <summary>LangFlow 1.14.0, released December 8, 2026 (latest stable 1.14.1), retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.</summary>
+    <summary>LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="orchestration, deprecation, high" />
     <source>
-      <id>https://github.com/langflow-ai/langflow/releases</id>
-      <title>LangFlow releases</title>
-      <link href="https://github.com/langflow-ai/langflow/releases" />
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.14.1</id>
+      <title>Release v1.14.1 · langflow-ai/langflow</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.14.1" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-05</id>
+    <title>n8n 3.6.4 — first 3.x stable release</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-05" />
+    <summary>n8n 3.6.4 (December 14, 2026) is the first stable 3.x release. Breaking: Python and JavaScript code node runtime upgraded; eval sandbox removed. Adds native MCP client node, structured output, and tool-call inspector. See the 3.0 migration guide before upgrading from 2.x.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</id>
+      <title>Release n8n@3.6.4 · n8n-io/n8n</title>
+      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4" />
     </source>
   </entry>
   <entry>
@@ -53,7 +67,7 @@
     <title>Lakeflow Jobs multiple triggers and task-repair reach general availability</title>
     <updated>2026-12-07T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-05" />
-    <summary>Databricks Lakeflow Jobs multiple triggers became generally available on December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release made it possible to repair finished tasks in a running job while remaining tasks continue executing.</summary>
+    <summary>Databricks Lakeflow Jobs multiple triggers became generally available December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release allows repairing finished tasks in a running job while remaining tasks continue.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="orchestration, feature, low" />
     <source>

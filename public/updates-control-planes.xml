@@ -7,6 +7,20 @@
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-06</id>
+    <title>Paperclip 2026.1214.0 released</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-06" />
+    <summary>Paperclip 2026.1214.0, released December 14, 2026, is a CalVer maintenance release with stability and performance fixes. Available on GitHub.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, low" />
+    <source>
+      <id>https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0</id>
+      <title>Release 2026.1214.0 · paperclipai/paperclip</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-05-01</id>
     <title>Kore.ai Artemis v1.11.0 adds Amazon Connect and SCIM 2.0</title>
     <updated>2026-12-05T00:00:00.000Z</updated>
@@ -25,7 +39,7 @@
     <title>AI Control Tower integrates with Amazon Bedrock AgentCore at re:Invent</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-09" />
-    <summary>ServiceNow announced on December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. Capabilities are in select-customer testing.</summary>
+    <summary>ServiceNow announced December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. In select-customer testing.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="control-planes, feature, medium" />
     <source>

@@ -21,6 +21,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-13</id>
+    <title>Opik 2.4.24 released</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-13" />
+    <summary>Opik 2.4.24, released December 15, 2026, adds trace and span count metrics to dataset experiments and fixes LiteLLM callback compatibility. Available on PyPI.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, release, low" />
+    <source>
+      <id>https://github.com/comet-ml/opik/releases/tag/2.4.24</id>
+      <title>Release 2.4.24 · comet-ml/opik</title>
+      <link href="https://github.com/comet-ml/opik/releases/tag/2.4.24" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-04</id>
     <title>Arize Phoenix 23.0.0 reworks online evaluations in a breaking change</title>
     <updated>2026-12-11T00:00:00.000Z</updated>

@@ -5,7 +5,7 @@
   "datasetLicenseNote": "Publication licence for this dataset file. Each record's own licence is in its `license` field.",
   "source": "https://www.enterpriseai.tools",
   "generatedAt": "2026-12-15",
-  "count": 429,
+  "count": 433,
   "updates": [
     {
       "id": "update-2026-12-15-01",
@@ -15,7 +15,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Salesforce integration and SSH sessions reach GA in Claude Enterprise",
-      "summary": "Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines. Voice in Claude Code entered beta.",
+      "summary": "Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines.",
       "sourceUrl": "https://claude.com/changelog",
       "sourceTitle": "Claude changelog — December 15, 2026",
       "impact": "medium"
@@ -41,7 +41,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Copilot code review Max effort, Adaptive effort, and security scans reach GA",
-      "summary": "GitHub Copilot code review Max effort, Adaptive effort (auto-selects review depth by PR complexity), Secret Protection AI Scan, dependency vulnerability scan, and license compliance scan all reached general availability on December 15, 2026. Adaptive effort becomes the default review mode on January 14, 2027.",
+      "summary": "GitHub Copilot code review Max effort, Adaptive effort, Secret Protection AI Scan, dependency vulnerability scan, and license compliance scan reached GA December 15, 2026. Adaptive effort becomes the default review mode on January 14, 2027.",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
       "sourceTitle": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
       "impact": "high"
@@ -80,9 +80,9 @@
       "category": "orchestration",
       "type": "deprecation",
       "title": "LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components",
-      "summary": "LangFlow 1.14.0, released December 8, 2026 (latest stable 1.14.1), retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.",
-      "sourceUrl": "https://github.com/langflow-ai/langflow/releases",
-      "sourceTitle": "LangFlow releases",
+      "summary": "LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.",
+      "sourceUrl": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1",
+      "sourceTitle": "Release v1.14.1 · langflow-ai/langflow",
       "impact": "high"
     },
     {
@@ -117,9 +117,9 @@
       "toolId": "microsoft-foundry-agent-service",
       "toolName": "Microsoft Foundry Agent Service",
       "category": "agents",
-      "type": "feature",
+      "type": "model-addition",
       "title": "GPT-6.3 Astra broadly available in Microsoft Foundry",
-      "summary": "GPT-6.3 Astra became broadly available in Microsoft Foundry on December 15, 2026, offering stronger agentic coding and more efficient high-effort reasoning versus GPT-6.2 Astra. It maintains continuity with existing Responses API prompts. Persistent mode and audio/video perception are listed as coming soon.",
+      "summary": "GPT-6.3 Astra became broadly available in Microsoft Foundry December 15, 2026, with stronger agentic coding and efficient high-effort reasoning versus GPT-6.2 Astra. Maintains Responses API prompt continuity. Persistent mode and audio/video perception are coming soon.",
       "sourceUrl": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
       "sourceTitle": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
       "impact": "medium"
@@ -132,7 +132,7 @@
       "category": "assistants",
       "type": "release",
       "title": "Codex CLI 0.178.0 makes GPT-6.3 Astra the default and adds /goal",
-      "summary": "OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts at 70% and 85% of limit.",
+      "summary": "OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts.",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
       "sourceTitle": "Codex rust-v0.178.0 release notes",
       "impact": "medium"
@@ -145,7 +145,7 @@
       "category": "agents",
       "type": "release",
       "title": "Strands Agents 1.70.0 (Python) and 1.29.0 (TypeScript) ship breaking changes",
-      "summary": "Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff with jitter.",
+      "summary": "Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff.",
       "sourceUrl": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0",
       "sourceTitle": "Strands Agents python/v1.70.0 release notes",
       "impact": "medium"
@@ -164,6 +164,19 @@
       "impact": "low"
     },
     {
+      "id": "update-2026-12-15-13",
+      "date": "2026-12-15",
+      "toolId": "opik",
+      "toolName": "Opik",
+      "category": "observability",
+      "type": "release",
+      "title": "Opik 2.4.24 released",
+      "summary": "Opik 2.4.24, released December 15, 2026, adds trace and span count metrics to dataset experiments and fixes LiteLLM callback compatibility. Available on PyPI.",
+      "sourceUrl": "https://github.com/comet-ml/opik/releases/tag/2.4.24",
+      "sourceTitle": "Release 2.4.24 · comet-ml/opik",
+      "impact": "low"
+    },
+    {
       "id": "update-2026-12-14-01",
       "date": "2026-12-14",
       "toolId": "chatgpt-enterprise",
@@ -171,7 +184,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "OpenAI Skydive brings 10x-faster computer use to macOS",
-      "summary": "OpenAI launched Skydive on December 14, 2026, a new interface in the ChatGPT macOS desktop app that lets ChatGPT see the screen, click, type, and navigate apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.",
+      "summary": "OpenAI launched Skydive December 14, 2026, a ChatGPT macOS desktop interface that sees the screen, clicks, types, and navigates apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.",
       "sourceUrl": "https://openai.com/index/meet-skydive/",
       "sourceTitle": "Meet Skydive | OpenAI",
       "impact": "high"
@@ -184,7 +197,7 @@
       "category": "assistants",
       "type": "release",
       "title": "Claude Code 2.1.347 adds /eval-builder and enterprise device sign-in",
-      "summary": "Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta (tests /code-review against past pull requests on paid plans), /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents.",
+      "summary": "Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta, /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents.",
       "sourceUrl": "https://code.claude.com/docs/en/changelog",
       "sourceTitle": "Claude Code changelog",
       "impact": "medium"
@@ -210,10 +223,36 @@
       "category": "assistants",
       "type": "feature",
       "title": "Claude Enterprise Plugins API reaches general availability",
-      "summary": "Anthropic said on December 14, 2026 that the Plugins API is generally available for Enterprise admins, who can now inventory and control plugins through their own tools. A model router beta also lets eligible Enterprise admins have Claude select the model and effort level for each chat.",
+      "summary": "Anthropic said December 14, 2026 that the Plugins API is generally available for Enterprise admins, who can now inventory and control plugins through their own tools. A model router beta lets eligible Enterprise admins have Claude auto-select the model and effort level per chat.",
       "sourceUrl": "https://claude.com/changelog",
       "sourceTitle": "Claude changelog — December 14, 2026",
       "impact": "medium"
+    },
+    {
+      "id": "update-2026-12-14-05",
+      "date": "2026-12-14",
+      "toolId": "n8n",
+      "toolName": "n8n",
+      "category": "orchestration",
+      "type": "release",
+      "title": "n8n 3.6.4 — first 3.x stable release",
+      "summary": "n8n 3.6.4 (December 14, 2026) is the first stable 3.x release. Breaking: Python and JavaScript code node runtime upgraded; eval sandbox removed. Adds native MCP client node, structured output, and tool-call inspector. See the 3.0 migration guide before upgrading from 2.x.",
+      "sourceUrl": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4",
+      "sourceTitle": "Release n8n@3.6.4 · n8n-io/n8n",
+      "impact": "medium"
+    },
+    {
+      "id": "update-2026-12-14-06",
+      "date": "2026-12-14",
+      "toolId": "paperclip",
+      "toolName": "Paperclip",
+      "category": "control-planes",
+      "type": "release",
+      "title": "Paperclip 2026.1214.0 released",
+      "summary": "Paperclip 2026.1214.0, released December 14, 2026, is a CalVer maintenance release with stability and performance fixes. Available on GitHub.",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0",
+      "sourceTitle": "Release 2026.1214.0 · paperclipai/paperclip",
+      "impact": "low"
     },
     {
       "id": "update-2026-12-12-01",
@@ -234,7 +273,7 @@
       "toolId": "chatgpt-enterprise",
       "toolName": "ChatGPT Enterprise",
       "category": "assistants",
-      "type": "release",
+      "type": "model-addition",
       "title": "GPT-6.3 Astra is available in ChatGPT and the API",
       "summary": "OpenAI introduced GPT-6.3 Astra on December 11, 2026, available to Plus, Pro, Business, Edu, and Enterprise users in ChatGPT and as gpt-6.3-astra in the API at $8/M input and $40/M output tokens. It leads agentic coding benchmarks and can process hour-long videos.",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -314,7 +353,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Databricks Genie for Financial Services generally available on Marketplace",
-      "summary": "Databricks launched Genie for Financial Services on December 10, 2026, the first Genie for Industries offering. Five Genie Context Engines cover credit risk, finance and treasury, anti-money laundering, underwriting and actuarial, and investment research. Available via Databricks Marketplace.",
+      "summary": "Databricks launched Genie for Financial Services December 10, 2026, the first Genie for Industries offering. Five Context Engines cover credit risk, treasury, anti-money laundering, underwriting, and investment research. Available via Databricks Marketplace.",
       "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services",
       "sourceTitle": "Databricks Launches Genie for Financial Services",
       "impact": "medium"
@@ -340,7 +379,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Gemini agent for business expands globally with Workspace and third-party integrations",
-      "summary": "Google CEO Sundar Pichai announced on December 9, 2026 that the Gemini agent for business is now available globally in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack without file transfers. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly.",
+      "summary": "Google announced December 9, 2026 that the Gemini agent for business is globally available in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly.",
       "sourceUrl": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
       "sourceTitle": "Bringing the Gemini agent to businesses everywhere",
       "impact": "high"
@@ -379,7 +418,7 @@
       "category": "agents",
       "type": "release",
       "title": "OpenAI Agents SDK 0.27.0 adds call_id to realtime tool events",
-      "summary": "OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry, and SQLite history skips JSON null rows.",
+      "summary": "OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry.",
       "sourceUrl": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
       "sourceTitle": "OpenAI Agents SDK v0.27.0 release notes",
       "impact": "low"
@@ -457,7 +496,7 @@
       "category": "always-on-agents",
       "type": "feature",
       "title": "Meta Muse launches in the European Union",
-      "summary": "Meta said on December 7, 2026 that Muse is available in the EU from that date for users aged 18 or older on iOS, Android, and muse.ai. Muse can send emails, book travel, build custom spaces, and connect to services such as Instagram and calendar. Use of interactions for training is optional.",
+      "summary": "Meta said December 7, 2026 that Muse is available in the EU for users 18+ on iOS, Android, and muse.ai. It can send emails, book travel, build custom spaces, and connect to Instagram and calendar. Use of interactions for training is optional.",
       "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
       "sourceTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
       "impact": "high"
@@ -470,7 +509,7 @@
       "category": "agent-identity",
       "type": "feature",
       "title": "Saviynt launches Agent Identity Authority for verified agent-to-agent delegation",
-      "summary": "Saviynt announced Agent Identity Authority at Gartner IAM on December 7, 2026. It gives every agent a cryptographically verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when an agent's authority is revoked. Also ships Zuma MCP and CrowdStrike integrations.",
+      "summary": "Saviynt announced Agent Identity Authority December 7, 2026. It gives every agent a verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when revoked. Also ships Zuma MCP and CrowdStrike integrations.",
       "sourceUrl": "https://saviynt.com/blog/securing-ai-actions",
       "sourceTitle": "Saviynt Launches Agent Identity Authority",
       "impact": "high"
@@ -483,7 +522,7 @@
       "category": "orchestration",
       "type": "feature",
       "title": "Lakeflow Jobs multiple triggers and task-repair reach general availability",
-      "summary": "Databricks Lakeflow Jobs multiple triggers became generally available on December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release made it possible to repair finished tasks in a running job while remaining tasks continue executing.",
+      "summary": "Databricks Lakeflow Jobs multiple triggers became generally available December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release allows repairing finished tasks in a running job while remaining tasks continue.",
       "sourceUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
       "sourceTitle": "Databricks December 2026 release notes",
       "impact": "low"
@@ -522,7 +561,7 @@
       "category": "gateways",
       "type": "feature",
       "title": "AI guardrails on Unity Gateway model and MCP services now in Beta",
-      "summary": "Databricks added AI guardrails as ABAC policies on Unity Gateway model, model provider, and MCP services on December 4, 2026 (Beta). Guardrails can be attached at catalog, schema, metastore, or service level, bringing governance parity between Unity Catalog data controls and AI gateway traffic.",
+      "summary": "Databricks added AI guardrails as ABAC policies on Unity Gateway model, model provider, and MCP services December 4, 2026 (Beta). Attachable at catalog, schema, metastore, or service level, bringing governance parity between Unity Catalog data controls and AI gateway traffic.",
       "sourceUrl": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
       "sourceTitle": "Databricks December 2026 release notes",
       "impact": "medium"
@@ -541,6 +580,19 @@
       "impact": "medium"
     },
     {
+      "id": "update-2026-12-04-03",
+      "date": "2026-12-04",
+      "toolId": "beeai-framework",
+      "toolName": "BeeAI Framework",
+      "category": "agents",
+      "type": "release",
+      "title": "BeeAI Framework 0.1.87 released",
+      "summary": "BeeAI Framework 0.1.87, released December 4, 2026, is a maintenance release with bug fixes and dependency updates. Available on PyPI.",
+      "sourceUrl": "https://github.com/i-am-bee/beeai-framework/releases/tag/0.1.87",
+      "sourceTitle": "Release 0.1.87 · i-am-bee/beeai-framework",
+      "impact": "low"
+    },
+    {
       "id": "update-2026-12-03-01",
       "date": "2026-12-03",
       "toolId": "microsoft-entra-agent-id",
@@ -548,7 +600,7 @@
       "category": "agent-identity",
       "type": "feature",
       "title": "Entra Agent ID lifecycle policies reach GA; local agent discovery in preview",
-      "summary": "Microsoft Entra Agent ID lifecycle policies became generally available on December 3, 2026, requiring Entra ID P1 or Microsoft 365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable or delete ownerless agents. Local agent discovery for 60 agent types including Claude Code and Copilot CLI entered public preview.",
+      "summary": "Microsoft Entra Agent ID lifecycle policies became GA December 3, 2026, requiring Entra ID P1 or M365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable ownerless agents. Local agent discovery for 60 agent types including Claude Code entered preview.",
       "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459",
       "sourceTitle": "What's new in Microsoft Entra: December 2026",
       "impact": "high"
@@ -574,7 +626,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Claude runs on-premises in customer data centers via AWS AI Factories",
-      "summary": "Announced at AWS re:Invent on December 2, 2026, Claude can now run fully on-premises in a customer's own data center through Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team.",
+      "summary": "Announced at AWS re:Invent December 2, 2026: Claude can now run fully on-premises in a customer's own data center via Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team.",
       "sourceUrl": "https://claude.com/changelog/claude-via-aws-ai-factories",
       "sourceTitle": "Claude via AWS AI Factories – Anthropic changelog",
       "impact": "high"
@@ -599,10 +651,10 @@
       "toolName": "agentgateway",
       "category": "gateways",
       "type": "release",
-      "title": "agentgateway 1.8.0 patches cross-namespace policy bypass",
+      "title": "agentgateway 1.8.1 patches cross-namespace policy bypass",
       "summary": "agentgateway 1.8.0, released December 1, 2026, patches a cross-namespace policy bypass that skipped ReferenceGrant checks. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to keep prior behavior.",
-      "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0",
-      "sourceTitle": "agentgateway v1.8.0 release notes",
+      "sourceUrl": "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1",
+      "sourceTitle": "Release v1.8.1 · agentgateway/agentgateway",
       "impact": "high"
     },
     {
@@ -613,7 +665,7 @@
       "category": "agents",
       "type": "feature",
       "title": "Claude Managed Agents for Amazon Bedrock enters preview",
-      "summary": "AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026. The fully managed service runs Anthropic Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 AWS Regions at no additional charge beyond model and resource costs.",
+      "summary": "AWS launched Claude Managed Agents for Amazon Bedrock in preview December 1, 2026. It runs Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 Regions at no additional cost beyond model and resource fees.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
       "sourceTitle": "Claude Managed Agents for Amazon Bedrock is now available in preview",
       "impact": "high"
@@ -626,7 +678,7 @@
       "category": "agents",
       "type": "feature",
       "title": "AgentCore adds near-real-time cost visibility and 10x cheaper evaluations",
-      "summary": "Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts on December 1, 2026, alongside AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent 2026.",
+      "summary": "Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts December 1, 2026, with AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
       "sourceTitle": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
       "impact": "medium"
@@ -639,7 +691,7 @@
       "category": "agents",
       "type": "feature",
       "title": "AgentCore Runtime adds Strands Box sandboxed execution",
-      "summary": "Amazon Bedrock AgentCore Runtime now supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network activity. Deploy via the AgentCore CLI with the agent-python-strands-box-container template.",
+      "summary": "Amazon Bedrock AgentCore Runtime supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network access. Deploy via the AgentCore CLI strands-box-container template.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
       "sourceTitle": "Amazon Bedrock AgentCore runtime now supports Strands Box",
       "impact": "medium"
@@ -647,12 +699,12 @@
     {
       "id": "update-2026-12-01-05",
       "date": "2026-12-01",
-      "toolId": "aws-bedrock-agents",
-      "toolName": "Amazon Bedrock Agents",
-      "category": "agents",
-      "type": "feature",
+      "toolId": "aws-bedrock",
+      "toolName": "Amazon Bedrock",
+      "category": "platforms",
+      "type": "model-addition",
       "title": "Amazon Ergo open-weights model launches on Bedrock at AWS re:Invent",
-      "summary": "Amazon Ergo, an open-weights model for software engineering and agentic workflows, became available on Amazon Bedrock on December 1, 2026 at $1 per million input tokens and $3 per million output tokens. It runs on Trainium3 at over 400 output tokens per second and is also available via Hugging Face.",
+      "summary": "Amazon Ergo, an open-weights model for software engineering and agentic workflows, became available on Amazon Bedrock December 1, 2026 at $1/M input and $3/M output tokens. Runs on Trainium3 at over 400 output tokens per second; also available via Hugging Face.",
       "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
       "sourceTitle": "AWS re:Invent 2026 AI news updates – About Amazon",
       "impact": "medium"
@@ -665,7 +717,7 @@
       "category": "governance",
       "type": "feature",
       "title": "Bedrock Guardrails adds redactInput, redactOutput, suppressOutput, interruptOutput",
-      "summary": "Amazon Bedrock Guardrails added four new AgentCore policy effects in December 2026: redactInput masks sensitive data before forwarding, redactOutput masks detected data in responses, suppressOutput withholds a full response, and interruptOutput halts a stream. Third-party guardrail providers including Check Point and Zscaler are also supported.",
+      "summary": "Amazon Bedrock Guardrails added four AgentCore policy effects: redactInput, redactOutput, suppressOutput, and interruptOutput. Each controls whether sensitive content is masked, withheld, or the stream stopped. Providers including Check Point and Zscaler are supported.",
       "sourceUrl": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
       "sourceTitle": "Release notes for Amazon Bedrock AgentCore",
       "impact": "medium"
@@ -678,7 +730,7 @@
       "category": "gateways",
       "type": "feature",
       "title": "Databricks Marketplace launches Skills as a new asset type (Beta)",
-      "summary": "Databricks introduced Skills as a new Databricks Marketplace asset type on December 1, 2026, built on Unity Gateway Skills. Providers can publish skill collections, customers install them into their own Unity Catalog, and they become usable in Genie and coding agents. NVIDIA is the first contributor.",
+      "summary": "Databricks introduced Skills as a new Marketplace asset type December 1, 2026, built on Unity Gateway Skills. Providers publish collections, customers install them into their Unity Catalog, and they become usable in Genie and coding agents. NVIDIA is the first contributor.",
       "sourceUrl": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
       "sourceTitle": "Make your agents experts with Databricks Marketplace skills",
       "impact": "medium"
@@ -691,7 +743,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Microsoft 365 Copilot now available without a Microsoft 365 subscription",
-      "summary": "Starting December 1, 2026, Microsoft lets organizations purchase Copilot without a Microsoft 365 base subscription. The standalone SKU includes models from OpenAI and Anthropic, Word/Excel/PowerPoint web apps, Chat, and enterprise security. Deeper integrations such as Work IQ remain tied to M365 licensing.",
+      "summary": "From December 1, 2026, Microsoft lets organizations purchase Copilot without a Microsoft 365 subscription. The standalone SKU includes OpenAI and Anthropic models, Word/Excel/PowerPoint web apps, Chat, and enterprise security. Deeper integrations like Work IQ remain tied to M365.",
       "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
       "sourceTitle": "Expanding the availability of Copilot – Microsoft Copilot Blog",
       "impact": "medium"
@@ -704,7 +756,7 @@
       "category": "control-planes",
       "type": "feature",
       "title": "AI Control Tower integrates with Amazon Bedrock AgentCore at re:Invent",
-      "summary": "ServiceNow announced on December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. Capabilities are in select-customer testing.",
+      "summary": "ServiceNow announced December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. In select-customer testing.",
       "sourceUrl": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx",
       "sourceTitle": "ServiceNow brings real-time governance and management to AI agents built on AWS",
       "impact": "medium"
@@ -730,7 +782,7 @@
       "category": "assistants",
       "type": "feature",
       "title": "Google Workspace MCP servers and CLI reach general availability",
-      "summary": "Google made Workspace MCP servers and CLI generally available on November 24, 2026, covering Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From February 1, 2027, AI agents must use these MCP servers instead of REST APIs directly. Scaled-tier billing begins April 1, 2027.",
+      "summary": "Google made Workspace MCP servers and CLI generally available November 24, 2026, covering Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From February 1, 2027, AI agents must use these MCP servers instead of REST APIs. Scaled-tier billing begins April 1, 2027.",
       "sourceUrl": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
       "sourceTitle": "Workspace MCP servers and CLI, standardized usage tiers now available – Google Workspace Updates",
       "impact": "medium"

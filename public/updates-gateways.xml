@@ -39,7 +39,7 @@
     <title>AI guardrails on Unity Gateway model and MCP services now in Beta</title>
     <updated>2026-12-04T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-01" />
-    <summary>Databricks added AI guardrails as ABAC policies on Unity Gateway model, model provider, and MCP services on December 4, 2026 (Beta). Guardrails can be attached at catalog, schema, metastore, or service level, bringing governance parity between Unity Catalog data controls and AI gateway traffic.</summary>
+    <summary>Databricks added AI guardrails as ABAC policies on Unity Gateway model, model provider, and MCP services December 4, 2026 (Beta). Attachable at catalog, schema, metastore, or service level, bringing governance parity between Unity Catalog data controls and AI gateway traffic.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="gateways, feature, medium" />
     <source>
@@ -50,16 +50,16 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-01</id>
-    <title>agentgateway 1.8.0 patches cross-namespace policy bypass</title>
+    <title>agentgateway 1.8.1 patches cross-namespace policy bypass</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-01" />
     <summary>agentgateway 1.8.0, released December 1, 2026, patches a cross-namespace policy bypass that skipped ReferenceGrant checks. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to keep prior behavior.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="gateways, release, high" />
     <source>
-      <id>https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0</id>
-      <title>agentgateway v1.8.0 release notes</title>
-      <link href="https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0" />
+      <id>https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1</id>
+      <title>Release v1.8.1 · agentgateway/agentgateway</title>
+      <link href="https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1" />
     </source>
   </entry>
   <entry>
@@ -67,7 +67,7 @@
     <title>Databricks Marketplace launches Skills as a new asset type (Beta)</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-07" />
-    <summary>Databricks introduced Skills as a new Databricks Marketplace asset type on December 1, 2026, built on Unity Gateway Skills. Providers can publish skill collections, customers install them into their own Unity Catalog, and they become usable in Genie and coding agents. NVIDIA is the first contributor.</summary>
+    <summary>Databricks introduced Skills as a new Marketplace asset type December 1, 2026, built on Unity Gateway Skills. Providers publish collections, customers install them into their Unity Catalog, and they become usable in Genie and coding agents. NVIDIA is the first contributor.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="gateways, feature, medium" />
     <source>

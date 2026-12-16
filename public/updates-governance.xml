@@ -25,7 +25,7 @@
     <title>Bedrock Guardrails adds redactInput, redactOutput, suppressOutput, interruptOutput</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-06" />
-    <summary>Amazon Bedrock Guardrails added four new AgentCore policy effects in December 2026: redactInput masks sensitive data before forwarding, redactOutput masks detected data in responses, suppressOutput withholds a full response, and interruptOutput halts a stream. Third-party guardrail providers including Check Point and Zscaler are also supported.</summary>
+    <summary>Amazon Bedrock Guardrails added four AgentCore policy effects: redactInput, redactOutput, suppressOutput, and interruptOutput. Each controls whether sensitive content is masked, withheld, or the stream stopped. Providers including Check Point and Zscaler are supported.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="governance, feature, medium" />
     <source>

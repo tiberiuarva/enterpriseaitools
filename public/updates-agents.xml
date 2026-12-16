@@ -39,9 +39,9 @@
     <title>GPT-6.3 Astra broadly available in Microsoft Foundry</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-09" />
-    <summary>GPT-6.3 Astra became broadly available in Microsoft Foundry on December 15, 2026, offering stronger agentic coding and more efficient high-effort reasoning versus GPT-6.2 Astra. It maintains continuity with existing Responses API prompts. Persistent mode and audio/video perception are listed as coming soon.</summary>
+    <summary>GPT-6.3 Astra became broadly available in Microsoft Foundry December 15, 2026, with stronger agentic coding and efficient high-effort reasoning versus GPT-6.2 Astra. Maintains Responses API prompt continuity. Persistent mode and audio/video perception are coming soon.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
+    <category term="agents, model-addition, medium" />
     <source>
       <id>https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566</id>
       <title>GPT-6.3 Astra is broadly available in Microsoft Foundry</title>
@@ -53,7 +53,7 @@
     <title>Strands Agents 1.70.0 (Python) and 1.29.0 (TypeScript) ship breaking changes</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-11" />
-    <summary>Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff with jitter.</summary>
+    <summary>Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, medium" />
     <source>
@@ -123,7 +123,7 @@
     <title>OpenAI Agents SDK 0.27.0 adds call_id to realtime tool events</title>
     <updated>2026-12-09T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-04" />
-    <summary>OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry, and SQLite history skips JSON null rows.</summary>
+    <summary>OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, low" />
     <source>
@@ -147,11 +147,25 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-03</id>
+    <title>BeeAI Framework 0.1.87 released</title>
+    <updated>2026-12-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-03" />
+    <summary>BeeAI Framework 0.1.87, released December 4, 2026, is a maintenance release with bug fixes and dependency updates. Available on PyPI.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/i-am-bee/beeai-framework/releases/tag/0.1.87</id>
+      <title>Release 0.1.87 · i-am-bee/beeai-framework</title>
+      <link href="https://github.com/i-am-bee/beeai-framework/releases/tag/0.1.87" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-02</id>
     <title>Claude Managed Agents for Amazon Bedrock enters preview</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-02" />
-    <summary>AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026. The fully managed service runs Anthropic Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 AWS Regions at no additional charge beyond model and resource costs.</summary>
+    <summary>AWS launched Claude Managed Agents for Amazon Bedrock in preview December 1, 2026. It runs Claude agents inside AWS with IAM access control, CloudTrail audit, and CloudWatch monitoring. Available in 14 Regions at no additional cost beyond model and resource fees.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, feature, high" />
     <source>
@@ -165,7 +179,7 @@
     <title>AgentCore adds near-real-time cost visibility and 10x cheaper evaluations</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-03" />
-    <summary>Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts on December 1, 2026, alongside AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent 2026.</summary>
+    <summary>Amazon Bedrock AgentCore gained near-real-time cost estimates across agents, sessions, and accounts December 1, 2026, with AWS Agent Registry fleet-level cost visibility in preview. Built-in evaluator prices dropped 10x and custom evaluators 3x, announced at AWS re:Invent.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, feature, medium" />
     <source>
@@ -179,27 +193,13 @@
     <title>AgentCore Runtime adds Strands Box sandboxed execution</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-04" />
-    <summary>Amazon Bedrock AgentCore Runtime now supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network activity. Deploy via the AgentCore CLI with the agent-python-strands-box-container template.</summary>
+    <summary>Amazon Bedrock AgentCore Runtime supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network access. Deploy via the AgentCore CLI strands-box-container template.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, feature, medium" />
     <source>
       <id>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</id>
       <title>Amazon Bedrock AgentCore runtime now supports Strands Box</title>
       <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-05</id>
-    <title>Amazon Ergo open-weights model launches on Bedrock at AWS re:Invent</title>
-    <updated>2026-12-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-05" />
-    <summary>Amazon Ergo, an open-weights model for software engineering and agentic workflows, became available on Amazon Bedrock on December 1, 2026 at $1 per million input tokens and $3 per million output tokens. It runs on Trainium3 at over 400 output tokens per second and is also available via Hugging Face.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
-    <source>
-      <id>https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates</id>
-      <title>AWS re:Invent 2026 AI news updates – About Amazon</title>
-      <link href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates" />
     </source>
   </entry>
   <entry>

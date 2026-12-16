@@ -11,7 +11,7 @@
     <title>Saviynt launches Agent Identity Authority for verified agent-to-agent delegation</title>
     <updated>2026-12-07T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-04" />
-    <summary>Saviynt announced Agent Identity Authority at Gartner IAM on December 7, 2026. It gives every agent a cryptographically verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when an agent&apos;s authority is revoked. Also ships Zuma MCP and CrowdStrike integrations.</summary>
+    <summary>Saviynt announced Agent Identity Authority December 7, 2026. It gives every agent a verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when revoked. Also ships Zuma MCP and CrowdStrike integrations.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agent-identity, feature, high" />
     <source>
@@ -25,7 +25,7 @@
     <title>Entra Agent ID lifecycle policies reach GA; local agent discovery in preview</title>
     <updated>2026-12-03T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-01" />
-    <summary>Microsoft Entra Agent ID lifecycle policies became generally available on December 3, 2026, requiring Entra ID P1 or Microsoft 365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable or delete ownerless agents. Local agent discovery for 60 agent types including Claude Code and Copilot CLI entered public preview.</summary>
+    <summary>Microsoft Entra Agent ID lifecycle policies became GA December 3, 2026, requiring Entra ID P1 or M365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable ownerless agents. Local agent discovery for 60 agent types including Claude Code entered preview.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agent-identity, feature, high" />
     <source>
