@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-always-on-agents.xml</id>
   <title>enterpriseai.tools weekly updates — always-on-agents</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-always-on-agents.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-12</id>
+    <title>OpenClaw v2026.12.12 released</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-12" />
+    <summary>OpenClaw v2026.12.12 was released December 15, 2026, the latest stable release in the 2026.12 minor line. Full release notes are available on the OpenClaw documentation site.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, release, low" />
+    <source>
+      <id>https://github.com/openclaw/openclaw/releases/tag/v2026.12.12</id>
+      <title>OpenClaw v2026.12.12 release</title>
+      <link href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.12" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-01</id>
+    <title>Hermes Agent v1.0.0 is the first stable release</title>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-01" />
+    <summary>Hermes Agent v1.0.0, released December 8, 2026, is the first stable release after the 0.x series, shipping a redesigned desktop app, automatic Hermes Cloud machine integration, and always-on startup. Breaking: webhook signature must use X-Webhook-Signature-V2.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, release, high" />
+    <source>
+      <id>https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0</id>
+      <title>Hermes Agent v1.0.0 release notes</title>
+      <link href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-03</id>
+    <title>Meta Muse launches in the European Union</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-03" />
+    <summary>Meta said on December 7, 2026 that Muse is available in the EU from that date for users aged 18 or older on iOS, Android, and muse.ai. Muse can send emails, book travel, build custom spaces, and connect to services such as Instagram and calendar. Use of interactions for training is optional.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, feature, high" />
+    <source>
+      <id>https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/</id>
+      <title>Meet Muse: Your Personal AI Agent, Now in the EU</title>
+      <link href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-03-02</id>
+    <title>Meta launches Muse Charm, a pocket device for your AI agent</title>
+    <updated>2026-12-03T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-02" />
+    <summary>Meta announced Muse Charm on December 3, 2026, a $299 pocket device with a 2-inch OLED screen, 5G (Verizon), and a fingerprint button for quick access to Muse. It is US-only, limited first run, and sold at Meta Lab stores.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, feature, medium" />
+    <source>
+      <id>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/</id>
+      <title>Meet Muse Charm, the First Device Made Just for Your Muse</title>
+      <link href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-20-01</id>
     <title>NanoClaw v2026.11.0 fixes two security advisories</title>

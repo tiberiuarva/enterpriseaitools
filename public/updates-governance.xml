@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-governance.xml</id>
   <title>enterpriseai.tools weekly updates — governance</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-governance.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-06</id>
+    <title>Bedrock Guardrails adds redactInput, redactOutput, suppressOutput, interruptOutput</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-06" />
+    <summary>Amazon Bedrock Guardrails added four new AgentCore policy effects in December 2026: redactInput masks sensitive data before forwarding, redactOutput masks detected data in responses, suppressOutput withholds a full response, and interruptOutput halts a stream. Third-party guardrail providers including Check Point and Zscaler are also supported.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="governance, feature, medium" />
+    <source>
+      <id>https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html</id>
+      <title>Release notes for Amazon Bedrock AgentCore</title>
+      <link href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-19-01</id>
     <title>NeMo Guardrails 0.25.0 adds a Gateway and drops Python 3.10</title>

@@ -2,10 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agent-identity.xml</id>
   <title>enterpriseai.tools weekly updates — agent-identity</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agent-identity.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-04</id>
+    <title>Saviynt launches Agent Identity Authority for verified agent-to-agent delegation</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-04" />
+    <summary>Saviynt announced Agent Identity Authority at Gartner IAM on December 7, 2026. It gives every agent a cryptographically verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when an agent&apos;s authority is revoked. Also ships Zuma MCP and CrowdStrike integrations.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, high" />
+    <source>
+      <id>https://saviynt.com/blog/securing-ai-actions</id>
+      <title>Saviynt Launches Agent Identity Authority</title>
+      <link href="https://saviynt.com/blog/securing-ai-actions" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-03-01</id>
+    <title>Entra Agent ID lifecycle policies reach GA; local agent discovery in preview</title>
+    <updated>2026-12-03T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-01" />
+    <summary>Microsoft Entra Agent ID lifecycle policies became generally available on December 3, 2026, requiring Entra ID P1 or Microsoft 365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable or delete ownerless agents. Local agent discovery for 60 agent types including Claude Code and Copilot CLI entered public preview.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, high" />
+    <source>
+      <id>https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459</id>
+      <title>What&apos;s new in Microsoft Entra: December 2026</title>
+      <link href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-20-05</id>
     <title>Token Vault Cross-App Access supports SAML in early access</title>

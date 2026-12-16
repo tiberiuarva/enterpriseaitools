@@ -2,10 +2,94 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-orchestration.xml</id>
   <title>enterpriseai.tools weekly updates — orchestration</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-orchestration.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-06</id>
+    <title>LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-06" />
+    <summary>LangFlow 1.14.0, released December 8, 2026 (latest stable 1.14.1), retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, deprecation, high" />
+    <source>
+      <id>https://github.com/langflow-ai/langflow/releases</id>
+      <title>LangFlow releases</title>
+      <link href="https://github.com/langflow-ai/langflow/releases" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-12-01</id>
+    <title>LangGraph 1.3.3 deprecates v3 event streaming</title>
+    <updated>2026-12-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-12-01" />
+    <summary>LangGraph 1.3.3, released December 12, 2026, deprecates v3 event streaming and fixes two concurrency issues: concurrent runs on the same TranscriptChannel thread can now both complete, and an async run stops on the first save failure.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, low" />
+    <source>
+      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.3.3</id>
+      <title>langgraph==1.3.3 release notes</title>
+      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.3" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-03</id>
+    <title>Dify 1.21.0 adds MCP server and A2A agents with breaking auth changes</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-03" />
+    <summary>Dify v1.21.0, released December 11, 2026, adds a Dify MCP server for personal agents, A2A 1.0 agent integration, and end-user authentication. Breaking: protected dify-agent routes return HTTP 503 if DIFY_AGENT_API_TOKEN is unset; MySQL isolation level fixed to READ COMMITTED.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.21.0</id>
+      <title>Dify v1.21.0 release notes</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.21.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-10-03</id>
+    <title>Haystack 3.6.0 adds agent hooks with eight breaking changes</title>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-10-03" />
+    <summary>Haystack v3.6.0, released December 10, 2026, adds BackupAnswerHook and ToolBudgetHook for agent control. Eight breaking changes include booleans no longer matching numbers in metadata filters and OpenAI refusals now reporting finish_reason content_filter.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/deepset-ai/haystack/releases/tag/v3.6.0</id>
+      <title>Haystack v3.6.0 release notes</title>
+      <link href="https://github.com/deepset-ai/haystack/releases/tag/v3.6.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-05</id>
+    <title>Lakeflow Jobs multiple triggers and task-repair reach general availability</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-05" />
+    <summary>Databricks Lakeflow Jobs multiple triggers became generally available on December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release made it possible to repair finished tasks in a running job while remaining tasks continue executing.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks December 2026 release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-06</id>
+    <title>Temporal v1.32.3 patches security vulnerabilities</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-06" />
+    <summary>Temporal v1.32.3, released December 7, 2026, patches security vulnerabilities in the 1.32 minor line, adds a system role check for Elasticsearch search attribute operations, and upgrades Alpine packages in Docker images.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/temporalio/temporal/releases/tag/v1.32.3</id>
+      <title>Temporal v1.32.3 release notes</title>
+      <link href="https://github.com/temporalio/temporal/releases/tag/v1.32.3" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-17-02</id>
     <title>Langflow 1.13.3 patches dependencies and session handling</title>

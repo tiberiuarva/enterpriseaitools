@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-control-planes.xml</id>
   <title>enterpriseai.tools weekly updates — control-planes</title>
-  <updated>2026-11-22T00:00:00.000Z</updated>
+  <updated>2026-12-15T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-control-planes.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-05-01</id>
+    <title>Kore.ai Artemis v1.11.0 adds Amazon Connect and SCIM 2.0</title>
+    <updated>2026-12-05T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-05-01" />
+    <summary>Kore.ai Artemis v1.11.0, released December 5, 2026, adds Amazon Connect voice and chat channels, SCIM 2.0 user provisioning, short workflows, a Telephony tab for SIP trunks, and a monthly eval unit allowance.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, medium" />
+    <source>
+      <id>https://docs.kore.ai/agent-platform/release-notes/</id>
+      <title>Kore.ai Agent Management Platform release notes</title>
+      <link href="https://docs.kore.ai/agent-platform/release-notes/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-02</id>
+    <title>NVIDIA NemoClaw 0.1.0 is the first public stable release</title>
+    <updated>2026-12-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-02" />
+    <summary>NVIDIA NemoClaw v0.1.0, released December 4, 2026, is the project&apos;s first public stable release, shipping CLI binaries for macOS, Linux, and Windows bundled with OpenTofu plus signed container images for agents and supporting services.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, medium" />
+    <source>
+      <id>https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.0</id>
+      <title>NemoClaw v0.1.0 release notes</title>
+      <link href="https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-09</id>
+    <title>AI Control Tower integrates with Amazon Bedrock AgentCore at re:Invent</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-09" />
+    <summary>ServiceNow announced on December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. Capabilities are in select-customer testing.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, feature, medium" />
+    <source>
+      <id>https://investor.servicenow.com/news/news-details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx</id>
+      <title>ServiceNow brings real-time governance and management to AI agents built on AWS</title>
+      <link href="https://investor.servicenow.com/news/news-details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-19-05</id>
     <title>AWS Marketplace supports agentic payments through AgentCore</title>
