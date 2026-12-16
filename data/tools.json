@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-12-15",
   "tools": [
     {
       "id": "microsoft-foundry-agent-service",
@@ -369,7 +369,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/crewAIInc/crewAI",
       "githubStars": 58436,
-      "version": "1.15.44",
+      "version": "1.15.52",
       "docsUrl": "https://docs.crewai.com/",
       "pricingModel": "free",
       "status": "active",
@@ -389,7 +389,7 @@
         "gcp"
       ],
       "practitionerNote": "Good for fast multi-agent prototypes, but larger regulated deployments usually need extra guardrails around observability, change control, and execution boundaries.",
-      "lastRelease": "2026-11-19",
+      "lastRelease": "2026-12-11",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -428,7 +428,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/crewAIInc/crewAI/main/LICENSE",
           "level": "low"
         },
@@ -511,7 +511,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Code MIT (docs CC BY 4.0) — permissive, OSI-approved.",
+          "detail": "Code MIT (docs CC BY 4.0) \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/microsoft/autogen/blob/main/LICENSE-CODE",
           "level": "low"
         },
@@ -592,7 +592,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/run-llama/llama_index/main/LICENSE",
           "level": "low"
         },
@@ -614,7 +614,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/microsoft/semantic-kernel",
       "githubStars": 28553,
-      "version": "1.47.0",
+      "version": "1.48.0",
       "docsUrl": "https://learn.microsoft.com/semantic-kernel/",
       "pricingModel": "free",
       "status": "active",
@@ -635,7 +635,7 @@
         "gcp"
       ],
       "practitionerNote": "Natural fit for Microsoft-leaning engineering teams that want code-first orchestration with .NET and enterprise integration paths.",
-      "lastRelease": "2026-11-05",
+      "lastRelease": "2026-12-08",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -674,7 +674,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/microsoft/semantic-kernel/main/LICENSE",
           "level": "low"
         },
@@ -696,8 +696,8 @@
       "license": "MIT",
       "githubUrl": "https://github.com/microsoft/agent-framework",
       "githubStars": 13498,
-      "version": "1.26.0",
-      "lastRelease": "2026-11-12",
+      "version": "1.28.0",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://learn.microsoft.com/en-us/agent-framework/",
       "pricingModel": "free",
       "status": "active",
@@ -762,7 +762,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/microsoft/agent-framework/main/LICENSE",
           "level": "low"
         },
@@ -784,7 +784,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/langchain-ai/langgraph",
       "githubStars": 41553,
-      "version": "1.2.24",
+      "version": "1.3.3",
       "docsUrl": "https://langchain-ai.github.io/langgraph/",
       "pricingModel": "freemium",
       "status": "active",
@@ -803,7 +803,7 @@
       "practitionerNote": "Strong option when teams want explicit stateful control over agent flows instead of opaque black-box autonomy.",
       "logoUrl": "/logos/langgraph.svg",
       "logoSourceUrl": "https://github.com/langchain-ai/langgraph",
-      "lastRelease": "2026-11-20",
+      "lastRelease": "2026-12-12",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -843,7 +843,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/langchain-ai/langgraph/main/LICENSE",
           "level": "low"
         },
@@ -876,7 +876,7 @@
       ],
       "githubUrl": "https://github.com/mastra-ai/mastra",
       "githubStars": 27994,
-      "version": "1.85.0",
+      "version": "1.89.0",
       "docsUrl": "https://mastra.ai/docs",
       "pricingModel": "free",
       "status": "active",
@@ -897,7 +897,7 @@
       "practitionerNote": "Promising TypeScript-first framework for product teams that want modern developer ergonomics, but enterprise proof points are still earlier than older stacks.",
       "logoSourceUrl": "https://mastra.ai/",
       "logoUrl": "/logos/mastra.png",
-      "lastRelease": "2026-11-18",
+      "lastRelease": "2026-12-09",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -958,7 +958,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/openai/openai-agents-python",
       "githubStars": 29401,
-      "version": "0.25.0",
+      "version": "0.27.0",
       "docsUrl": "https://openai.github.io/openai-agents-python/",
       "pricingModel": "free",
       "status": "active",
@@ -977,7 +977,7 @@
         "gcp"
       ],
       "practitionerNote": "Fast path for OpenAI-centric agent builds, though portability and provider concentration should be weighed before making it a platform default.",
-      "lastRelease": "2026-11-18",
+      "lastRelease": "2026-12-09",
       "logoUrl": "/logos/openai.svg",
       "logoSourceUrl": "https://developers.openai.com/api/docs/guides/agents",
       "governance": {
@@ -1018,7 +1018,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/openai/openai-agents-python/main/LICENSE",
           "level": "low"
         },
@@ -1097,7 +1097,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/Eigenwise/atomic-agents/main/LICENSE",
           "level": "low"
         },
@@ -1120,7 +1120,7 @@
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/i-am-bee/beeai-framework",
       "githubStars": 3400,
-      "version": "0.1.86",
+      "version": "0.1.87",
       "docsUrl": "https://framework.beeai.dev/introduction/welcome",
       "pricingModel": "free",
       "status": "active",
@@ -1141,7 +1141,7 @@
       "practitionerNote": "Interesting IBM-backed open framework for governed agent patterns, but most teams should still validate ecosystem depth before broad standardisation.",
       "logoSourceUrl": "https://framework.beeai.dev/",
       "logoUrl": "/logos/beeai-framework.svg",
-      "lastRelease": "2026-11-02",
+      "lastRelease": "2026-12-04",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -1180,7 +1180,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 — permissive, OSI-approved.",
+          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/i-am-bee/beeai-framework/blob/main/LICENSE",
           "level": "low"
         },
@@ -1541,7 +1541,7 @@
       ],
       "githubUrl": "https://github.com/n8n-io/n8n",
       "githubStars": 204144,
-      "version": "2.48.7",
+      "version": "3.6.4",
       "docsUrl": "https://docs.n8n.io/",
       "websiteUrl": "https://n8n.io/",
       "pricingModel": "freemium",
@@ -1563,7 +1563,7 @@
         "gcp"
       ],
       "practitionerNote": "Often the fastest path for ops-heavy teams that want broad integrations and self-hosting, though complex enterprise controls may need extra discipline around change management.",
-      "lastRelease": "2026-11-20",
+      "lastRelease": "2026-12-14",
       "governance": {
         "dataResidency": {
           "status": "partial",
@@ -1631,8 +1631,8 @@
       "license": "MIT",
       "githubUrl": "https://github.com/paperclipai/paperclip",
       "githubStars": 80570,
-      "version": "v2026.1106.0",
-      "lastRelease": "2026-11-06",
+      "version": "2026.1214.0",
+      "lastRelease": "2026-12-14",
       "docsUrl": "https://paperclip.ing/docs",
       "websiteUrl": "https://paperclip.ing/",
       "pricingModel": "free",
@@ -1695,7 +1695,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/paperclipai/paperclip?tab=MIT-1-ov-file",
           "level": "low"
         },
@@ -1717,7 +1717,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/langflow-ai/langflow",
       "githubStars": 154700,
-      "version": "1.13.3",
+      "version": "1.14.1",
       "docsUrl": "https://docs.langflow.org/",
       "pricingModel": "free",
       "status": "active",
@@ -1738,7 +1738,7 @@
         "gcp"
       ],
       "practitionerNote": "Useful for visual experimentation and internal workflow builds, though larger enterprise rollouts should validate long-term governance and platform direction after the IBM/DataStax shift.",
-      "lastRelease": "2026-11-17",
+      "lastRelease": "2026-12-15",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -1776,7 +1776,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/langflow-ai/langflow/blob/main/LICENSE",
           "level": "low"
         },
@@ -1799,7 +1799,7 @@
       "licenseWarning": "Dify's modified Apache 2.0 restricts multi-tenant deployment and requires retaining Dify branding without a commercial license.",
       "githubUrl": "https://github.com/langgenius/dify",
       "githubStars": 155576,
-      "version": "1.20.0",
+      "version": "1.21.0",
       "docsUrl": "https://docs.dify.ai/en/use-dify/getting-started/introduction",
       "pricingModel": "freemium",
       "status": "active",
@@ -1819,7 +1819,7 @@
         "gcp"
       ],
       "practitionerNote": "Good fit for teams that want one self-hostable surface for apps, workflows, and model operations, but the license and commercial boundary need review before standardising widely.",
-      "lastRelease": "2026-11-18",
+      "lastRelease": "2026-12-11",
       "governance": {
         "dataResidency": {
           "status": "partial",
@@ -1861,7 +1861,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Modified Apache-2.0 — adds multi-tenant and branding restrictions, outside OSI Apache-2.0.",
+          "detail": "Modified Apache-2.0 \u2014 adds multi-tenant and branding restrictions, outside OSI Apache-2.0.",
           "sourceUrl": "https://github.com/langgenius/dify/blob/main/LICENSE",
           "level": "medium"
         },
@@ -1889,7 +1889,7 @@
           "direction": "restrictive",
           "sourceUrl": "https://github.com/FlowiseAI/Flowise/commits/main/LICENSE.md",
           "sourceTitle": "FlowiseAI/Flowise LICENSE.md commit history",
-          "notes": "Both licenses are permissive and OSI-approved — a minor technical tightening (NOTICE preservation, explicit patent grant), not a source-available shift."
+          "notes": "Both licenses are permissive and OSI-approved \u2014 a minor technical tightening (NOTICE preservation, explicit patent grant), not a source-available shift."
         }
       ],
       "githubUrl": "https://github.com/FlowiseAI/Flowise",
@@ -1975,7 +1975,7 @@
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/deepset-ai/haystack",
       "githubStars": 26493,
-      "version": "3.5.0",
+      "version": "3.6.0",
       "docsUrl": "https://docs.haystack.deepset.ai/",
       "pricingModel": "free",
       "status": "active",
@@ -1995,7 +1995,7 @@
         "gcp"
       ],
       "practitionerNote": "Strong option when retrieval pipelines and modular backend orchestration matter more than no-code UX or broad business-user automation.",
-      "lastRelease": "2026-11-10",
+      "lastRelease": "2026-12-10",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -2036,7 +2036,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 — permissive, OSI-approved.",
+          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/deepset-ai/haystack/blob/main/LICENSE",
           "level": "low"
         },
@@ -2116,7 +2116,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/Ironclad/rivet/blob/main/LICENSE",
           "level": "low"
         },
@@ -2532,7 +2532,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 — permissive, OSI-approved.",
+          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails/blob/main/LICENSE.md",
           "level": "low"
         },
@@ -2613,7 +2613,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 — permissive, OSI-approved.",
+          "detail": "Apache-2.0 \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/guardrails-ai/guardrails/blob/main/LICENSE",
           "level": "low"
         },
@@ -2693,7 +2693,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive; note maintenance-mode operational risk.",
+          "detail": "MIT \u2014 permissive; note maintenance-mode operational risk.",
           "sourceUrl": "https://github.com/protectai/llm-guard/blob/main/LICENSE",
           "level": "low"
         },
@@ -2772,7 +2772,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache-2.0 — permissive; archived (abandonment risk).",
+          "detail": "Apache-2.0 \u2014 permissive; archived (abandonment risk).",
           "sourceUrl": "https://github.com/protectai/rebuff/blob/main/LICENSE",
           "level": "low"
         },
@@ -4021,8 +4021,8 @@
       ],
       "license": "MIT",
       "githubUrl": "https://github.com/openclaw/openclaw",
-      "version": "2026.11.6",
-      "lastRelease": "2026-11-19",
+      "version": "2026.12.12",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://docs.openclaw.ai",
       "websiteUrl": "https://openclaw.ai",
       "pricing": "Free and open source; no subscription or hosted tier (model provider costs are separate).",
@@ -4077,7 +4077,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT (Copyright OpenClaw Foundation) — permissive, OSI-approved.",
+          "detail": "MIT (Copyright OpenClaw Foundation) \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/LICENSE",
           "level": "low"
         },
@@ -4480,8 +4480,8 @@
       ],
       "license": "MIT",
       "githubUrl": "https://github.com/NousResearch/hermes-agent",
-      "version": "0.23.3",
-      "lastRelease": "2026-11-20",
+      "version": "1.0.4",
+      "lastRelease": "2026-12-14",
       "docsUrl": "https://hermes-agent.nousresearch.com/docs/",
       "pricing": "Free and open source; model and hosting costs are separate.",
       "pricingModel": "free",
@@ -4534,7 +4534,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT (Copyright Nous Research) — permissive, OSI-approved.",
+          "detail": "MIT (Copyright Nous Research) \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
           "level": "low"
         },
@@ -4613,7 +4613,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://github.com/nanocoai/nanoclaw/blob/main/LICENSE",
           "level": "low"
         },
@@ -4641,8 +4641,8 @@
       "license": "MIT core + EE paths",
       "licenseWarning": "Langfuse is open core: everything outside the ee/, web/src/ee/ and worker/src/ee/ directories is MIT, but code in those directories needs a commercial Langfuse Enterprise License for production use (development and testing are allowed without one).",
       "githubUrl": "https://github.com/langfuse/langfuse",
-      "version": "4.83.0",
-      "lastRelease": "2026-11-19",
+      "version": "4.99.0",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://langfuse.com/docs",
       "websiteUrl": "https://langfuse.com",
       "pricing": "Self-hosted MIT core is free. Cloud: Hobby free (50k units/month), Core $29/month, Pro $199/month, Enterprise $2,499/month.",
@@ -4728,8 +4728,8 @@
       "license": "Elastic License 2.0",
       "licenseWarning": "Phoenix uses the Elastic License 2.0, which is source-available rather than OSI open source. It forbids offering Phoenix to third parties as a hosted or managed service and forbids circumventing license-key features. Internal self-hosting is allowed.",
       "githubUrl": "https://github.com/Arize-ai/phoenix",
-      "version": "22.0.1",
-      "lastRelease": "2026-11-21",
+      "version": "23.0.0",
+      "lastRelease": "2026-12-11",
       "docsUrl": "https://arize.com/docs/phoenix",
       "websiteUrl": "https://arize.com/pricing/",
       "pricing": "Self-hosted Phoenix is free under the source-available Elastic License 2.0. The commercial Arize AX has Free ($0), Pro ($50/month) and custom Enterprise tiers.",
@@ -4811,8 +4811,8 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/mlflow/mlflow",
-      "version": "3.18.0",
-      "lastRelease": "2026-11-03",
+      "version": "3.18.1",
+      "lastRelease": "2026-12-09",
       "docsUrl": "https://mlflow.org/docs/latest/genai/",
       "websiteUrl": "https://mlflow.org",
       "pricing": "Free and open source. Trace data stays on your own infrastructure. Managed hosting is billed by the cloud provider.",
@@ -4894,8 +4894,8 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/comet-ml/opik",
-      "version": "2.2.152",
-      "lastRelease": "2026-11-20",
+      "version": "2.4.24",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://www.comet.com/docs/opik/quickstart",
       "websiteUrl": "https://www.comet.com/site/pricing/",
       "pricing": "Open source is free. Cloud: Free $0 (25k spans/month, 10 members), Pro $19/month (100k spans/month), Enterprise custom.",
@@ -5322,8 +5322,8 @@
       "license": "Apache 2.0 (CLI); Proprietary (cloud)",
       "licenseWarning": "Only the Codex CLI in openai/codex is Apache 2.0. Codex Cloud, the ChatGPT app surfaces and the models it calls are proprietary OpenAI services under ChatGPT or API terms.",
       "githubUrl": "https://github.com/openai/codex",
-      "version": "0.171.0",
-      "lastRelease": "2026-11-20",
+      "version": "0.178.0",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://learn.chatgpt.com/docs",
       "websiteUrl": "https://learn.chatgpt.com/docs/pricing",
       "pricing": "Included in ChatGPT Free, Go ($8/mo), Plus ($20/mo), Pro (from $100/mo), Business ($20/user/mo annual, 2+ users) and Enterprise/Edu (contact sales); or API-key usage at API rates.",
@@ -6285,8 +6285,8 @@
       "license": "MIT core + EE paths",
       "licenseWarning": "Open core: code outside the enterprise/ directory is MIT, but enterprise/ is under the BerriAI Enterprise License, which allows production use only with a paid BerriAI subscription (dev/test use is free). Enterprise features such as SSO and audit logs sit behind that license.",
       "githubUrl": "https://github.com/BerriAI/litellm",
-      "version": "1.110.2",
-      "lastRelease": "2026-11-20",
+      "version": "1.113.5",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://docs.litellm.ai/",
       "websiteUrl": "https://www.litellm.ai/ai-gateway",
       "pricingModel": "freemium",
@@ -6432,7 +6432,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT (main branch LICENSE) — permissive, OSI-approved. Paid features are in the hosted plans, not the repo.",
+          "detail": "MIT (main branch LICENSE) \u2014 permissive, OSI-approved. Paid features are in the hosted plans, not the repo.",
           "sourceUrl": "https://raw.githubusercontent.com/Portkey-AI/gateway/main/LICENSE",
           "level": "low"
         },
@@ -6693,8 +6693,8 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/agentgateway/agentgateway",
-      "version": "1.7.0",
-      "lastRelease": "2026-10-27",
+      "version": "1.8.1",
+      "lastRelease": "2026-12-01",
       "docsUrl": "https://agentgateway.dev/docs/",
       "pricingModel": "free",
       "languages": [
@@ -6750,7 +6750,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache 2.0 — permissive, OSI-approved; Linux Foundation project.",
+          "detail": "Apache 2.0 \u2014 permissive, OSI-approved; Linux Foundation project.",
           "sourceUrl": "https://raw.githubusercontent.com/agentgateway/agentgateway/main/LICENSE",
           "level": "low"
         },
@@ -6829,7 +6829,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved (copyright Docker).",
+          "detail": "MIT \u2014 permissive, OSI-approved (copyright Docker).",
           "sourceUrl": "https://raw.githubusercontent.com/docker/mcp-gateway/main/LICENSE",
           "level": "low"
         },
@@ -7610,8 +7610,8 @@
       ],
       "license": "MIT",
       "githubUrl": "https://github.com/pydantic/pydantic-ai",
-      "version": "2.71.0",
-      "lastRelease": "2026-11-19",
+      "version": "2.81.0",
+      "lastRelease": "2026-12-11",
       "docsUrl": "https://pydantic.dev/docs/ai/overview/",
       "pricingModel": "freemium",
       "languages": [
@@ -7667,7 +7667,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT — permissive, OSI-approved.",
+          "detail": "MIT \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/pydantic/pydantic-ai/main/LICENSE",
           "level": "low"
         },
@@ -7689,8 +7689,8 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/strands-agents/harness-sdk",
-      "version": "1.65.0",
-      "lastRelease": "2026-11-13",
+      "version": "1.70.0",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://strandsagents.com/",
       "pricingModel": "free",
       "languages": [
@@ -7750,7 +7750,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache 2.0 (LICENSE.APACHE, copyright Amazon.com, Inc.) — permissive, OSI-approved.",
+          "detail": "Apache 2.0 (LICENSE.APACHE, copyright Amazon.com, Inc.) \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/strands-agents/harness-sdk/main/LICENSE.APACHE",
           "level": "low"
         },
@@ -7775,8 +7775,8 @@
       "license": "MIT (SDK wrapper); Proprietary (bundled Claude Code)",
       "licenseWarning": "The SDK wrapper repo is MIT, but it bundles and drives the Claude Code binary, and Anthropic states use of the SDK is governed by its Commercial Terms of Service except where a component's own LICENSE says otherwise.",
       "githubUrl": "https://github.com/anthropics/claude-agent-sdk-python",
-      "version": "0.2.180",
-      "lastRelease": "2026-11-09",
+      "version": "0.2.194",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://code.claude.com/docs/en/agent-sdk/overview",
       "pricingModel": "paid",
       "languages": [
@@ -7855,8 +7855,8 @@
       ],
       "license": "MIT",
       "githubUrl": "https://github.com/temporalio/temporal",
-      "version": "1.32.2",
-      "lastRelease": "2026-11-02",
+      "version": "1.32.3",
+      "lastRelease": "2026-12-07",
       "docsUrl": "https://docs.temporal.io/ai",
       "websiteUrl": "https://temporal.io/",
       "pricing": "Temporal Cloud pay-as-you-go from $50 per million actions (volume discounts to $25), plus storage; $150 trial credits for 90 days.",
@@ -7920,7 +7920,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "MIT server — permissive, OSI-approved; Temporal Cloud is proprietary SaaS.",
+          "detail": "MIT server \u2014 permissive, OSI-approved; Temporal Cloud is proprietary SaaS.",
           "sourceUrl": "https://raw.githubusercontent.com/temporalio/temporal/main/LICENSE",
           "level": "low"
         },
@@ -8177,7 +8177,7 @@
       ],
       "license": "Apache 2.0",
       "githubUrl": "https://github.com/NVIDIA/NemoClaw",
-      "version": "0.0.145",
+      "version": "0.1.0",
       "docsUrl": "https://docs.nvidia.com/nemoclaw/latest/",
       "pricingModel": "free",
       "status": "active",
@@ -8189,7 +8189,7 @@
         "openclaw"
       ],
       "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its alpha status and rapid 0.0.x release cadence make it a pilot tool, not a production control.",
-      "lastRelease": "2026-11-18",
+      "lastRelease": "2026-12-04",
       "logoKind": "fallback",
       "logoNotes": "Fallback: no reviewed logo asset sourced yet.",
       "logoReviewedAt": "2026-09-30",
@@ -8231,7 +8231,7 @@
         },
         "licenseRisk": {
           "status": "yes",
-          "detail": "Apache 2.0 — permissive, OSI-approved.",
+          "detail": "Apache 2.0 \u2014 permissive, OSI-approved.",
           "sourceUrl": "https://raw.githubusercontent.com/NVIDIA/NemoClaw/main/LICENSE",
           "level": "low"
         },
