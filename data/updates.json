@@ -125,10 +125,10 @@
       "toolName": "Gemini Enterprise Agent Platform",
       "category": "platforms",
       "type": "feature",
-      "title": "Semantic governance policies are GA, and engine usage is now billed",
-      "summary": "Google made semantic governance policies generally available on December 11, 2026, and active semantic governance policy engine usage is now billed.",
-      "sourceUrl": "https://docs.cloud.google.com/release-notes",
-      "sourceTitle": "Google Cloud release notes",
+      "title": "Agent Platform semantic governance policies are GA and now billed",
+      "summary": "Google made semantic governance policies generally available on the Gemini Enterprise Agent Platform on December 11, 2026, and billing for active semantic governance policy engine usage starts with this release.",
+      "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "sourceTitle": "Gemini Enterprise Agent Platform release notes",
       "impact": "medium"
     },
     {
@@ -191,9 +191,9 @@
       "category": "platforms",
       "type": "model-addition",
       "title": "Nano Banana 3 is generally available on the global endpoint",
-      "summary": "Google made Gemini Nano Banana 3 generally available on the global endpoint on December 8, 2026, with up to 8K resolution and custom pixel dimensions. Meta's Muse Ember 1.1 is in preview on the global endpoint through the OpenAI-compatible Responses API.",
-      "sourceUrl": "https://docs.cloud.google.com/release-notes",
-      "sourceTitle": "Google Cloud release notes",
+      "summary": "Google made Gemini Nano Banana 3 generally available on the Gemini Enterprise Agent Platform global endpoint on December 8, 2026, with up to 8K resolution and custom pixel dimensions. Muse Ember 1.1 is in preview on the global endpoint through the OpenAI-compatible Responses API.",
+      "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "sourceTitle": "Gemini Enterprise Agent Platform release notes",
       "impact": "medium"
     },
     {
@@ -282,7 +282,7 @@
       "category": "platforms",
       "type": "feature",
       "title": "Claude Managed Agents for Amazon Bedrock enters preview",
-      "summary": "AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer's AWS environment. There is no added service fee beyond model usage and AWS resources, in 14 Regions.",
+      "summary": "AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer's AWS environment, available in 14 Regions. There is no added service fee beyond model usage and AWS resources.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
       "sourceTitle": "Claude Managed Agents for Amazon Bedrock is now available in preview",
       "impact": "high"
@@ -308,7 +308,7 @@
       "category": "agent-identity",
       "type": "feature",
       "title": "SailPoint governs agent identities through AgentCore Gateway",
-      "summary": "SailPoint announced on December 1, 2026 that Agentic Fabric uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are generally available; an IAM account access manager integration is due in December 2026.",
+      "summary": "SailPoint announced on December 1, 2026 that its separate Agentic Fabric product uses Amazon Bedrock AgentCore Gateway as its policy decision point. AgentCore integrations and exposed-secret protection are GA; an IAM account access manager integration is due in December 2026.",
       "sourceUrl": "https://www.sailpoint.com/press-releases/sailpoint-aws-ai-agent-identity-security",
       "sourceTitle": "SailPoint Collaborates with AWS to Secure and Govern AI Agent Identities in Real-time",
       "impact": "medium"

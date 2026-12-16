@@ -3,7 +3,7 @@
   "name": "Anthropic",
   "title": "Anthropic stack overview",
   "description": "Everything Anthropic offers in one view: Claude models, apps, Claude Code and the Developer Platform, plus open standards, research, safety and programs.",
-  "reviewedAt": "2026-12-15",
+  "reviewedAt": "2026-12-16",
   "primarySourceHosts": [
     "anthropic.com",
     "claude.com",
@@ -3142,16 +3142,16 @@
       "groupId": "enterprise",
       "parentId": "claude-enterprise-plan",
       "prominence": "detail",
-      "status": "beta",
+      "status": "ga",
       "audience": [
         "admins",
         "enterprise"
       ],
       "description": "Inventory, publish and version a Claude Enterprise organisation's plugins, control who can use each one and check a marketplace before connecting it.",
       "docsUrl": "https://platform.claude.com/docs/en/manage-claude/plugins-api",
-      "sourceUrl": "https://platform.claude.com/docs/en/manage-claude/plugins-api",
-      "verifiedAt": "2026-11-28",
-      "sourceTitle": "Plugins API"
+      "sourceUrl": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "verifiedAt": "2026-12-15",
+      "sourceTitle": "Plugins API is now generally available"
     },
     {
       "id": "spend-limits-api",
@@ -5157,15 +5157,9 @@
       "contextWindow": "200K",
       "maxOutput": "64K",
       "highlight": "Launched alongside the Claude Agent SDK.",
-      "pricing": {
-        "inputPerMTok": 3,
-        "outputPerMTok": 15,
-        "currency": "USD",
-        "asOf": "2026-11-26"
-      },
-      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
-      "verifiedAt": "2026-12-15",
-      "sourceTitle": "Release notes"
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "verifiedAt": "2026-12-16",
+      "sourceTitle": "Model deprecations"
     },
     {
       "id": "sonnet-4",
@@ -5367,6 +5361,34 @@
     }
   ],
   "timeline": [
+    {
+      "id": "t-plugins-api-ga",
+      "date": "2026-12-14",
+      "type": "enterprise",
+      "title": "Plugins API generally available",
+      "summary": "Admins of eligible Claude Enterprise organisations can manage their organisation's plugins from their own tools.",
+      "entryIds": [
+        "plugins-api"
+      ],
+      "updateId": "update-2026-12-14-01",
+      "sourceUrl": "https://claude.com/changelog/plugins-api-is-generally-available",
+      "verifiedAt": "2026-12-15",
+      "sourceTitle": "Plugins API is now generally available"
+    },
+    {
+      "id": "t-sonnet-4-5-retired",
+      "date": "2026-11-30",
+      "type": "deprecation",
+      "title": "Claude Sonnet 4.5 retired",
+      "summary": "Claude Sonnet 4.5 was retired on Anthropic-operated platforms on 30 Nov 2026.",
+      "modelIds": [
+        "sonnet-4-5"
+      ],
+      "updateId": "update-2026-11-30-03",
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "verifiedAt": "2026-12-16",
+      "sourceTitle": "Model deprecations"
+    },
     {
       "id": "t-efs",
       "date": "2026-11-23",
