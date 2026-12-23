@@ -8,10 +8,10 @@
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-02</id>
-    <title>NVIDIA NemoClaw 0.1.0 is the first public stable release</title>
+    <title>NVIDIA NemoClaw 0.1.0 ships CLI bundled with OpenTofu</title>
     <updated>2026-12-04T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-02" />
-    <summary>NVIDIA NemoClaw v0.1.0, released December 4, 2026, is the project&apos;s first public stable release, shipping CLI binaries for macOS, Linux, and Windows bundled with OpenTofu plus signed container images for agents and supporting services.</summary>
+    <summary>NVIDIA NemoClaw v0.1.0, released December 4, 2026, ships CLI archives for macOS, Linux, and Windows bundled with OpenTofu and its providers, plus agent and proxy images. The macOS arm64 and Windows amd64 executables are signed.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="governance, release, medium" />
     <source>

@@ -8,16 +8,16 @@
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-01</id>
-    <title>Salesforce integration and SSH sessions reach GA in Claude Enterprise</title>
+    <title>Salesforce in Claude and Claude Desktop SSH sessions are generally available</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-01" />
-    <summary>Anthropic announced on December 15, 2026 that the Salesforce integration is generally available on Team and Enterprise plans with new skills for Marketing, Revenue Cloud, and B2B Commerce. SSH sessions in the Code tab are also GA, enabling Claude Code on remote machines.</summary>
+    <summary>On December 15, 2026, Salesforce in Claude became generally available on Team and Enterprise plans, with new Marketing, Revenue Cloud, and B2B Commerce skills. SSH sessions in Claude Desktop&apos;s Code tab are also generally available, to run Claude Code on remote machines.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, feature, medium" />
     <source>
-      <id>https://claude.com/changelog</id>
-      <title>Claude changelog — December 15, 2026</title>
-      <link href="https://claude.com/changelog" />
+      <id>https://claude.com/changelog/salesforce-in-claude-is-generally-available</id>
+      <title>Salesforce in Claude is generally available</title>
+      <link href="https://claude.com/changelog/salesforce-in-claude-is-generally-available" />
     </source>
   </entry>
   <entry>
@@ -53,7 +53,7 @@
     <title>Codex CLI 0.178.0 makes GPT-6.3 Astra the default and adds /goal</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-10" />
-    <summary>OpenAI Codex CLI rust-v0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /persistent toggle, the /goal command for persistent mode, /statusline for custom MCP footers, and monthly spending alerts.</summary>
+    <summary>OpenAI Codex CLI 0.178.0, released December 15, 2026, makes GPT-6.3 Astra the default for new chats on eligible accounts. It adds /goal, a /persistent toggle, custom MCP footers via /statusline, and monthly spending in /status with warnings at 70% and 85% of limits.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, release, medium" />
     <source>
@@ -147,20 +147,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-08</id>
-    <title>Claude Code 2.1.347 adds /eval-builder and enterprise device sign-in</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-08" />
-    <summary>Claude Code 2.1.347, released December 14, 2026, adds /eval-builder beta, /desktop and claude --desktop to move sessions to Claude Desktop, enterprise sign-in through device management, and MCP tasks in forks and subagents.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, release, medium" />
-    <source>
-      <id>https://code.claude.com/docs/en/changelog</id>
-      <title>Claude Code changelog</title>
-      <link href="https://code.claude.com/docs/en/changelog" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-09</id>
     <title>Devin Bots gain Outcomes and Budgets for autonomous goal pursuit</title>
     <updated>2026-12-14T00:00:00.000Z</updated>
@@ -232,10 +218,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-09-05</id>
-    <title>Gemini agent for business expands globally with Workspace and third-party integrations</title>
+    <title>Gemini agent for business expands access globally on web and mobile</title>
     <updated>2026-12-09T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-05" />
-    <summary>Google announced December 9, 2026 that the Gemini agent for business is globally available in Google Workspace on web and mobile. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5; OpenAI models rolling out shortly.</summary>
+    <summary>On December 9, 2026, Google said it is expanding the Gemini agent globally on web and mobile and into Workspace. It connects to BigQuery, Jira, Microsoft 365, Salesforce, and Slack. Admins can add Claude Opus 5.5 and Sonnet 5.5, with OpenAI models to follow in preview.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, feature, high" />
     <source>
@@ -277,7 +263,7 @@
     <title>Claude runs on-premises in customer data centers via AWS AI Factories</title>
     <updated>2026-12-02T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-02-01" />
-    <summary>Announced at AWS re:Invent December 2, 2026: Claude can now run fully on-premises in a customer&apos;s own data center via Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises. Available in approved geographies; requires contacting the Anthropic account team.</summary>
+    <summary>On December 2, 2026, Anthropic said enterprises in approved geographies can run Claude in their own data centers, served through Amazon Bedrock inside an AWS AI Factory. Inputs and outputs stay on premises.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, feature, high" />
     <source>
@@ -288,10 +274,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-02-02</id>
-    <title>Devin Cloud VMs gain dedicated NVIDIA T4 GPUs</title>
+    <title>Devin Cloud adds dedicated NVIDIA T4 GPUs</title>
     <updated>2026-12-02T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-02-02" />
-    <summary>Cognition said on December 2, 2026 that Devin Cloud VMs now include dedicated NVIDIA T4 GPUs via PCI passthrough, with the desktop stream rebuilt on H.264 for GPU-accelerated capture. Devin can detect and request a GPU mid-session.</summary>
+    <summary>On December 2, 2026, Cognition added NVIDIA T4 GPUs to Devin Cloud, passing a whole card to one VM. Devin can ask for a GPU mid-session when a task needs it, and the desktop stream now uses H.264 video instead of VNC.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, feature, medium" />
     <source>
@@ -305,7 +291,7 @@
     <title>Microsoft 365 Copilot now available without a Microsoft 365 subscription</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-08" />
-    <summary>From December 1, 2026, Microsoft lets organizations purchase Copilot without a Microsoft 365 subscription. The standalone SKU includes OpenAI and Anthropic models, Word/Excel/PowerPoint web apps, Chat, and enterprise security. Deeper integrations like Work IQ remain tied to M365.</summary>
+    <summary>From December 1, 2026, organizations can buy Copilot without a Microsoft 365 subscription, including Chat and Copilot in Word, Excel and PowerPoint. Work IQ remains a feature for Microsoft 365 license holders.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, feature, medium" />
     <source>
@@ -361,7 +347,7 @@
     <title>Google Workspace MCP servers and CLI reach general availability</title>
     <updated>2026-11-24T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-11-24-01" />
-    <summary>Google made Workspace MCP servers and CLI generally available November 24, 2026, covering Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From February 1, 2027, AI agents must use these MCP servers instead of REST APIs. Scaled-tier billing begins April 1, 2027.</summary>
+    <summary>Workspace MCP servers and CLI became generally available November 24, 2026. From February 1, 2027, AI agents must use them to access Workspace data. Scaled tier billing begins April 1, 2027.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="assistants, feature, medium" />
     <source>

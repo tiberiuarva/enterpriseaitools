@@ -8,10 +8,10 @@
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-12</id>
-    <title>OpenClaw v2026.12.12 released</title>
+    <title>OpenClaw 2026.12.12 adds Notion learning and sidebar automation management</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-12" />
-    <summary>OpenClaw v2026.12.12, released December 15, 2026, adds a concurrent task scheduler enabling persistent agents to run up to eight parallel sub-tasks, and fixes a credential-rotation edge case that could cause session tokens to expire prematurely.</summary>
+    <summary>OpenClaw v2026.12.12, released December 15, 2026, lets Knowledge learn from Notion pages, adds Gemini web search through a Google AI Ultra subscription, bulk session archiving, sidebar automation management, and selective agent participation in group chats.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="always-on-agents, release, low" />
     <source>
@@ -36,10 +36,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-05</id>
-    <title>Hermes Agent v1.0.0 is the first stable release</title>
+    <title>Hermes Agent v1.0.0 ships redesigned desktop app and background startup</title>
     <updated>2026-12-08T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-05" />
-    <summary>Hermes Agent v1.0.0, released December 8, 2026, is the first stable release after the 0.x series, shipping a redesigned desktop app, automatic Hermes Cloud machine integration, and always-on startup. Breaking: webhook signature must use X-Webhook-Signature-V2.</summary>
+    <summary>Hermes Agent v1.0.0, released December 8, 2026, ships a redesigned Desktop and Webapp and shows Hermes Cloud machines after Nous sign-in. New installs run in the background at login. Upgrade note: the old X-Webhook-Signature header is now rejected.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="always-on-agents, release, high" />
     <source>

@@ -25,7 +25,7 @@
     <title>Entra Agent ID lifecycle policies reach GA; local agent discovery in preview</title>
     <updated>2026-12-03T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-03" />
-    <summary>Microsoft Entra Agent ID lifecycle policies became GA December 3, 2026, requiring Entra ID P1 or M365 E7. They enforce sponsor reconfirmation, inactivity rules, and auto-disable ownerless agents. Local agent discovery for 60 agent types including Claude Code entered preview.</summary>
+    <summary>On December 3, 2026, Agent ID lifecycle policies became generally available (Agent 365 with Entra ID P1, or Microsoft 365 E7). Discovery of 60 types of local agents, including Claude Code, is in public preview.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agent-identity, feature, high" />
     <source>

@@ -8,16 +8,16 @@
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-12</id>
-    <title>Paperclip 2026.1214.0 released</title>
+    <title>Paperclip 2026.1214.0 speeds up board views and paginates task lists</title>
     <updated>2026-12-14T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-12" />
-    <summary>Paperclip 2026.1214.0, released December 14, 2026, fixes a race condition in the agent session handoff and improves latency for multi-step tool chains, also updating three bundled dependencies to address upstream CVEs. Available on GitHub.</summary>
+    <summary>Paperclip 2026.1214.0, released December 14, 2026, cuts database work in several board views, pages task lists past 100 rows, stores Recents on the server, adds LinkedIn, SpreadJam, and Okara plugins, and masks connector secrets in HTTP failure logs.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="control-planes, release, low" />
     <source>
-      <id>https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0</id>
-      <title>Release 2026.1214.0 · paperclipai/paperclip</title>
-      <link href="https://github.com/paperclipai/paperclip/releases/tag/2026.1214.0" />
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0</id>
+      <title>Paperclip v2026.1214.0 release notes</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0" />
     </source>
   </entry>
   <entry>
@@ -49,25 +49,11 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-06</id>
-    <title>AgentCore policy effects: redactInput, redactOutput, suppressOutput, interruptOutput</title>
-    <updated>2026-12-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-06" />
-    <summary>Amazon Bedrock AgentCore added four policy effects December 1, 2026: redactInput, redactOutput, suppressOutput, and interruptOutput. Each controls whether sensitive content is masked, withheld, or the stream stopped. Providers including Check Point and Zscaler are supported.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="control-planes, feature, medium" />
-    <source>
-      <id>https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html</id>
-      <title>Release notes for Amazon Bedrock AgentCore</title>
-      <link href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-09</id>
-    <title>AI Control Tower integrates with Amazon Bedrock AgentCore at re:Invent</title>
+    <title>ServiceNow Control Tower to connect with Amazon Bedrock AgentCore</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-09" />
-    <summary>ServiceNow announced December 1, 2026 that AI Control Tower will integrate with Amazon Bedrock AgentCore. The integration adds an AI Passport (agents present governance context before accessing tools) and real-time policy violation response. In select-customer testing.</summary>
+    <summary>On December 1, 2026, ServiceNow announced an integration linking its Super Intelligence Control Tower with Amazon Bedrock AgentCore for agent policies and context checks. It is in development and testing with select customers.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="control-planes, feature, medium" />
     <source>
@@ -78,10 +64,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-11</id>
-    <title>AgentCore Runtime adds Strands Box sandboxed execution</title>
+    <title>AgentCore Runtime supports Strands Box sandboxing</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-11" />
-    <summary>Amazon Bedrock AgentCore Runtime supports Strands Box, an open-source sandbox that runs each agent session in its own microVM as of December 1, 2026. Dogwood policy language controls file, command, and network access. Deploy via the AgentCore CLI strands-box-container template.</summary>
+    <summary>On December 1, 2026, AWS announced Strands Box on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies. AWS release notes list it as preview.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="control-planes, feature, medium" />
     <source>

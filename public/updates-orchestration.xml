@@ -8,12 +8,12 @@
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-11</id>
-    <title>n8n 3.6.4 — first 3.x stable release</title>
+    <title>n8n 3.6.4 fixes AI Assistant, OAuth2 and credential execution-data bugs</title>
     <updated>2026-12-14T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-11" />
-    <summary>n8n 3.6.4 (December 14, 2026) is the first stable 3.x release. Breaking: Python and JavaScript code node runtime upgraded; eval sandbox removed. Adds native MCP client node, structured output, and tool-call inspector. See the 3.0 migration guide before upgrading from 2.x.</summary>
+    <summary>n8n 3.6.4, released December 14, 2026, is a bug-fix release. It lets the Assistant continue after a user connects an MCP server, rejects HTTP 200 OAuth2 token responses that contain an error, and lets project viewers see execution data for project credentials.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, medium" />
+    <category term="orchestration, release, low" />
     <source>
       <id>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</id>
       <title>Release n8n@3.6.4 · n8n-io/n8n</title>
@@ -49,20 +49,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-10-03</id>
-    <title>Haystack 3.6.0 adds agent hooks with eight breaking changes</title>
-    <updated>2026-12-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-10-03" />
-    <summary>Haystack v3.6.0, released December 10, 2026, adds BackupAnswerHook and ToolBudgetHook for agent control. Eight breaking changes include booleans no longer matching numbers in metadata filters and OpenAI refusals now reporting finish_reason content_filter.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/deepset-ai/haystack/releases/tag/v3.6.0</id>
-      <title>Haystack v3.6.0 release notes</title>
-      <link href="https://github.com/deepset-ai/haystack/releases/tag/v3.6.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-02</id>
     <title>Langflow 1.14.0 adds triggers, evaluations and security fixes</title>
     <updated>2026-12-08T00:00:00.000Z</updated>
@@ -77,25 +63,11 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-04</id>
-    <title>LangFlow 1.14 retires ALTK Agent, Chroma, and Local DB components</title>
-    <updated>2026-12-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-04" />
-    <summary>LangFlow 1.14.0, released December 8, 2026, retires three built-in components: ALTK Agent, Chroma Vector Store, and Local DB. Flows using these components require manual replacement before upgrading; the Agent component does not reproduce ALTK behavior automatically.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, deprecation, high" />
-    <source>
-      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.14.0</id>
-      <title>Release v1.14.0 · langflow-ai/langflow</title>
-      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.14.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-05</id>
-    <title>Lakeflow Jobs multiple triggers and task-repair reach general availability</title>
+    <title>Lakeflow Jobs multiple triggers reach GA; finished tasks repairable mid-run</title>
     <updated>2026-12-07T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-05" />
-    <summary>Databricks Lakeflow Jobs multiple triggers became generally available December 7, 2026, allowing up to five independent triggers per job, each paused individually. The same release allows repairing finished tasks in a running job while remaining tasks continue.</summary>
+    <summary>On December 7, 2026, multiple triggers for Lakeflow Jobs became generally available, with up to five per job, each paused independently. Databricks also now lets you repair finished tasks in a job run while other tasks continue running.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="orchestration, feature, low" />
     <source>

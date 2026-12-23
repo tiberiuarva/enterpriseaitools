@@ -11,7 +11,7 @@
     <title>Langfuse 4.99.0 adds MCP gateway and dockable Halo agent</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-05" />
-    <summary>Langfuse v4.99.0, released December 15, 2026, ships a stateless MCP 2026-07-28 gateway with toolset-scoped API keys, a dockable Halo in-app agent with auto-approval mode, and post-quantum TLS key exchange in Docker web and worker images.</summary>
+    <summary>Langfuse v4.99.0, released December 15, 2026, adds a stateless MCP 2026-07-28 gateway foundation for public servers and an MCP Gateway UI, lets Halo dock to the right with an auto approval mode, and offers post-quantum TLS key exchange in web and worker images.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="observability, feature, medium" />
     <source>
@@ -22,10 +22,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-13</id>
-    <title>Opik 2.4.24 released</title>
+    <title>Opik 2.4.24 fixes SDK export, tracing, and streaming bugs</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-13" />
-    <summary>Opik 2.4.24, released December 15, 2026, adds trace and span count metrics to dataset experiments and fixes LiteLLM callback compatibility. Available on PyPI.</summary>
+    <summary>Opik 2.4.24, released December 15, 2026, is mainly SDK fixes: it exports empty datasets as CSV, exports every item of an experiment, keeps reasoning_content in streamed LiteLLM traces, and finalizes tracked generator spans on cancellation.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="observability, release, low" />
     <source>
@@ -36,10 +36,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-09</id>
-    <title>Arize Phoenix 23.0.0 reworks online evaluations in a breaking change</title>
+    <title>Arize Phoenix 23.0.0 adds online project evals with a breaking change</title>
     <updated>2026-12-11T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-09" />
-    <summary>Arize Phoenix v23.0.0, released December 11, 2026, overhauls online project evaluations in a breaking change, adds a REST endpoint for cloning prompts, and updates arize-phoenix-client and arize-phoenix-evals to 4.0.0.</summary>
+    <summary>Arize Phoenix v23.0.0, released December 11, 2026, adds online project evals, listed as a breaking change, and a REST endpoint for cloning prompts. It also updates arize-phoenix-client and arize-phoenix-evals to 4.0.0.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="observability, release, medium" />
     <source>
