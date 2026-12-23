@@ -83,6 +83,48 @@ deterministic, machine-readable boundary.
 - For any record whose logo provenance changed, refresh `logoReviewedAt` and
   re-run `npm run check-logo-provenance`.
 
+## 3b. Verify every change against its source (P0)
+
+Run this after the edits and before the build, every time. CI and
+`pr-reviewer` cannot open the web, so nothing later in this flow catches an
+invented feature, date or number.
+
+**Scope.** Every `updates.json` entry this branch adds or edits, every
+`version` / `lastRelease` it changes, and every other factual value it changes
+under `data/` (notes, statuses, descriptions, EU AI Act dates and text).
+Generated files (`data/snapshots/`, `data/snapshot-diffs.json`) are excluded.
+
+1. Commit the data edits. That commit is the *checked SHA*.
+2. Spawn `source-verifier` in claim-check mode over the whole scope, in
+   parallel batches of about 13. Pass each batch its ids and the audit cutoff.
+   The agent that researched or wrote an item must not verify it. A batch that
+   errors, times out or omits an id leaves those items unchecked: run it again.
+3. Fix each `WRONG` item using only the quoted source text and check it again.
+   If it still fails, or is `UNVERIFIABLE` (including when neither the cited
+   page nor an official registry timestamp gives the exact date), remove it:
+   drop a **new** entry; restore an **edited** entry or field to its
+   `origin/main` content. Never delete an entry that is already on `main`; list
+   one that looks wrong in the PR body for a human. Replace a `BROKEN` link
+   with a working primary source or remove the item the same way.
+4. Compare each new entry with the entries on `origin/main` for the same
+   `toolId`. The same event under another title or date is a duplicate: drop it.
+5. If `main` moves while the PR is open, merge it, confirm with
+   `git diff origin/main -- data/` that nothing `main` added is lost or
+   reverted, repeat step 4, then repeat §4 to §5.
+6. Write a `## Source check` section in the PR body with the checked SHA, the
+   `origin/main` SHA compared in steps 4 and 5, what was corrected or dropped,
+   and a table (inside `<details>`) with one row per item: `updates.json` id or
+   `<record id>.<field>`, final verdict, short source quote.
+
+The section is **current** while this prints nothing:
+
+```bash
+git diff --stat <checked SHA> HEAD -- data/ ':!data/snapshots' ':!data/snapshot-diffs.json'
+```
+
+Otherwise re-check what this branch changed since then, and update the SHA and
+the rows. Artifact and snapshot commits do not make it stale.
+
 ## 4. Regenerate artifacts
 
 ```
@@ -185,6 +227,11 @@ Radar PR, but only when all of these hold on the current head SHA:
   per reviewer across re-runs; a new head does not reset the 5-pass cap;
 - the `Build and Deploy Job` check run for this head SHA has completed with
   conclusion `success` (not pending, not missing);
+- the PR body's `## Source check` section is current (§3b), has a row for every
+  item in the §3b scope, and leaves no `WRONG`, `UNVERIFIABLE` or `BROKEN`
+  result and no license discrepancy in the diff;
+- after a fresh `git fetch origin main`, `git merge-base --is-ancestor
+  origin/main HEAD` succeeds, and the section names that `origin/main` SHA;
 - the PR is mergeable.
 
 The gate's PASS line prints `head=<sha>`. That SHA must equal the PR's head

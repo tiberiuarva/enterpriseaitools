@@ -119,7 +119,8 @@ checks, every time:
 2. **Schema compliance** — every changed `data/*.json` record has all required
    fields per `data/SCHEMA.md`; new fields update the schema in the same PR.
 3. **Source + license accuracy** — verifiable `sourceUrl` (or `docsUrl` +
-   `logoSourceUrl`); license labels match upstream reality (P0).
+   `logoSourceUrl`); license labels match upstream reality (P0); Radar PRs carry
+   a complete, current `## Source check`.
 4. **Canonical naming** — renames preserve `formerNames` / `aliases`.
 5. **Tests** — new `lib/` utilities have colocated tests; no `test.skip` /
    `it.only` / commented-out assertions.
