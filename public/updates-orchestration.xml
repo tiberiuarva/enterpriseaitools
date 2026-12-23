@@ -85,9 +85,9 @@
     <author><name>enterpriseai.tools</name></author>
     <category term="orchestration, release, high" />
     <source>
-      <id>https://docs.n8n.io/changelog/v30-breaking-changes.md</id>
+      <id>https://docs.n8n.io/changelog/v30-breaking-changes</id>
       <title>n8n v3.0 breaking changes</title>
-      <link href="https://docs.n8n.io/changelog/v30-breaking-changes.md" />
+      <link href="https://docs.n8n.io/changelog/v30-breaking-changes" />
     </source>
   </entry>
   <entry>

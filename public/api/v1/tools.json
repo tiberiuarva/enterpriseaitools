@@ -5997,7 +5997,7 @@
       "governance": {
         "dataResidency": {
           "status": "unknown",
-          "detail": "ServiceNow trust pages could not be retrieved during review; residency for AI Control Tower data unverified."
+          "detail": "ServiceNow trust pages could not be retrieved during review; residency for Super Intelligence Control Tower data unverified."
         },
         "deployment": {
           "status": "yes",
