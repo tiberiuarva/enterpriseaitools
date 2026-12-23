@@ -898,8 +898,8 @@
       "toolName": "Amazon Bedrock AgentCore",
       "category": "control-planes",
       "type": "feature",
-      "title": "AgentCore Runtime supports Strands Box sandboxing",
-      "summary": "On December 1, 2026, AWS announced support for Strands Box on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies.",
+      "title": "AgentCore Runtime previews Strands Box sandboxing",
+      "summary": "On December 1, 2026, AWS announced support for Strands Box, in preview, on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies.",
       "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
       "sourceTitle": "Amazon Bedrock AgentCore runtime now supports Strands Box",
       "impact": "medium"

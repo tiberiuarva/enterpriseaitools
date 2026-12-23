@@ -50,10 +50,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-11</id>
-    <title>AgentCore Runtime supports Strands Box sandboxing</title>
+    <title>AgentCore Runtime previews Strands Box sandboxing</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-11" />
-    <summary>On December 1, 2026, AWS announced support for Strands Box on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies.</summary>
+    <summary>On December 1, 2026, AWS announced support for Strands Box, in preview, on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="control-planes, feature, medium" />
     <source>
