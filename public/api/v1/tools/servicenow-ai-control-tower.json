@@ -1,11 +1,15 @@
 {
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "schemaVersion": "1.0.0",
   "datasetLicense": "MIT",
   "tool": {
     "id": "servicenow-ai-control-tower",
-    "name": "ServiceNow AI Control Tower",
+    "name": "ServiceNow Super Intelligence Control Tower",
+    "aliases": [
+      "ServiceNow AI Control Tower",
+      "AI Control Tower"
+    ],
     "category": "control-planes",
     "alsoCovers": [
       "governance",
@@ -21,7 +25,7 @@
     ],
     "license": "Proprietary",
     "docsUrl": "https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-control-tower-home-page.html",
-    "websiteUrl": "https://www.servicenow.com/products/ai-control-tower.html",
+    "websiteUrl": "https://www.servicenow.com/products/super-intelligence-control-tower.html",
     "pricingModel": "contact",
     "status": "active",
     "statusNote": "Expansion announced 2026-05-05 (30 new discovery integrations, Traceloop-based observability, Veza access governance) with GA expected August 2026 per the release; GA of each piece not independently confirmed.",
@@ -39,7 +43,7 @@
     "governance": {
       "dataResidency": {
         "status": "unknown",
-        "detail": "ServiceNow trust pages could not be retrieved during review; residency for AI Control Tower data unverified."
+        "detail": "ServiceNow trust pages could not be retrieved during review; residency for Super Intelligence Control Tower data unverified."
       },
       "deployment": {
         "status": "yes",

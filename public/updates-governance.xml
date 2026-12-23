@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-governance.xml</id>
   <title>enterpriseai.tools weekly updates — governance</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-governance.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-02</id>
+    <title>NVIDIA NemoClaw 0.1.0 ships CLI bundled with OpenTofu</title>
+    <updated>2026-12-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-02" />
+    <summary>NVIDIA NemoClaw v0.1.0, released December 4, 2026, ships CLI archives for macOS, Linux, and Windows bundled with OpenTofu and its providers, plus agent and proxy images. The macOS arm64 and Windows amd64 executables are signed.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="governance, release, medium" />
+    <source>
+      <id>https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.0</id>
+      <title>NemoClaw v0.1.0 release notes</title>
+      <link href="https://github.com/NVIDIA/NemoClaw/releases/tag/v0.1.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-03-01</id>
     <title>F5 to acquire AI agent security firm Zenity</title>

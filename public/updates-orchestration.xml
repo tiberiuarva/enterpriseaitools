@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-orchestration.xml</id>
   <title>enterpriseai.tools weekly updates — orchestration</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-orchestration.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
@@ -46,6 +46,48 @@
       <id>https://github.com/langflow-ai/langflow/releases/tag/v1.14.0</id>
       <title>Release v1.14.0</title>
       <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.14.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-05</id>
+    <title>Lakeflow Jobs multiple triggers reach GA; finished tasks repairable mid-run</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-05" />
+    <summary>On December 7, 2026, multiple triggers for Lakeflow Jobs became generally available, with up to five per job, each paused independently. Databricks also now lets you repair finished tasks in a job run while other tasks continue running.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks December 2026 release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-06</id>
+    <title>Temporal v1.32.3 patches security vulnerabilities</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-06" />
+    <summary>Temporal v1.32.3, released December 7, 2026, patches security vulnerabilities in the 1.32 minor line, adds a system role check for Elasticsearch search attribute operations, and upgrades Alpine packages in Docker images.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, medium" />
+    <source>
+      <id>https://github.com/temporalio/temporal/releases/tag/v1.32.3</id>
+      <title>Temporal v1.32.3 release notes</title>
+      <link href="https://github.com/temporalio/temporal/releases/tag/v1.32.3" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-26-01</id>
+    <title>n8n 3.0 becomes the stable line and requires Docker to self-host</title>
+    <updated>2026-11-26T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-26-01" />
+    <summary>n8n 3.0 became stable with n8n 3.4.1 on November 26, 2026. Breaking: self-hosting now requires a Docker-based deployment, npm installs are no longer supported, workflows using removed nodes fail, and a Content Security Policy is enforced by default.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://docs.n8n.io/changelog/v30-breaking-changes</id>
+      <title>n8n v3.0 breaking changes</title>
+      <link href="https://docs.n8n.io/changelog/v30-breaking-changes" />
     </source>
   </entry>
   <entry>

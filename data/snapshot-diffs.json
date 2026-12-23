@@ -1,7 +1,177 @@
 {
-  "generatedAt": "2026-12-15",
-  "snapshotCount": 11,
+  "generatedAt": "2026-12-23",
+  "snapshotCount": 12,
   "events": [
+    {
+      "toolId": "langflow",
+      "toolName": "LangFlow",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-12-08",
+      "current": "2026-12-15",
+      "highImpact": false
+    },
+    {
+      "toolId": "langflow",
+      "toolName": "LangFlow",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "1.14.0",
+      "current": "1.14.1",
+      "highImpact": false
+    },
+    {
+      "toolId": "mastra",
+      "toolName": "Mastra",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-12-10",
+      "current": "2026-12-09",
+      "highImpact": false
+    },
+    {
+      "toolId": "microsoft-agent-framework",
+      "toolName": "Microsoft Agent Framework",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-12-08",
+      "current": "2026-12-15",
+      "highImpact": false
+    },
+    {
+      "toolId": "microsoft-agent-framework",
+      "toolName": "Microsoft Agent Framework",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "1.27.0",
+      "current": "1.28.0",
+      "highImpact": false
+    },
+    {
+      "toolId": "n8n",
+      "toolName": "n8n",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-11-20",
+      "current": "2026-12-14",
+      "highImpact": false
+    },
+    {
+      "toolId": "n8n",
+      "toolName": "n8n",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "2.48.7",
+      "current": "3.6.4",
+      "highImpact": false
+    },
+    {
+      "toolId": "nvidia-nemoclaw",
+      "toolName": "NVIDIA NemoClaw",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-11-18",
+      "current": "2026-12-04",
+      "highImpact": false
+    },
+    {
+      "toolId": "nvidia-nemoclaw",
+      "toolName": "NVIDIA NemoClaw",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "0.0.145",
+      "current": "0.1.0",
+      "highImpact": false
+    },
+    {
+      "toolId": "openai-codex",
+      "toolName": "OpenAI Codex",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-12-12",
+      "current": "2026-12-15",
+      "highImpact": false
+    },
+    {
+      "toolId": "openai-codex",
+      "toolName": "OpenAI Codex",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "0.177.4",
+      "current": "0.178.0",
+      "highImpact": false
+    },
+    {
+      "toolId": "opik",
+      "toolName": "Opik",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-11-20",
+      "current": "2026-12-15",
+      "highImpact": false
+    },
+    {
+      "toolId": "opik",
+      "toolName": "Opik",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "2.2.152",
+      "current": "2.4.24",
+      "highImpact": false
+    },
+    {
+      "toolId": "pydantic-ai",
+      "toolName": "Pydantic AI",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-11-19",
+      "current": "2026-12-11",
+      "highImpact": false
+    },
+    {
+      "toolId": "pydantic-ai",
+      "toolName": "Pydantic AI",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "2.71.0",
+      "current": "2.81.0",
+      "highImpact": false
+    },
+    {
+      "toolId": "strands-agents",
+      "toolName": "Strands Agents",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "lastRelease",
+      "previous": "2026-11-13",
+      "current": "2026-12-15",
+      "highImpact": false
+    },
+    {
+      "toolId": "strands-agents",
+      "toolName": "Strands Agents",
+      "from": "2026-12-15",
+      "to": "2026-12-16",
+      "field": "version",
+      "previous": "1.65.0",
+      "current": "1.70.0",
+      "highImpact": false
+    },
     {
       "toolId": "agentgateway",
       "toolName": "agentgateway",

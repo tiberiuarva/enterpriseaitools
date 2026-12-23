@@ -2,10 +2,136 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agents.xml</id>
   <title>enterpriseai.tools weekly updates — agents</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agents.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-02</id>
+    <title>Claude Agent SDK 0.2.194 adds background agent wait and safety check</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-02" />
+    <summary>Claude Agent SDK v0.2.194, released December 15, 2026, adds wait_for_background_agents to track sub-agent results after ResultMessage, and ask_when_auto_mode_cannot_check to route unchecked tool calls to can_use_tool instead of refusing them.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194</id>
+      <title>Claude Agent SDK v0.2.194 release notes</title>
+      <link href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-08</id>
+    <title>Agent Framework 1.28.0 splits Foundry hosting into protocol packages</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-08" />
+    <summary>Microsoft Agent Framework python-1.28.0, released December 15, 2026, separates shared Foundry hosting into protocol-specific packages. Breaking: apps that depend directly on shared hosting must add their protocol package; imports now come from agent_framework.foundry.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0</id>
+      <title>Microsoft Agent Framework python-1.28.0 release notes</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-09</id>
+    <title>GPT-6.3 Astra broadly available in Microsoft Foundry</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-09" />
+    <summary>GPT-6.3 Astra is broadly available in Microsoft Foundry as of December 15, 2026. High and Extra High reasoning use fewer reasoning tokens than in GPT-6.2 Astra, and existing prompts keep working. Persistent mode and audio and video perception are coming soon.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, model-addition, medium" />
+    <source>
+      <id>https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566</id>
+      <title>GPT-6.3 Astra is broadly available in Microsoft Foundry</title>
+      <link href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-11</id>
+    <title>Strands Agents Python 1.70.0 caches tool definitions by default</title>
+    <updated>2026-12-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-11" />
+    <summary>Strands Agents Python 1.70.0, released December 15, 2026, adds pluggable retry backoff with jitter and request-wide limits for Graph and Swarm. Breaking: tool definitions are now cached by default under CacheConfig in Python.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0</id>
+      <title>Strands Agents python/v1.70.0 release notes</title>
+      <link href="https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-12-01</id>
+    <title>LangGraph 1.3.3 deprecates v3 event streaming</title>
+    <updated>2026-12-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-12-01" />
+    <summary>LangGraph 1.3.3, released December 12, 2026, deprecates v3 event streaming. It also lets concurrent runs on the same TranscriptChannel thread both complete, and makes an async run stop on the first save failure.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.3.3</id>
+      <title>langgraph==1.3.3 release notes</title>
+      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.3" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-07</id>
+    <title>CrewAI 1.15.52 graduates conversational agents from experimental</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-07" />
+    <summary>CrewAI 1.15.52, released December 11, 2026, graduates conversational agents and agent projects from experimental, adds a crewai flow states command and comparison of persisted flow states, and adds native async execution to JevDecisionTool.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.52</id>
+      <title>CrewAI 1.15.52 release notes</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.52" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-10</id>
+    <title>Pydantic AI 2.81.0 adds BedrockAgentCoreSandbox and Pax features</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-10" />
+    <summary>Pydantic AI v2.81.0, released December 11, 2026, adds BedrockAgentCoreSandbox, internet access control for ModalSandbox, SqliteIndexedHistorySource for searching history, a compact transcript mode in Pax, and a Pax browser built-in that is disabled by default.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0</id>
+      <title>Pydantic AI v2.81.0 release notes</title>
+      <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-09-02</id>
+    <title>Mastra 1.89.0 adds gateway credits awareness with breaking changes</title>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-02" />
+    <summary>Mastra @mastra/core@1.89.0, released December 9, 2026, adds gateway credit balance checking and run-level model pinning. Breaking: @mastra/client-js removes BoardFlow; @mastra/factory removes the sourceClosed board option and retired review tools.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra%2Fcore%401.89.0</id>
+      <title>@mastra/core@1.89.0 release notes</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra%2Fcore%401.89.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-09-04</id>
+    <title>OpenAI Agents SDK 0.27.0 adds call_id to realtime tool events</title>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-09-04" />
+    <summary>OpenAI Agents SDK v0.27.0, released December 9, 2026, adds an optional call_id to tool_start and tool_end realtime events for distinguishing simultaneous calls to the same tool. MCP sequential connections now close in reverse order on retry.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.27.0</id>
+      <title>OpenAI Agents SDK v0.27.0 release notes</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.27.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-03</id>
     <title>Agent Framework Python 1.27.0 tightens path and runtime limits</title>
@@ -21,6 +147,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-08-07</id>
+    <title>Semantic Kernel python-1.48.0 improves streaming and schema mapping</title>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-08-07" />
+    <summary>Semantic Kernel python-1.48.0, released December 8, 2026, streams a final answer when the auto-invoke limit is reached, maps NoneType to JSON Schema null instead of object, and fixes FunctionResult string rendering for falsy values such as 0 and False.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0</id>
+      <title>Semantic Kernel python-1.48.0 release notes</title>
+      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-02</id>
     <title>Foundry hosted agents can run on your own AKS cluster</title>
     <updated>2026-12-07T00:00:00.000Z</updated>
@@ -32,6 +172,34 @@
       <id>https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/</id>
       <title>Hosted agents on your own AKS (public preview)</title>
       <link href="https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-03</id>
+    <title>BeeAI Framework Python 0.1.87 adds Python 3.14 and breaking changes</title>
+    <updated>2026-12-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-04-03" />
+    <summary>BeeAI Framework Python 0.1.87, released December 4, 2026, adds Python 3.14 support and an NVIDIA NIM chat provider. Breaking: AgentStack integration is removed, OpenAPITool raises ToolError on non-2xx responses, and only agent-card.json is served.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/i-am-bee/beeai-framework/releases/tag/python_v0.1.87</id>
+      <title>BeeAI Framework python_v0.1.87 release notes</title>
+      <link href="https://github.com/i-am-bee/beeai-framework/releases/tag/python_v0.1.87" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-24-02</id>
+    <title>OpenAI Agents SDK v0.26.0 breaks Docker storage mounts</title>
+    <updated>2026-11-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-24-02" />
+    <summary>OpenAI Agents SDK v0.26.0, released November 24, 2026, replaces in-container Docker storage mounts with DockerVolumeMountStrategy, so some Docker sessions need replacement. An input guardrail tripwire now stops queued function tools.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.26.0</id>
+      <title>Release v0.26.0 · openai/openai-agents-python</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.26.0" />
     </source>
   </entry>
   <entry>

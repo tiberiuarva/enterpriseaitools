@@ -96,7 +96,7 @@ export const CATEGORIES: Record<ToolCategory, CategoryMeta> = {
     navLabel: "Registry & management",
     title: "Agent Registry & Management",
     metaDescription:
-      "Compare agent registry and control plane suites — Microsoft Agent 365, Amazon Bedrock AgentCore, MuleSoft Agent Fabric, ServiceNow AI Control Tower.",
+      "Compare agent registry and control plane suites — Microsoft Agent 365, Bedrock AgentCore, MuleSoft Agent Fabric, ServiceNow Super Intelligence Control Tower.",
     summary: "Agent inventory, ownership, lifecycle, and fleet-wide policy: the management core of the control plane.",
     intro:
       "These suites answer which agents exist, who owns them, and what policy applies across the fleet, often across several vendors. Most also bundle some identity, guardrail, and monitoring features; compare them on how many agent sources they can discover and govern. For the whole layer, including identity, guardrails, monitoring and gateways, see the control plane overview.",

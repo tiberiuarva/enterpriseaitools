@@ -1,6 +1,6 @@
 {
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "schemaVersion": "1.0.0",
   "datasetLicense": "MIT",
   "tool": {
@@ -17,8 +17,8 @@
     ],
     "license": "MIT",
     "githubUrl": "https://github.com/pydantic/pydantic-ai",
-    "version": "2.71.0",
-    "lastRelease": "2026-11-19",
+    "version": "2.81.0",
+    "lastRelease": "2026-12-11",
     "docsUrl": "https://pydantic.dev/docs/ai/overview/",
     "pricingModel": "freemium",
     "languages": [

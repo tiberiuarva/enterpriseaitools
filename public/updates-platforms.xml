@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-platforms.xml</id>
   <title>enterpriseai.tools weekly updates — platforms</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-platforms.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
@@ -31,6 +31,20 @@
     <source>
       <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
       <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-11</id>
+    <title>Agent Gateway for cross-cloud 0.1.2-preview patches 14 glibc CVEs</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-11-11" />
+    <summary>On December 11, 2026, Google listed 14 glibc CVEs resolved in Agent Gateway for cross-cloud 0.1.2-preview (Limited Preview). All are fixed in glibc version 2.41-12+deb13u5.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, release, medium" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini platform release notes</title>
       <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
     </source>
   </entry>
@@ -74,6 +88,20 @@
       <id>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</id>
       <title>Claude Managed Agents for Amazon Bedrock is now available in preview</title>
       <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-05</id>
+    <title>Amazon Ergo open-weights model launches on Bedrock at AWS re:Invent</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-05" />
+    <summary>Amazon introduced Ergo, an open-weights model for software engineering and agentic work, on Amazon Bedrock on December 1, 2026. Amazon says it runs on Trainium3 at over 400 output tokens per second.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates</id>
+      <title>AWS re:Invent 2026 AI news updates – About Amazon</title>
+      <link href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates" />
     </source>
   </entry>
   <entry>

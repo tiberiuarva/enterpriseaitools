@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-control-planes.xml</id>
   <title>enterpriseai.tools weekly updates — control-planes</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-control-planes.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-12</id>
+    <title>Paperclip 2026.1214.0 speeds up board views and paginates task lists</title>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-12" />
+    <summary>Paperclip 2026.1214.0, released December 14, 2026, cuts database work in several board views, pages task lists past 100 rows, stores Recents on the server, adds LinkedIn, SpreadJam, and Okara plugins, and masks connector secrets in HTTP failure logs.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, low" />
+    <source>
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0</id>
+      <title>Paperclip v2026.1214.0 release notes</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-03</id>
     <title>AgentCore adds per-agent cost visibility and cheaper evaluations</title>
@@ -18,6 +32,34 @@
       <id>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</id>
       <title>Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations</title>
       <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-09</id>
+    <title>ServiceNow Control Tower to connect with Amazon Bedrock AgentCore</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-09" />
+    <summary>On December 1, 2026, ServiceNow announced an integration linking its Super Intelligence Control Tower with Amazon Bedrock AgentCore for agent policies and context checks. It is in development and testing with select customers.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, feature, medium" />
+    <source>
+      <id>https://investor.servicenow.com/news/news-details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx</id>
+      <title>ServiceNow brings real-time governance and management to AI agents built on AWS</title>
+      <link href="https://investor.servicenow.com/news/news-details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-11</id>
+    <title>AgentCore Runtime previews Strands Box sandboxing</title>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-11" />
+    <summary>On December 1, 2026, AWS announced support for Strands Box, in preview, on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, feature, medium" />
+    <source>
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</id>
+      <title>Amazon Bedrock AgentCore runtime now supports Strands Box</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/" />
     </source>
   </entry>
   <entry>

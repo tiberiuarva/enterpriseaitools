@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agent-identity.xml</id>
   <title>enterpriseai.tools weekly updates — agent-identity</title>
-  <updated>2026-12-15T00:00:00.000Z</updated>
+  <updated>2026-12-16T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agent-identity.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-04</id>
+    <title>Saviynt launches Agent Identity Authority for verified agent-to-agent delegation</title>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-07-04" />
+    <summary>Saviynt announced Agent Identity Authority December 7, 2026. It gives every agent a verifiable identity for multi-hop delegation, ensures downstream permissions only narrow, and revokes the full chain when revoked. Also ships Zuma MCP and CrowdStrike integrations.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, high" />
+    <source>
+      <id>https://saviynt.com/blog/securing-ai-actions</id>
+      <title>Saviynt Launches Agent Identity Authority</title>
+      <link href="https://saviynt.com/blog/securing-ai-actions" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-04</id>
     <title>SailPoint governs agent identities through AgentCore Gateway</title>
