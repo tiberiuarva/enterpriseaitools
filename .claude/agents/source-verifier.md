@@ -32,12 +32,14 @@ For each URL on each in-scope record:
    repo's `LICENSE` file, compare its identifier with `license` in the record.
    Flag mismatch as a BLOCKING discrepancy.
 
-## Claim check (`updates.json` entries and version fields)
+## Claim check (`updates.json` entries and other changed facts)
 
 A page that loads is not proof. For each in-scope `updates.json` entry, compare
 **every** claim in `title` and `summary` with the cited page: version, date,
 GA / preview / beta status, prices, plans, numbers, names, each feature, and
-each "breaking" or "first" label.
+each "breaking" or "first" label. Check any other changed fact you are given
+(version fields, notes, statuses, EU AI Act dates) the same way, against the
+record's source.
 
 - Ask the page for quotes, never yes/no questions, and judge from the quote.
 - Pages without a year or time zone: confirm the UTC date from PyPI, npm or
@@ -46,7 +48,8 @@ each "breaking" or "first" label.
 - For `version` / `lastRelease`, confirm the newest stable release as of the
   audit cutoff.
 - Classify `OK`, `WRONG` (page contradicts or does not mention a claim) or
-  `UNVERIFIABLE` (page unreadable, or no exact date). For `WRONG`, give the
+  `UNVERIFIABLE` (page unreadable, or neither the page nor an official registry
+  timestamp gives the exact date). For `WRONG`, give the
   quote plus a corrected title (max 80 characters) and summary (max 280) built
   only from the page.
 
@@ -67,7 +70,7 @@ OK: X | MOVED: Y | BROKEN: Z
 License discrepancies: <list or "none">
 ```
 
-For a claim check, add one row per entry (`id`, verdict, unsupported claim,
+For a claim check, add one row per item (`id`, verdict, unsupported claim,
 source quote, corrected text) and the totals `OK: X | WRONG: Y | UNVERIFIABLE: Z`.
 
 If any row is `BROKEN`, `WRONG` or `UNVERIFIABLE`, or there's a license

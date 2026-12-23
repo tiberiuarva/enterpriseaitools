@@ -24,11 +24,15 @@ one of three statuses per URL:
 - `MOVED` — URL redirects to a canonical replacement; suggest the new URL.
 - `BROKEN` — 4xx/5xx or content no longer backs the claim; flag for fix.
 
+For `updates.json` entries and changed facts it also runs its claim check, and
+returns `OK`, `WRONG` or `UNVERIFIABLE` per item.
+
 ## Report
 
 Produce a markdown table: `recordId | field | status | currentUrl | suggestedUrl | note`.
 
-If any row is `BROKEN`, the calling PR cannot merge. Either repair the source,
+If any row is `BROKEN`, `WRONG` or `UNVERIFIABLE`, or there is a license
+discrepancy, the calling PR cannot merge. Either repair the source,
 remove the claim, or downgrade the record's `status` to `maintenance`/`archived`
 in a follow-up commit.
 
