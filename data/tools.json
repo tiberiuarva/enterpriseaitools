@@ -1631,7 +1631,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/paperclipai/paperclip",
       "githubStars": 80570,
-      "version": "2026.1214.0",
+      "version": "v2026.1214.0",
       "lastRelease": "2026-12-14",
       "docsUrl": "https://paperclip.ing/docs",
       "websiteUrl": "https://paperclip.ing/",
@@ -8083,7 +8083,8 @@
         "reviewedAt": "2026-09-30"
       },
       "cloudBadgeReviewedAt": "2026-09-30",
-      "pricingModel": "contact"
+      "pricingModel": "contact",
+      "statusNote": "F5 agreed on 2026-12-03 to acquire Zenity, with closing expected in F5's second quarter of fiscal 2027 subject to regulatory approvals."
     },
     {
       "id": "prisma-airs",
@@ -8188,7 +8189,7 @@
         "agent-security",
         "openclaw"
       ],
-      "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its recent 0.1 stable release and fast release cadence make it a pilot tool, not yet a production control.",
+      "practitionerNote": "Useful for containing personal or always-on agents (OpenClaw, Hermes, Deep Agents) with Balanced/Restricted/Open policy tiers, especially on DGX Spark or Linux/macOS/WSL hosts. Its recent v0.1.0 release, early-preview status and fast release cadence make it a pilot tool, not yet a production control.",
       "lastRelease": "2026-12-04",
       "logoKind": "fallback",
       "logoNotes": "Fallback: no reviewed logo asset sourced yet.",

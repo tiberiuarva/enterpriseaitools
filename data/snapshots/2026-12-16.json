@@ -3609,7 +3609,7 @@
       "name": "Paperclip",
       "category": "control-planes",
       "license": "MIT",
-      "version": "2026.1214.0",
+      "version": "v2026.1214.0",
       "lastRelease": "2026-12-14",
       "status": "active",
       "githubStars": 80570,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-23",
   "snapshotCount": 12,
   "events": [
     {
@@ -130,16 +130,6 @@
       "field": "version",
       "previous": "2.2.152",
       "current": "2.4.24",
-      "highImpact": false
-    },
-    {
-      "toolId": "paperclip",
-      "toolName": "Paperclip",
-      "from": "2026-12-15",
-      "to": "2026-12-16",
-      "field": "version",
-      "previous": "v2026.1214.0",
-      "current": "2026.1214.0",
       "highImpact": false
     },
     {
