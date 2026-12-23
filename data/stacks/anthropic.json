@@ -2914,7 +2914,6 @@
         "enterprise"
       ],
       "description": "Plugin that brings a seller's Salesforce accounts, opportunities and pipeline into Claude, with skills for sales, Marketing, Revenue Cloud and B2B Commerce.",
-      "launchedAt": "2026-09-15",
       "sourceUrl": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
       "verifiedAt": "2026-12-23",
       "sourceTitle": "Salesforce in Claude is now generally available"
