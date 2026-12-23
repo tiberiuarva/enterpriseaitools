@@ -36,6 +36,12 @@ ship a regression to `www.enterpriseai.tools`.
 ### 3. Source + license accuracy (P0)
 - Every changed/added record has a verifiable `sourceUrl` (or `docsUrl` +
   `logoSourceUrl` for tools/platforms).
+- Radar PRs: the PR body has a `## Source check` section
+  (`.claude/commands/radar.md` §3b) covering every new or edited `updates.json`
+  entry on the current head. Missing, partial or stale is BLOCKING. You cannot
+  open the web, so never report entry content as verified without it.
+- New `updates.json` entries do not repeat an event already on `origin/main`
+  for the same `toolId`, and nothing `main` added is lost or reverted.
 - License labels match upstream reality (`MIT` vs `Apache-2.0` vs
   source-available) — flag any "MIT" claim on a known source-available project
   (e.g. ones with a `Commons Clause` or `BSL` upstream).

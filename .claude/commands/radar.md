@@ -83,6 +83,29 @@ deterministic, machine-readable boundary.
 - For any record whose logo provenance changed, refresh `logoReviewedAt` and
   re-run `npm run check-logo-provenance`.
 
+## 3b. Verify every new entry against its source (P0)
+
+Run this after the edits and before the build, every time. CI and
+`pr-reviewer` cannot open the web, so nothing later in this flow catches an
+invented feature, date or number.
+
+- Spawn `source-verifier` in claim-check mode over **every** `updates.json`
+  entry this branch adds or edits, and every `version` / `lastRelease` it
+  changes. Split into batches of about 13 and run them in parallel. The agent
+  that researched or wrote an entry must not be the one that verifies it.
+- `WRONG` entries are rewritten from the quoted source text, or dropped.
+  `UNVERIFIABLE` entries are dropped, including when the page does not give the
+  exact date. Any entry rewritten in this step is checked again.
+- Compare each new entry with the entries on `origin/main` for the same
+  `toolId`. The same event under another title or date is a duplicate: drop it.
+- If `main` moves while the PR is open, merge it, then confirm with
+  `git diff origin/main -- data/` that nothing `main` added is lost or
+  reverted, and repeat the duplicate comparison.
+- Record the result in the PR body under a `## Source check` heading: the head
+  SHA checked, the number of entries checked, and what was corrected or
+  dropped. A later commit that changes an entry needs that entry re-checked and
+  the SHA updated.
+
 ## 4. Regenerate artifacts
 
 ```
@@ -185,6 +208,9 @@ Radar PR, but only when all of these hold on the current head SHA:
   per reviewer across re-runs; a new head does not reset the 5-pass cap;
 - the `Build and Deploy Job` check run for this head SHA has completed with
   conclusion `success` (not pending, not missing);
+- the PR body's `## Source check` section (§3b) covers every new or edited
+  `updates.json` entry and every `version` / `lastRelease` change on this head,
+  with no `WRONG` or `UNVERIFIABLE` entry left in the diff;
 - the PR is mergeable.
 
 The gate's PASS line prints `head=<sha>`. That SHA must equal the PR's head
