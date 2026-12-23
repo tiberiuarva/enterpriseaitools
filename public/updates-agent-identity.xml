@@ -21,20 +21,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-03-03</id>
-    <title>Entra Agent ID lifecycle policies reach GA; local agent discovery in preview</title>
-    <updated>2026-12-03T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-03" />
-    <summary>On December 3, 2026, Agent ID lifecycle policies became generally available (Agent 365 with Entra ID P1, or Microsoft 365 E7). Discovery of 60 types of local agents, including Claude Code, is in public preview.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agent-identity, feature, high" />
-    <source>
-      <id>https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459</id>
-      <title>What&apos;s new in Microsoft Entra: December 2026</title>
-      <link href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-01-04</id>
     <title>SailPoint governs agent identities through AgentCore Gateway</title>
     <updated>2026-12-01T00:00:00.000Z</updated>

@@ -287,20 +287,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-01</id>
-    <title>Gemini Enterprise Agent Platform — deprecation</title>
-    <updated>2026-05-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-28-01" />
-    <summary>Google deprecated Vertex AI Extensions and said the service will shut down after 2026-11-26, directing teams to migrate agent integrations to Agent Platform to avoid disruption.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="platforms, deprecation, high" />
-    <source>
-      <id>https://cloud.google.com/vertex-ai/docs/release-notes</id>
-      <title>Vertex AI release notes</title>
-      <link href="https://cloud.google.com/vertex-ai/docs/release-notes" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-02</id>
     <title>Amazon Bedrock — model-addition</title>
     <updated>2026-05-28T00:00:00.000Z</updated>
@@ -312,6 +298,20 @@
       <id>https://aws.amazon.com/blogs/machine-learning/claude-opus-4-8-is-now-available-on-aws/</id>
       <title>Claude Opus 4.8 is now available on AWS</title>
       <link href="https://aws.amazon.com/blogs/machine-learning/claude-opus-4-8-is-now-available-on-aws/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-01</id>
+    <title>Gemini Enterprise Agent Platform — deprecation</title>
+    <updated>2026-05-28T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-28-01" />
+    <summary>Google deprecated Vertex AI Extensions and said the service will shut down after 2026-11-26, directing teams to migrate agent integrations to Agent Platform to avoid disruption.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, deprecation, high" />
+    <source>
+      <id>https://cloud.google.com/vertex-ai/docs/release-notes</id>
+      <title>Vertex AI release notes</title>
+      <link href="https://cloud.google.com/vertex-ai/docs/release-notes" />
     </source>
   </entry>
   <entry>

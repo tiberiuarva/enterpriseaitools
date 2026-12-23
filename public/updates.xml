@@ -69,7 +69,7 @@
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-05" />
     <summary>Langfuse v4.99.0, released December 15, 2026, adds a stateless MCP 2026-07-28 gateway foundation for public servers and an MCP Gateway UI, lets Halo dock to the right with an auto approval mode, and offers post-quantum TLS key exchange in web and worker images.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="observability, feature, medium" />
+    <category term="observability, release, medium" />
     <source>
       <id>https://github.com/langfuse/langfuse/releases/tag/v4.99.0</id>
       <title>Langfuse v4.99.0 release notes</title>
@@ -134,10 +134,10 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-11</id>
-    <title>Strands Agents 1.70.0 (Python) and 1.29.0 (TypeScript) ship breaking changes</title>
+    <title>Strands Agents Python 1.70.0 caches tool definitions by default</title>
     <updated>2026-12-15T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-11" />
-    <summary>Strands Agents released Python v1.70.0 and TypeScript v1.29.0 on December 15, 2026. Breaking: A2A interface changed in TypeScript; tool definitions now cached by default in Python CacheConfig; cancel() is a no-op when idle. Adds bounded MCP startup timeouts and retry backoff.</summary>
+    <summary>Strands Agents Python 1.70.0, released December 15, 2026, adds pluggable retry backoff with jitter and request-wide limits for Graph and Swarm. Breaking: tool definitions are now cached by default under CacheConfig in Python.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, medium" />
     <source>
@@ -260,12 +260,12 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-07</id>
-    <title>OpenAI Skydive brings 10x-faster computer use to macOS</title>
+    <title>OpenAI Skydive brings faster computer use to ChatGPT on macOS</title>
     <updated>2026-12-14T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-07" />
-    <summary>OpenAI launched Skydive December 14, 2026, a ChatGPT macOS desktop interface that sees the screen, clicks, types, and navigates apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.</summary>
+    <summary>OpenAI launched Skydive in the ChatGPT macOS app on December 14, 2026, claiming computer use over 10x faster than before. It is rolling out to Business Premium users globally and to Pro users outside the EEA, UK and Switzerland.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, high" />
+    <category term="assistants, feature, medium" />
     <source>
       <id>https://openai.com/index/meet-skydive/</id>
       <title>Meet Skydive | OpenAI</title>
@@ -284,20 +284,6 @@
       <id>https://devin.ai/blog/outcomes-and-budgets</id>
       <title>Outcomes and Budgets</title>
       <link href="https://devin.ai/blog/outcomes-and-budgets" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-11</id>
-    <title>n8n 3.6.4 fixes AI Assistant, OAuth2 and credential execution-data bugs</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-11" />
-    <summary>n8n 3.6.4, released December 14, 2026, is a bug-fix release. It lets the Assistant continue after a user connects an MCP server, rejects HTTP 200 OAuth2 token responses that contain an error, and lets project viewers see execution data for project credentials.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
-    <source>
-      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</id>
-      <title>Release n8n@3.6.4 · n8n-io/n8n</title>
-      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4" />
     </source>
   </entry>
   <entry>
@@ -749,20 +735,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-05-01</id>
-    <title>Kore.ai Artemis v1.11.0 adds Amazon Connect and SCIM 2.0</title>
-    <updated>2026-12-05T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-05-01" />
-    <summary>Kore.ai Artemis v1.11.0, released December 5, 2026, adds Amazon Connect voice and chat channels, SCIM 2.0 user provisioning, short workflows, a Telephony tab for SIP trunks, and a monthly eval unit allowance.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="control-planes, release, medium" />
-    <source>
-      <id>https://docs.kore.ai/agent-platform/release-notes/</id>
-      <title>Kore.ai Agent Management Platform release notes</title>
-      <link href="https://docs.kore.ai/agent-platform/release-notes/" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-01</id>
     <title>AI guardrails on Unity Gateway model and MCP services now in Beta</title>
     <updated>2026-12-04T00:00:00.000Z</updated>
@@ -830,20 +802,6 @@
       <id>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/</id>
       <title>Meet Muse Charm, the First Device Made Just for Your Muse</title>
       <link href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-03-03</id>
-    <title>Entra Agent ID lifecycle policies reach GA; local agent discovery in preview</title>
-    <updated>2026-12-03T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-03-03" />
-    <summary>On December 3, 2026, Agent ID lifecycle policies became generally available (Agent 365 with Entra ID P1, or Microsoft 365 E7). Discovery of 60 types of local agents, including Claude Code, is in public preview.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agent-identity, feature, high" />
-    <source>
-      <id>https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459</id>
-      <title>What&apos;s new in Microsoft Entra: December 2026</title>
-      <link href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459" />
     </source>
   </entry>
   <entry>
@@ -1005,7 +963,7 @@
     <title>AgentCore Runtime supports Strands Box sandboxing</title>
     <updated>2026-12-01T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-01-11" />
-    <summary>On December 1, 2026, AWS announced Strands Box on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies. AWS release notes list it as preview.</summary>
+    <summary>On December 1, 2026, AWS announced support for Strands Box on AgentCore Runtime. The open-source sandbox checks file paths, commands, HTTP requests and MCP tool calls against Dogwood policies.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="control-planes, feature, medium" />
     <source>
@@ -1701,20 +1659,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-01</id>
-    <title>Genie ZeroOps is available in beta</title>
-    <updated>2026-11-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-12-01" />
-    <summary>Databricks Genie ZeroOps, in beta, runs in the background to watch jobs, pipelines and tables, detects failures and data quality issues, finds root causes and proposes fixes.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, medium" />
-    <source>
-      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
-      <title>Databricks release notes, November 2026</title>
-      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-02</id>
     <title>Unity Gateway budgets support daily thresholds</title>
     <updated>2026-11-12T00:00:00.000Z</updated>
@@ -1740,6 +1684,20 @@
       <id>https://support.claude.com/en/articles/18325154-use-claude-meetings</id>
       <title>Use Claude Meetings</title>
       <link href="https://support.claude.com/en/articles/18325154-use-claude-meetings" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-01</id>
+    <title>Genie ZeroOps is available in beta</title>
+    <updated>2026-11-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-12-01" />
+    <summary>Databricks Genie ZeroOps, in beta, runs in the background to watch jobs, pipelines and tables, detects failures and data quality issues, finds root causes and proposes fixes.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
+      <title>Databricks release notes, November 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
     </source>
   </entry>
   <entry>
@@ -2205,20 +2163,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-01</id>
-    <title>Langflow 1.13.1 ships about 20 security fixes</title>
-    <updated>2026-11-04T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-04-01" />
-    <summary>Langflow 1.13.1 lists about 20 security fixes, including MCP reserved-field protection and destination policy, confining Git and Oracle loader file access, and credential redaction in logs. 1.13.0 (October 22, 2026) added admin team and user APIs.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.13.1</id>
-      <title>Release 1.13.1 · langflow-ai/langflow</title>
-      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.13.1" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-02</id>
     <title>Pydantic AI 2.66.0 fixes nine security advisories</title>
     <updated>2026-11-04T00:00:00.000Z</updated>
@@ -2289,6 +2233,34 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-01</id>
+    <title>Langflow 1.13.1 ships about 20 security fixes</title>
+    <updated>2026-11-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-04-01" />
+    <summary>Langflow 1.13.1 lists about 20 security fixes, including MCP reserved-field protection and destination policy, confining Git and Oracle loader file access, and credential redaction in logs. 1.13.0 (October 22, 2026) added admin team and user APIs.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.13.1</id>
+      <title>Release 1.13.1 · langflow-ai/langflow</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.13.1" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-03-05</id>
+    <title>MLflow 3.18.0 needs a database upgrade</title>
+    <updated>2026-11-03T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-03-05" />
+    <summary>MLflow 3.18.0 changes search_logged_models metric sorting and drops registered_model_meta from models:/ downloads; run mlflow db upgrade before restarting. It adds an experimental Skill Registry and automatic issue detection.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, release, medium" />
+    <source>
+      <id>https://github.com/mlflow/mlflow/releases/tag/v3.18.0</id>
+      <title>Release v3.18.0 · mlflow/mlflow</title>
+      <link href="https://github.com/mlflow/mlflow/releases/tag/v3.18.0" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-03-01</id>
     <title>NemoClaw turns on telemetry by default</title>
     <updated>2026-11-03T00:00:00.000Z</updated>
@@ -2342,20 +2314,6 @@
       <id>https://kiro.dev/changelog/cli/</id>
       <title>Kiro CLI changelog</title>
       <link href="https://kiro.dev/changelog/cli/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-03-05</id>
-    <title>MLflow 3.18.0 needs a database upgrade</title>
-    <updated>2026-11-03T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-03-05" />
-    <summary>MLflow 3.18.0 changes search_logged_models metric sorting and drops registered_model_meta from models:/ downloads; run mlflow db upgrade before restarting. It adds an experimental Skill Registry and automatic issue detection.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="observability, release, medium" />
-    <source>
-      <id>https://github.com/mlflow/mlflow/releases/tag/v3.18.0</id>
-      <title>Release v3.18.0 · mlflow/mlflow</title>
-      <link href="https://github.com/mlflow/mlflow/releases/tag/v3.18.0" />
     </source>
   </entry>
   <entry>
@@ -2891,20 +2849,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-10-22-01</id>
-    <title>OpenClaw 2026.10.6 requires patched Node releases</title>
-    <updated>2026-10-22T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-22-01" />
-    <summary>OpenClaw 2026.10.6 requires Node 24.22.1+ or 26.12.1+, following the October 2026 Node.js security release. `openclaw update` refuses to install on older Node versions and prints recovery guidance instead.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="always-on-agents, release, high" />
-    <source>
-      <id>https://github.com/openclaw/openclaw/releases/tag/v2026.10.6</id>
-      <title>Release openclaw 2026.10.6 · openclaw/openclaw</title>
-      <link href="https://github.com/openclaw/openclaw/releases/tag/v2026.10.6" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-10-22-02</id>
     <title>Agent Fabric bridges Copilot Studio agents over A2A</title>
     <updated>2026-10-22T00:00:00.000Z</updated>
@@ -2930,6 +2874,20 @@
       <id>https://auth0.com/docs/get-started/auth0-overview/create-applications/cimd-overview</id>
       <title>Auth0 CIMD overview</title>
       <link href="https://auth0.com/docs/get-started/auth0-overview/create-applications/cimd-overview" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-10-22-01</id>
+    <title>OpenClaw 2026.10.6 requires patched Node releases</title>
+    <updated>2026-10-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-22-01" />
+    <summary>OpenClaw 2026.10.6 requires Node 24.22.1+ or 26.12.1+, following the October 2026 Node.js security release. `openclaw update` refuses to install on older Node versions and prints recovery guidance instead.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, release, high" />
+    <source>
+      <id>https://github.com/openclaw/openclaw/releases/tag/v2026.10.6</id>
+      <title>Release openclaw 2026.10.6 · openclaw/openclaw</title>
+      <link href="https://github.com/openclaw/openclaw/releases/tag/v2026.10.6" />
     </source>
   </entry>
   <entry>
@@ -3381,6 +3339,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-10-13-07</id>
+    <title>Workday to acquire C1.ai agentic identity platform</title>
+    <updated>2026-10-13T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-13-07" />
+    <summary>Workday agreed to acquire C1.ai, which grants people and AI agents access to business systems when needed and revokes it afterwards. The deal is expected to close in Workday&apos;s fiscal fourth quarter, ending January 31, 2027.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, acquisition, medium" />
+    <source>
+      <id>https://newsroom.workday.com/2026-10-13-Workday-to-Acquire-C1-ai,-a-Leading-Agentic-Identity-Platform-for-People-and-Agents</id>
+      <title>Workday to Acquire C1.ai, a Leading Agentic Identity Platform for People and Agents</title>
+      <link href="https://newsroom.workday.com/2026-10-13-Workday-to-Acquire-C1-ai,-a-Leading-Agentic-Identity-Platform-for-People-and-Agents" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-10-13-01</id>
     <title>Gemini 4 Argon is generally available in Copilot</title>
     <updated>2026-10-13T00:00:00.000Z</updated>
@@ -3462,20 +3434,6 @@
       <id>https://www.langchain.com/blog/agent-traces-ai-search-langsmith</id>
       <title>Search agent traces by behavior with AI Search in LangSmith</title>
       <link href="https://www.langchain.com/blog/agent-traces-ai-search-langsmith" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-10-13-07</id>
-    <title>Workday to acquire C1.ai agentic identity platform</title>
-    <updated>2026-10-13T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-13-07" />
-    <summary>Workday agreed to acquire C1.ai, which grants people and AI agents access to business systems when needed and revokes it afterwards. The deal is expected to close in Workday&apos;s fiscal fourth quarter, ending January 31, 2027.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="control-planes, acquisition, medium" />
-    <source>
-      <id>https://newsroom.workday.com/2026-10-13-Workday-to-Acquire-C1-ai,-a-Leading-Agentic-Identity-Platform-for-People-and-Agents</id>
-      <title>Workday to Acquire C1.ai, a Leading Agentic Identity Platform for People and Agents</title>
-      <link href="https://newsroom.workday.com/2026-10-13-Workday-to-Acquire-C1-ai,-a-Leading-Agentic-Identity-Platform-for-People-and-Agents" />
     </source>
   </entry>
   <entry>
@@ -3801,6 +3759,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-10-07-09</id>
+    <title>Nous Research raises $90M Series B</title>
+    <updated>2026-10-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-07-09" />
+    <summary>Nous Research, maker of Hermes Agent, raised a $90 million Series B at a $1.5 billion valuation led by Robot Ventures, and plans Hermes for Businesses, a version of the agent for companies.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, funding, medium" />
+    <source>
+      <id>https://techcrunch.com/2026/10/07/nous-research-confirms-it-hit-1-5b-valuation-launches-ai-agents-for-business-users/</id>
+      <title>Nous Research confirms it hit $1.5B valuation, launches AI agents for business users</title>
+      <link href="https://techcrunch.com/2026/10/07/nous-research-confirms-it-hit-1-5b-valuation-launches-ai-agents-for-business-users/" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-10-07-01</id>
     <title>MLflow — release</title>
     <updated>2026-10-07T00:00:00.000Z</updated>
@@ -3910,20 +3882,6 @@
       <id>https://antigravity.google/docs/changelog</id>
       <title>Google Antigravity changelog</title>
       <link href="https://antigravity.google/docs/changelog" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-10-07-09</id>
-    <title>Nous Research raises $90M Series B</title>
-    <updated>2026-10-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-07-09" />
-    <summary>Nous Research, maker of Hermes Agent, raised a $90 million Series B at a $1.5 billion valuation led by Robot Ventures, and plans Hermes for Businesses, a version of the agent for companies.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="always-on-agents, funding, medium" />
-    <source>
-      <id>https://techcrunch.com/2026/10/07/nous-research-confirms-it-hit-1-5b-valuation-launches-ai-agents-for-business-users/</id>
-      <title>Nous Research confirms it hit $1.5B valuation, launches AI agents for business users</title>
-      <link href="https://techcrunch.com/2026/10/07/nous-research-confirms-it-hit-1-5b-valuation-launches-ai-agents-for-business-users/" />
     </source>
   </entry>
   <entry>
@@ -4165,6 +4123,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-10-01-04</id>
+    <title>Dynatrace completes its acquisition of Arize</title>
+    <updated>2026-10-01T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-01-04" />
+    <summary>Dynatrace completed its acquisition of Arize on October 1, 2026. Arize says it will keep supporting both Phoenix, its source-available platform, and AX, its enterprise platform.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, acquisition, high" />
+    <source>
+      <id>https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/</id>
+      <title>Dynatrace Completes Acquisition of Arize</title>
+      <link href="https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-10-01-01</id>
     <title>Haystack — release</title>
     <updated>2026-10-01T00:00:00.000Z</updated>
@@ -4207,34 +4179,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-10-01-04</id>
-    <title>Dynatrace completes its acquisition of Arize</title>
-    <updated>2026-10-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-10-01-04" />
-    <summary>Dynatrace completed its acquisition of Arize on October 1, 2026. Arize says it will keep supporting both Phoenix, its source-available platform, and AX, its enterprise platform.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="observability, acquisition, high" />
-    <source>
-      <id>https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/</id>
-      <title>Dynatrace Completes Acquisition of Arize</title>
-      <link href="https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-30-01</id>
-    <title>n8n — release</title>
-    <updated>2026-09-30T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-30-01" />
-    <summary>n8n 2.41.4 added an n8n Assistant onboarding thread for new Cloud sign-ups and usage-based credit top-ups, alongside execution and queue-handling fixes.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
-    <source>
-      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.41.4</id>
-      <title>Release n8n@2.41.4 · n8n-io/n8n</title>
-      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.41.4" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-09-30-02</id>
     <title>Kiro — feature</title>
     <updated>2026-09-30T00:00:00.000Z</updated>
@@ -4263,17 +4207,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-29-01</id>
-    <title>Mastra — release</title>
-    <updated>2026-09-29T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-29-01" />
-    <summary>Mastra core 1.72.0 added live channel resolvers for connecting channels without redeploying, persisted ownership leases for multi-worker background tasks, and a Microsoft Teams channel.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-30-01</id>
+    <title>n8n — release</title>
+    <updated>2026-09-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-30-01" />
+    <summary>n8n 2.41.4 added an n8n Assistant onboarding thread for new Cloud sign-ups and usage-based credit top-ups, alongside execution and queue-handling fixes.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
+    <category term="orchestration, release, low" />
     <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.72.0</id>
-      <title>Release @mastra/core@1.72.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.72.0" />
+      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.41.4</id>
+      <title>Release n8n@2.41.4 · n8n-io/n8n</title>
+      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.41.4" />
     </source>
   </entry>
   <entry>
@@ -4291,17 +4235,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-28-01</id>
-    <title>CrewAI — release</title>
-    <updated>2026-09-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-28-01" />
-    <summary>CrewAI 1.15.23 added native Gemini 3.8 Flash support, evaluation of the last traced run through AMP, and richer task spans in tracing.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-29-01</id>
+    <title>Mastra — release</title>
+    <updated>2026-09-29T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-29-01" />
+    <summary>Mastra core 1.72.0 added live channel resolvers for connecting channels without redeploying, persisted ownership leases for multi-worker background tasks, and a Microsoft Teams channel.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.23</id>
-      <title>Release 1.15.23 · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.23" />
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.72.0</id>
+      <title>Release @mastra/core@1.72.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.72.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-28-03</id>
+    <title>Manus — feature</title>
+    <updated>2026-09-28T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-28-03" />
+    <summary>Manus 2.0 added the Cascade harness, Cloud Computer for always-on projects, event-triggered Automations, Manus Studio, Computer Use and the Cue personal-agent app in early access.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="always-on-agents, feature, high" />
+    <source>
+      <id>https://manus.im/blog/introducing-manus-2-0</id>
+      <title>Introducing Manus 2.0</title>
+      <link href="https://manus.im/blog/introducing-manus-2-0" />
     </source>
   </entry>
   <entry>
@@ -4319,17 +4277,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-28-03</id>
-    <title>Manus — feature</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-28-01</id>
+    <title>CrewAI — release</title>
     <updated>2026-09-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-28-03" />
-    <summary>Manus 2.0 added the Cascade harness, Cloud Computer for always-on projects, event-triggered Automations, Manus Studio, Computer Use and the Cue personal-agent app in early access.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-28-01" />
+    <summary>CrewAI 1.15.23 added native Gemini 3.8 Flash support, evaluation of the last traced run through AMP, and richer task spans in tracing.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="always-on-agents, feature, high" />
+    <category term="agents, release, medium" />
     <source>
-      <id>https://manus.im/blog/introducing-manus-2-0</id>
-      <title>Introducing Manus 2.0</title>
-      <link href="https://manus.im/blog/introducing-manus-2-0" />
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.23</id>
+      <title>Release 1.15.23 · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.23" />
     </source>
   </entry>
   <entry>
@@ -4389,20 +4347,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-18-01</id>
-    <title>Microsoft Agent Framework — release</title>
-    <updated>2026-09-18T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-18-01" />
-    <summary>Microsoft Agent Framework Python 1.19.0 added generic vector-store provider protocols with MongoDB and Azure DocumentDB connectors, with breaking changes to cookie persistence and MCP skill archives.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
-    <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.19.0</id>
-      <title>Release python-1.19.0 · microsoft/agent-framework</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.19.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-09-18-02</id>
     <title>Amazon Bedrock AgentCore — feature</title>
     <updated>2026-09-18T00:00:00.000Z</updated>
@@ -4414,6 +4358,20 @@
       <id>https://aws.amazon.com/about-aws/whats-new/2026/09/new-agentcore-runtime-generally-available/</id>
       <title>The new AgentCore Runtime is now available in Amazon Bedrock AgentCore · AWS What’s New</title>
       <link href="https://aws.amazon.com/about-aws/whats-new/2026/09/new-agentcore-runtime-generally-available/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-18-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-09-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-18-01" />
+    <summary>Microsoft Agent Framework Python 1.19.0 added generic vector-store provider protocols with MongoDB and Azure DocumentDB connectors, with breaking changes to cookie persistence and MCP skill archives.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.19.0</id>
+      <title>Release python-1.19.0 · microsoft/agent-framework</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.19.0" />
     </source>
   </entry>
   <entry>
@@ -4445,20 +4403,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-11-01</id>
-    <title>Mastra — release</title>
-    <updated>2026-09-11T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-11-01" />
-    <summary>Mastra core 1.66.0 added deploy-scoped worker manifests, richer trace and feedback queries, observability-signal deletion, observational-memory transform hooks, and a first-chunk streaming timeout.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
-    <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.66.0</id>
-      <title>Release @mastra/core@1.66.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.66.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-09-11-02</id>
     <title>Temporal — release</title>
     <updated>2026-09-11T00:00:00.000Z</updated>
@@ -4473,31 +4417,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-01</id>
-    <title>Microsoft Agent Framework — release</title>
-    <updated>2026-09-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-01" />
-    <summary>Microsoft Agent Framework Python 1.18.0 added shared vector-store abstractions and Azure AI Search, Redis, Qdrant, and pgvector connectors, plus bounded tool-loop duration and several credential, file, and checkpoint hardening changes.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-11-01</id>
+    <title>Mastra — release</title>
+    <updated>2026-09-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-11-01" />
+    <summary>Mastra core 1.66.0 added deploy-scoped worker manifests, richer trace and feedback queries, observability-signal deletion, observational-memory transform hooks, and a first-chunk streaming timeout.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, high" />
     <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.18.0</id>
-      <title>Release python-1.18.0 · microsoft/agent-framework</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.18.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-02</id>
-    <title>Cursor — feature</title>
-    <updated>2026-09-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-02" />
-    <summary>Cursor launched Projects in beta for long-lived bodies of work, with a coordinator that delegates to parallel cloud and local agents, shared project context, and scheduled or event-driven subscriptions.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, high" />
-    <source>
-      <id>https://cursor.com/changelog/projects</id>
-      <title>Cursor Projects · Cursor changelog</title>
-      <link href="https://cursor.com/changelog/projects" />
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.66.0</id>
+      <title>Release @mastra/core@1.66.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.66.0" />
     </source>
   </entry>
   <entry>
@@ -4515,31 +4445,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-09-01</id>
-    <title>OpenAI Agents SDK — release</title>
-    <updated>2026-09-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-09-01" />
-    <summary>OpenAI Agents SDK 0.22.2 added current image-generation tool options and hardened UnixLocal sandbox file handling against symlink races, following the broader MCP guardrail and isolation work in 0.22.1.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-02</id>
+    <title>Cursor — feature</title>
+    <updated>2026-09-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-02" />
+    <summary>Cursor launched Projects in beta for long-lived bodies of work, with a coordinator that delegates to parallel cloud and local agents, shared project context, and scheduled or event-driven subscriptions.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="assistants, feature, high" />
     <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.22.2</id>
-      <title>Release v0.22.2 · openai/openai-agents-python</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.22.2" />
+      <id>https://cursor.com/changelog/projects</id>
+      <title>Cursor Projects · Cursor changelog</title>
+      <link href="https://cursor.com/changelog/projects" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-09-02</id>
-    <title>CrewAI — release</title>
-    <updated>2026-09-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-09-02" />
-    <summary>CrewAI 1.15.21 added telemetry for checkpoint runtime and CLI usage and fixed gateway-error reporting, UTF-8 JSON checkpoints, streaming tool-call arguments, and JSON Schema type-array handling.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-09-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-01" />
+    <summary>Microsoft Agent Framework Python 1.18.0 added shared vector-store abstractions and Azure AI Search, Redis, Qdrant, and pgvector connectors, plus bounded tool-loop duration and several credential, file, and checkpoint hardening changes.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
+    <category term="agents, release, high" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.21</id>
-      <title>Release 1.15.21 · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.21" />
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.18.0</id>
+      <title>Release python-1.18.0 · microsoft/agent-framework</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.18.0" />
     </source>
   </entry>
   <entry>
@@ -4557,17 +4487,45 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-08-01</id>
-    <title>Muse — release</title>
-    <updated>2026-09-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-08-01" />
-    <summary>Meta launched Muse in the US, a personal AI agent that runs tasks in its own secure VM and is reachable in the Muse app and WhatsApp.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-09-02</id>
+    <title>CrewAI — release</title>
+    <updated>2026-09-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-09-02" />
+    <summary>CrewAI 1.15.21 added telemetry for checkpoint runtime and CLI usage and fixed gateway-error reporting, UTF-8 JSON checkpoints, streaming tool-call arguments, and JSON Schema type-array handling.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="always-on-agents, release, medium" />
+    <category term="agents, release, medium" />
     <source>
-      <id>https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</id>
-      <title>Introducing Muse · Meta Newsroom</title>
-      <link href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" />
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.21</id>
+      <title>Release 1.15.21 · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.21" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-09-01</id>
+    <title>OpenAI Agents SDK — release</title>
+    <updated>2026-09-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-09-01" />
+    <summary>OpenAI Agents SDK 0.22.2 added current image-generation tool options and hardened UnixLocal sandbox file handling against symlink races, following the broader MCP guardrail and isolation work in 0.22.1.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.22.2</id>
+      <title>Release v0.22.2 · openai/openai-agents-python</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.22.2" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-08-03</id>
+    <title>Amazon Bedrock Agents — feature</title>
+    <updated>2026-09-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-08-03" />
+    <summary>Amazon Bedrock AgentCore Memory added direct long-term-memory ingestion for conversational or JSON payloads without first persisting a short-term memory event.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, feature, medium" />
+    <source>
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/09/agentcore-memory-direct-ingest/</id>
+      <title>Amazon Bedrock AgentCore Memory now supports direct ingestion to long-term memory</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/09/agentcore-memory-direct-ingest/" />
     </source>
   </entry>
   <entry>
@@ -4585,17 +4543,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-08-03</id>
-    <title>Amazon Bedrock Agents — feature</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-08-01</id>
+    <title>Muse — release</title>
     <updated>2026-09-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-08-03" />
-    <summary>Amazon Bedrock AgentCore Memory added direct long-term-memory ingestion for conversational or JSON payloads without first persisting a short-term memory event.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-08-01" />
+    <summary>Meta launched Muse in the US, a personal AI agent that runs tasks in its own secure VM and is reachable in the Muse app and WhatsApp.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
+    <category term="always-on-agents, release, medium" />
     <source>
-      <id>https://aws.amazon.com/about-aws/whats-new/2026/09/agentcore-memory-direct-ingest/</id>
-      <title>Amazon Bedrock AgentCore Memory now supports direct ingestion to long-term memory</title>
-      <link href="https://aws.amazon.com/about-aws/whats-new/2026/09/agentcore-memory-direct-ingest/" />
+      <id>https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</id>
+      <title>Introducing Muse · Meta Newsroom</title>
+      <link href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" />
     </source>
   </entry>
   <entry>
@@ -4669,20 +4627,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-08-19-01</id>
-    <title>Mastra — release</title>
-    <updated>2026-08-19T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-19-01" />
-    <summary>Mastra core 1.60.0 added durable execution for Agents API-created agents without redeployment and introduced a Cloudflare Sandbox provider for remote workspaces.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
-    <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.60.0</id>
-      <title>Release @mastra/core@1.60.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.60.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-08-19-02</id>
     <title>OpenAI Agents SDK — release</title>
     <updated>2026-08-19T00:00:00.000Z</updated>
@@ -4694,6 +4638,20 @@
       <id>https://github.com/openai/openai-agents-python/releases/tag/v0.22.0</id>
       <title>Release v0.22.0 · openai/openai-agents-python</title>
       <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.22.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-08-19-01</id>
+    <title>Mastra — release</title>
+    <updated>2026-08-19T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-19-01" />
+    <summary>Mastra core 1.60.0 added durable execution for Agents API-created agents without redeployment and introduced a Cloudflare Sandbox provider for remote workspaces.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.60.0</id>
+      <title>Release @mastra/core@1.60.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.60.0" />
     </source>
   </entry>
   <entry>
@@ -4725,20 +4683,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-08-14-01</id>
-    <title>Guardrails AI — deprecation</title>
-    <updated>2026-08-14T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-14-01" />
-    <summary>Guardrails AI 0.11.0 deprecated its Hub CLI and private validator registry as the project moved validator distribution to public PyPI.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="governance, deprecation, high" />
-    <source>
-      <id>https://github.com/guardrails-ai/guardrails/releases/tag/v0.11.0</id>
-      <title>Release v0.11.0 · guardrails-ai/guardrails</title>
-      <link href="https://github.com/guardrails-ai/guardrails/releases/tag/v0.11.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-08-14-02</id>
     <title>SpaceX completes its acquisition of Cursor</title>
     <updated>2026-08-14T00:00:00.000Z</updated>
@@ -4753,17 +4697,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-08-13-01</id>
-    <title>Microsoft Agent Framework — release</title>
-    <updated>2026-08-13T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-13-01" />
-    <summary>Microsoft Agent Framework Python 1.14.0 added Mistral support, opt-in AGENT-HOOKS enforcement middleware, AG-UI checkpoint resume, and Foundry state stores, alongside experimental and beta breaking changes.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-08-14-01</id>
+    <title>Guardrails AI — deprecation</title>
+    <updated>2026-08-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-14-01" />
+    <summary>Guardrails AI 0.11.0 deprecated its Hub CLI and private validator registry as the project moved validator distribution to public PyPI.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="governance, deprecation, high" />
     <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.14.0</id>
-      <title>Release python-1.14.0 · microsoft/agent-framework</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.14.0" />
+      <id>https://github.com/guardrails-ai/guardrails/releases/tag/v0.11.0</id>
+      <title>Release v0.11.0 · guardrails-ai/guardrails</title>
+      <link href="https://github.com/guardrails-ai/guardrails/releases/tag/v0.11.0" />
     </source>
   </entry>
   <entry>
@@ -4781,6 +4725,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-08-13-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-08-13T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-13-01" />
+    <summary>Microsoft Agent Framework Python 1.14.0 added Mistral support, opt-in AGENT-HOOKS enforcement middleware, AG-UI checkpoint resume, and Foundry state stores, alongside experimental and beta breaking changes.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.14.0</id>
+      <title>Release python-1.14.0 · microsoft/agent-framework</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.14.0" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-08-12-01</id>
     <title>Mastra — release</title>
     <updated>2026-08-12T00:00:00.000Z</updated>
@@ -4795,20 +4753,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-08-11-01</id>
-    <title>Langflow — release</title>
-    <updated>2026-08-11T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-11-01" />
-    <summary>Langflow 1.11.3 shipped a security-focused patch set covering SQL target overrides, path containment, symlink handling, ambiguous URL authorities, admin-only component builds, and MCP redirect-based SSRF exposure.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.11.3</id>
-      <title>Release 1.11.3 · langflow-ai/langflow</title>
-      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.11.3" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-08-11-02</id>
     <title>Atomic Agents — release</title>
     <updated>2026-08-11T00:00:00.000Z</updated>
@@ -4820,6 +4764,20 @@
       <id>https://github.com/Eigenwise/atomic-agents/releases/tag/v2.10.0</id>
       <title>Release v2.10.0 · Eigenwise/atomic-agents</title>
       <link href="https://github.com/Eigenwise/atomic-agents/releases/tag/v2.10.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-08-11-01</id>
+    <title>Langflow — release</title>
+    <updated>2026-08-11T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-08-11-01" />
+    <summary>Langflow 1.11.3 shipped a security-focused patch set covering SQL target overrides, path containment, symlink handling, ambiguous URL authorities, admin-only component builds, and MCP redirect-based SSRF exposure.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.11.3</id>
+      <title>Release 1.11.3 · langflow-ai/langflow</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.11.3" />
     </source>
   </entry>
   <entry>
@@ -4879,20 +4837,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-28-01</id>
-    <title>Amazon Bedrock Agents — feature</title>
-    <updated>2026-07-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-28-01" />
-    <summary>Amazon Bedrock AgentCore Gateway added support for the MCP 2026-07-28 specification, including its stateless core, governed extensions, and hardened authorization.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
-    <source>
-      <id>https://aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/</id>
-      <title>How AgentCore Gateway supports the MCP 2026-07-28 spec</title>
-      <link href="https://aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-07-28-02</id>
     <title>Saviynt Zuma — release</title>
     <updated>2026-07-28T00:00:00.000Z</updated>
@@ -4904,6 +4848,20 @@
       <id>https://saviynt.com/press-release/saviynt-launches-zuma-ai-security-platform</id>
       <title>Saviynt launches Zuma · Saviynt</title>
       <link href="https://saviynt.com/press-release/saviynt-launches-zuma-ai-security-platform" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-28-01</id>
+    <title>Amazon Bedrock Agents — feature</title>
+    <updated>2026-07-28T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-28-01" />
+    <summary>Amazon Bedrock AgentCore Gateway added support for the MCP 2026-07-28 specification, including its stateless core, governed extensions, and hardened authorization.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, feature, medium" />
+    <source>
+      <id>https://aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/</id>
+      <title>How AgentCore Gateway supports the MCP 2026-07-28 spec</title>
+      <link href="https://aws.amazon.com/blogs/machine-learning/how-agentcore-gateway-supports-the-mcp-2026-07-28-spec/" />
     </source>
   </entry>
   <entry>
@@ -4921,31 +4879,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-01</id>
-    <title>CrewAI — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-04</id>
+    <title>Dify — release</title>
     <updated>2026-07-17T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-01" />
-    <summary>CrewAI 1.15.4 promoted the Skills Repository out of experimental status and added Flows in Studio documentation.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-04" />
+    <summary>Dify 1.16.0 introduced the beta Dify Agent experience with shell-style agent capabilities and Skills packaging.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, low" />
+    <category term="orchestration, release, medium" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.4</id>
-      <title>Release 1.15.4 · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.4" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-02</id>
-    <title>OpenAI Agents SDK — release</title>
-    <updated>2026-07-17T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-02" />
-    <summary>OpenAI Agents SDK 0.18.3 added configurable task/turn tracing spans and realtime response usage tracking in session context.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, low" />
-    <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.18.3</id>
-      <title>Release v0.18.3 · openai/openai-agents-python</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.18.3" />
+      <id>https://github.com/langgenius/dify/releases/tag/1.16.0</id>
+      <title>Release 1.16.0 · langgenius/dify</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.16.0" />
     </source>
   </entry>
   <entry>
@@ -4963,31 +4907,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-04</id>
-    <title>Dify — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-02</id>
+    <title>OpenAI Agents SDK — release</title>
     <updated>2026-07-17T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-04" />
-    <summary>Dify 1.16.0 introduced the beta Dify Agent experience with shell-style agent capabilities and Skills packaging.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, medium" />
-    <source>
-      <id>https://github.com/langgenius/dify/releases/tag/1.16.0</id>
-      <title>Release 1.16.0 · langgenius/dify</title>
-      <link href="https://github.com/langgenius/dify/releases/tag/1.16.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-16-01</id>
-    <title>CrewAI — release</title>
-    <updated>2026-07-16T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-16-01" />
-    <summary>CrewAI 1.15.3 added execution-boundary interception hooks, an organization ID parameter, and declarative flows on the TUI.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-02" />
+    <summary>OpenAI Agents SDK 0.18.3 added configurable task/turn tracing spans and realtime response usage tracking in session context.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, low" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.3</id>
-      <title>Release 1.15.3 · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.3" />
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.18.3</id>
+      <title>Release v0.18.3 · openai/openai-agents-python</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.18.3" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-01</id>
+    <title>CrewAI — release</title>
+    <updated>2026-07-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-01" />
+    <summary>CrewAI 1.15.4 promoted the Skills Repository out of experimental status and added Flows in Studio documentation.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.4</id>
+      <title>Release 1.15.4 · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.4" />
     </source>
   </entry>
   <entry>
@@ -5002,6 +4946,20 @@
       <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.6</id>
       <title>Release n8n@2.30.6 · n8n-io/n8n</title>
       <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.6" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-16-01</id>
+    <title>CrewAI — release</title>
+    <updated>2026-07-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-16-01" />
+    <summary>CrewAI 1.15.3 added execution-boundary interception hooks, an organization ID parameter, and declarative flows on the TUI.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.3</id>
+      <title>Release 1.15.3 · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.3" />
     </source>
   </entry>
   <entry>
@@ -5033,31 +4991,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-10-01</id>
-    <title>Microsoft Agent Framework — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-10-04</id>
+    <title>n8n — release</title>
     <updated>2026-07-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-10-01" />
-    <summary>Microsoft Agent Framework Python 1.11.0 added message injection middleware for enqueuing messages into active runs.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-10-04" />
+    <summary>n8n released 2.29.10 with an editor bug fix to keep AI Assistant thread state intact during editor hand-off.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
+    <category term="orchestration, release, low" />
     <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.11.0</id>
-      <title>Release python-1.11.0 · microsoft/agent-framework</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.11.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-10-02</id>
-    <title>LangGraph — release</title>
-    <updated>2026-07-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-10-02" />
-    <summary>LangGraph 1.2.9 fixed updateState metadata and counters for delta channels.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, low" />
-    <source>
-      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.2.9</id>
-      <title>Release 1.2.9 · langchain-ai/langgraph</title>
-      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.9" />
+      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.10</id>
+      <title>Release n8n@2.29.10 · n8n-io/n8n</title>
+      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.10" />
     </source>
   </entry>
   <entry>
@@ -5075,59 +5019,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-10-04</id>
-    <title>n8n — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-10-02</id>
+    <title>LangGraph — release</title>
     <updated>2026-07-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-10-04" />
-    <summary>n8n released 2.29.10 with an editor bug fix to keep AI Assistant thread state intact during editor hand-off.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
-    <source>
-      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.10</id>
-      <title>Release n8n@2.29.10 · n8n-io/n8n</title>
-      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.10" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-09-01</id>
-    <title>OpenAI Agents SDK — release</title>
-    <updated>2026-07-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-09-01" />
-    <summary>OpenAI Agents SDK 0.18.1 added GPT-5.6 model defaults and migrated examples, with cache-write usage fixes.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
-    <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.18.1</id>
-      <title>Release v0.18.1 · openai/openai-agents-python</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.18.1" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-09-02</id>
-    <title>Atomic Agents — release</title>
-    <updated>2026-07-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-09-02" />
-    <summary>Atomic Agents 2.9.0 added pluggable chat history via BaseChatHistory for custom or persistent memory backends.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-10-02" />
+    <summary>LangGraph 1.2.9 fixed updateState metadata and counters for delta channels.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, low" />
     <source>
-      <id>https://github.com/Eigenwise/atomic-agents/releases/tag/v2.9.0</id>
-      <title>Release v2.9.0 · Eigenwise/atomic-agents</title>
-      <link href="https://github.com/Eigenwise/atomic-agents/releases/tag/v2.9.0" />
+      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.2.9</id>
+      <title>Release 1.2.9 · langchain-ai/langgraph</title>
+      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.9" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-09-03</id>
-    <title>n8n — release</title>
-    <updated>2026-07-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-09-03" />
-    <summary>n8n 2.29.9 shipped as a maintenance release following the 2.29 line, with release metadata published on GitHub.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-10-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-07-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-10-01" />
+    <summary>Microsoft Agent Framework Python 1.11.0 added message injection middleware for enqueuing messages into active runs.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
+    <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.9</id>
-      <title>Release n8n@2.29.9 · n8n-io/n8n</title>
-      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.9" />
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.11.0</id>
+      <title>Release python-1.11.0 · microsoft/agent-framework</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.11.0" />
     </source>
   </entry>
   <entry>
@@ -5145,45 +5061,45 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-08-01</id>
-    <title>CrewAI — release</title>
-    <updated>2026-07-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-08-01" />
-    <summary>CrewAI 1.15.2 added dynamic LLM model loading in the crew wizard, inline skill definitions, and generated Flow Definition auth updates.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-09-03</id>
+    <title>n8n — release</title>
+    <updated>2026-07-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-09-03" />
+    <summary>n8n 2.29.9 shipped as a maintenance release following the 2.29 line, with release metadata published on GitHub.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, low" />
+    <category term="orchestration, release, low" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.2</id>
-      <title>Release 1.15.2 · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.2" />
+      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.9</id>
+      <title>Release n8n@2.29.9 · n8n-io/n8n</title>
+      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.29.9" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-08-02</id>
-    <title>Mastra — release</title>
-    <updated>2026-07-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-08-02" />
-    <summary>Mastra 1.50.0 added a LiveKit package for realtime voice agents and workflow-backed voice turns.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-09-02</id>
+    <title>Atomic Agents — release</title>
+    <updated>2026-07-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-09-02" />
+    <summary>Atomic Agents 2.9.0 added pluggable chat history via BaseChatHistory for custom or persistent memory backends.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, low" />
     <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.50.0</id>
-      <title>Release @mastra/core@1.50.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.50.0" />
+      <id>https://github.com/Eigenwise/atomic-agents/releases/tag/v2.9.0</id>
+      <title>Release v2.9.0 · Eigenwise/atomic-agents</title>
+      <link href="https://github.com/Eigenwise/atomic-agents/releases/tag/v2.9.0" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-08-03</id>
-    <title>Haystack — release</title>
-    <updated>2026-07-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-08-03" />
-    <summary>Haystack 2.31.0 began moving components out of core into dedicated packages ahead of 3.0.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-09-01</id>
+    <title>OpenAI Agents SDK — release</title>
+    <updated>2026-07-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-09-01" />
+    <summary>OpenAI Agents SDK 0.18.1 added GPT-5.6 model defaults and migrated examples, with cache-write usage fixes.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
+    <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/deepset-ai/haystack/releases/tag/v2.31.0</id>
-      <title>Release v2.31.0 · deepset-ai/haystack</title>
-      <link href="https://github.com/deepset-ai/haystack/releases/tag/v2.31.0" />
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.18.1</id>
+      <title>Release v0.18.1 · openai/openai-agents-python</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.18.1" />
     </source>
   </entry>
   <entry>
@@ -5201,73 +5117,45 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-01</id>
-    <title>Semantic Kernel — release</title>
-    <updated>2026-07-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-01" />
-    <summary>Semantic Kernel Python 1.44.0 updated dependency versions, including tornado and pyjwt bumps.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-08-03</id>
+    <title>Haystack — release</title>
+    <updated>2026-07-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-08-03" />
+    <summary>Haystack 2.31.0 began moving components out of core into dedicated packages ahead of 3.0.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, low" />
+    <category term="orchestration, release, high" />
     <source>
-      <id>https://github.com/microsoft/semantic-kernel/releases/tag/python-1.44.0</id>
-      <title>Release python-1.44.0 · microsoft/semantic-kernel</title>
-      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/python-1.44.0" />
+      <id>https://github.com/deepset-ai/haystack/releases/tag/v2.31.0</id>
+      <title>Release v2.31.0 · deepset-ai/haystack</title>
+      <link href="https://github.com/deepset-ai/haystack/releases/tag/v2.31.0" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-02</id>
-    <title>Semantic Kernel — release</title>
-    <updated>2026-07-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-02" />
-    <summary>Semantic Kernel .NET 1.78.0 updated package versions and included runtime and connector fixes.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, low" />
-    <source>
-      <id>https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.78.0</id>
-      <title>Release dotnet-1.78.0 · microsoft/semantic-kernel</title>
-      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.78.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-03</id>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-08-02</id>
     <title>Mastra — release</title>
-    <updated>2026-07-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-03" />
-    <summary>Mastra 1.49.0 added opt-in storage retention policies and storage.prune() across core and supported storage backends.</summary>
+    <updated>2026-07-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-08-02" />
+    <summary>Mastra 1.50.0 added a LiveKit package for realtime voice agents and workflow-backed voice turns.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="agents, release, low" />
     <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.49.0</id>
-      <title>Release @mastra/core@1.49.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.49.0" />
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.50.0</id>
+      <title>Release @mastra/core@1.50.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.50.0" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-04</id>
-    <title>OpenAI Agents SDK — release</title>
-    <updated>2026-07-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-04" />
-    <summary>OpenAI Agents SDK 0.18.0 changed the default RealtimeAgent model to gpt-realtime-2.1.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-08-01</id>
+    <title>CrewAI — release</title>
+    <updated>2026-07-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-08-01" />
+    <summary>CrewAI 1.15.2 added dynamic LLM model loading in the crew wizard, inline skill definitions, and generated Flow Definition auth updates.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
+    <category term="agents, release, low" />
     <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.18.0</id>
-      <title>Release v0.18.0 · openai/openai-agents-python</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.18.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-05</id>
-    <title>Paperclip — release</title>
-    <updated>2026-07-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-05" />
-    <summary>Paperclip v2026.707.0 added user-specific runtime secrets and other workflow/runtime updates across 89 commits.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="control-planes, release, low" />
-    <source>
-      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.707.0</id>
-      <title>Release v2026.707.0 · paperclipai/paperclip</title>
-      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.707.0" />
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.2</id>
+      <title>Release 1.15.2 · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.2" />
     </source>
   </entry>
   <entry>
@@ -5285,17 +5173,73 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-06-01</id>
-    <title>LangGraph — release</title>
-    <updated>2026-07-06T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-06-01" />
-    <summary>LangGraph 1.2.8 fixed updateState behavior for delta channels on fresh threads.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-05</id>
+    <title>Paperclip — release</title>
+    <updated>2026-07-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-05" />
+    <summary>Paperclip v2026.707.0 added user-specific runtime secrets and other workflow/runtime updates across 89 commits.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, low" />
+    <source>
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.707.0</id>
+      <title>Release v2026.707.0 · paperclipai/paperclip</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.707.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-04</id>
+    <title>OpenAI Agents SDK — release</title>
+    <updated>2026-07-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-04" />
+    <summary>OpenAI Agents SDK 0.18.0 changed the default RealtimeAgent model to gpt-realtime-2.1.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.18.0</id>
+      <title>Release v0.18.0 · openai/openai-agents-python</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.18.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-03</id>
+    <title>Mastra — release</title>
+    <updated>2026-07-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-03" />
+    <summary>Mastra 1.49.0 added opt-in storage retention policies and storage.prune() across core and supported storage backends.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.49.0</id>
+      <title>Release @mastra/core@1.49.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.49.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-02</id>
+    <title>Semantic Kernel — release</title>
+    <updated>2026-07-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-02" />
+    <summary>Semantic Kernel .NET 1.78.0 updated package versions and included runtime and connector fixes.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, low" />
     <source>
-      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.2.8</id>
-      <title>Release 1.2.8 · langchain-ai/langgraph</title>
-      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.8" />
+      <id>https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.78.0</id>
+      <title>Release dotnet-1.78.0 · microsoft/semantic-kernel</title>
+      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.78.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-07-01</id>
+    <title>Semantic Kernel — release</title>
+    <updated>2026-07-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-07-01" />
+    <summary>Semantic Kernel Python 1.44.0 updated dependency versions, including tornado and pyjwt bumps.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/microsoft/semantic-kernel/releases/tag/python-1.44.0</id>
+      <title>Release python-1.44.0 · microsoft/semantic-kernel</title>
+      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/python-1.44.0" />
     </source>
   </entry>
   <entry>
@@ -5310,6 +5254,20 @@
       <id>https://github.com/openai/openai-agents-python/releases/tag/v0.17.8</id>
       <title>Release v0.17.8 · openai/openai-agents-python</title>
       <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.17.8" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-06-01</id>
+    <title>LangGraph — release</title>
+    <updated>2026-07-06T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-06-01" />
+    <summary>LangGraph 1.2.8 fixed updateState behavior for delta channels on fresh threads.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, low" />
+    <source>
+      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.2.8</id>
+      <title>Release 1.2.8 · langchain-ai/langgraph</title>
+      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.8" />
     </source>
   </entry>
   <entry>
@@ -5341,17 +5299,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-01-01</id>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-01-03</id>
     <title>Mastra — release</title>
     <updated>2026-07-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-01-01" />
-    <summary>Mastra 1.48.0 added cron-scheduled agent heartbeats, file-based agent and subagent auto-registration, durable suspended-run recovery, and stronger auth-context propagation across durable and Inngest execution paths.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-01-03" />
+    <summary>Mastra 1.47.0 added AI SDK v7 model support, DurableAgent API parity for stream/resume/generate, gateway-first model discovery, AgentController routing, and eval quality gates.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, high" />
     <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.48.0</id>
-      <title>Release @mastra/core@1.48.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.48.0" />
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.47.0</id>
+      <title>Release @mastra/core@1.47.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.47.0" />
     </source>
   </entry>
   <entry>
@@ -5369,31 +5327,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-01-03</id>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-01-01</id>
     <title>Mastra — release</title>
     <updated>2026-07-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-01-03" />
-    <summary>Mastra 1.47.0 added AI SDK v7 model support, DurableAgent API parity for stream/resume/generate, gateway-first model discovery, AgentController routing, and eval quality gates.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-01-01" />
+    <summary>Mastra 1.48.0 added cron-scheduled agent heartbeats, file-based agent and subagent auto-registration, durable suspended-run recovery, and stronger auth-context propagation across durable and Inngest execution paths.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, high" />
     <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.47.0</id>
-      <title>Release @mastra/core@1.47.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.47.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-30-01</id>
-    <title>Microsoft Agent Framework — release</title>
-    <updated>2026-06-30T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-30-01" />
-    <summary>Microsoft Agent Framework Python 1.10.0 added Foundry conversation-session helpers and adaptive eval support, standalone Durable Task worker hosting, and stricter approval defaults for experimental file-access tools.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
-    <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.10.0</id>
-      <title>Release python-1.10.0 · microsoft/agent-framework</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.10.0" />
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.48.0</id>
+      <title>Release @mastra/core@1.48.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.48.0" />
     </source>
   </entry>
   <entry>
@@ -5411,17 +5355,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-27-01</id>
-    <title>Paperclip — release</title>
-    <updated>2026-06-27T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-27-01" />
-    <summary>Paperclip v2026.626.0 made Hermes a built-in local and remote gateway adapter, added task watchdogs for long-running agent work, and surfaced sandbox runtime status directly in issue threads.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-30-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-06-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-30-01" />
+    <summary>Microsoft Agent Framework Python 1.10.0 added Foundry conversation-session helpers and adaptive eval support, standalone Durable Task worker hosting, and stricter approval defaults for experimental file-access tools.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="control-planes, release, high" />
+    <category term="agents, release, high" />
     <source>
-      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.626.0</id>
-      <title>Release v2026.626.0 · paperclipai/paperclip</title>
-      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.626.0" />
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.10.0</id>
+      <title>Release python-1.10.0 · microsoft/agent-framework</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.10.0" />
     </source>
   </entry>
   <entry>
@@ -5439,31 +5383,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-01</id>
-    <title>CrewAI — release</title>
-    <updated>2026-06-25T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-01" />
-    <summary>CrewAI 1.15.0 added declarative flow loading and CLI support for conversational flows, while also fixing credential-file permission enforcement and a skill-archive path-traversal issue.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-27-01</id>
+    <title>Paperclip — release</title>
+    <updated>2026-06-27T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-27-01" />
+    <summary>Paperclip v2026.626.0 made Hermes a built-in local and remote gateway adapter, added task watchdogs for long-running agent work, and surfaced sandbox runtime status directly in issue threads.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="control-planes, release, high" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.0</id>
-      <title>Release 1.15.0 · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-02</id>
-    <title>Dify — release</title>
-    <updated>2026-06-25T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-02" />
-    <summary>Dify 1.15.0 introduced difyctl for terminal, script, and CI workflow runs, added richer human-in-the-loop workflow forms, and fixed CVE-2026-41948 in plugin-daemon forwarding.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/langgenius/dify/releases/tag/1.15.0</id>
-      <title>Release 1.15.0 · langgenius/dify</title>
-      <link href="https://github.com/langgenius/dify/releases/tag/1.15.0" />
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.626.0</id>
+      <title>Release v2026.626.0 · paperclipai/paperclip</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.626.0" />
     </source>
   </entry>
   <entry>
@@ -5481,17 +5411,45 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-24-01</id>
-    <title>Mastra — release</title>
-    <updated>2026-06-24T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-24-01" />
-    <summary>Mastra 1.46.0 reworked Harness around isolated sessions with remote HTTP and JS-client control, enabling safer concurrent multi-user agent hosting and deterministic tool-mocked experiments.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-02</id>
+    <title>Dify — release</title>
+    <updated>2026-06-25T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-02" />
+    <summary>Dify 1.15.0 introduced difyctl for terminal, script, and CI workflow runs, added richer human-in-the-loop workflow forms, and fixed CVE-2026-41948 in plugin-daemon forwarding.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.15.0</id>
+      <title>Release 1.15.0 · langgenius/dify</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.15.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-01</id>
+    <title>CrewAI — release</title>
+    <updated>2026-06-25T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-01" />
+    <summary>CrewAI 1.15.0 added declarative flow loading and CLI support for conversational flows, while also fixing credential-file permission enforcement and a skill-archive path-traversal issue.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, high" />
     <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.46.0</id>
-      <title>Release @mastra/core@1.46.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.46.0" />
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.15.0</id>
+      <title>Release 1.15.0 · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-24-03</id>
+    <title>OpenAI Agents SDK — release</title>
+    <updated>2026-06-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-24-03" />
+    <summary>OpenAI Agents SDK 0.17.7 exposed configurable WebSocket size limits, added buffered Chat Completions tool-call streaming, made AdvancedSQLiteSession add_items atomic, and tightened sandbox, guardrail, and Realtime multi-agent edge cases.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.17.7</id>
+      <title>Release v0.17.7 · openai/openai-agents-python</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.17.7" />
     </source>
   </entry>
   <entry>
@@ -5509,17 +5467,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-24-03</id>
-    <title>OpenAI Agents SDK — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-24-01</id>
+    <title>Mastra — release</title>
     <updated>2026-06-24T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-24-03" />
-    <summary>OpenAI Agents SDK 0.17.7 exposed configurable WebSocket size limits, added buffered Chat Completions tool-call streaming, made AdvancedSQLiteSession add_items atomic, and tightened sandbox, guardrail, and Realtime multi-agent edge cases.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-24-01" />
+    <summary>Mastra 1.46.0 reworked Harness around isolated sessions with remote HTTP and JS-client control, enabling safer concurrent multi-user agent hosting and deterministic tool-mocked experiments.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, high" />
     <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.17.7</id>
-      <title>Release v0.17.7 · openai/openai-agents-python</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.17.7" />
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.46.0</id>
+      <title>Release @mastra/core@1.46.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.46.0" />
     </source>
   </entry>
   <entry>
@@ -5551,31 +5509,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-18-01</id>
-    <title>Microsoft Agent Framework — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-18-04</id>
+    <title>Gemini Code Assist — deprecation</title>
     <updated>2026-06-18T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-18-01" />
-    <summary>Microsoft Agent Framework Python 1.9.0 added tool-approval middleware, integrated approvals into Harness agents, denied MCP server-initiated sampling by default, and promoted orchestrations to stable.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-18-04" />
+    <summary>Gemini Code Assist stopped serving the individuals, Google AI Pro, and Google AI Ultra tiers; those users are directed to Antigravity, leaving Standard and Enterprise editions.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="assistants, deprecation, medium" />
     <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.9.0</id>
-      <title>Release python-1.9.0 · microsoft/agent-framework</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.9.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-18-02</id>
-    <title>Paperclip — release</title>
-    <updated>2026-06-18T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-18-02" />
-    <summary>Paperclip v2026.618.0 added a Skills Store, self-hostable Kubernetes sandbox execution, per-company tenant isolation, workspace artifact viewing, and opt-in OpenTelemetry instrumentation.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="control-planes, release, high" />
-    <source>
-      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.618.0</id>
-      <title>Release v2026.618.0 · paperclipai/paperclip</title>
-      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.618.0" />
+      <id>https://docs.cloud.google.com/gemini/docs/codeassist/overview</id>
+      <title>Gemini Code Assist overview · Google Cloud</title>
+      <link href="https://docs.cloud.google.com/gemini/docs/codeassist/overview" />
     </source>
   </entry>
   <entry>
@@ -5593,17 +5537,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-18-04</id>
-    <title>Gemini Code Assist — deprecation</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-18-02</id>
+    <title>Paperclip — release</title>
     <updated>2026-06-18T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-18-04" />
-    <summary>Gemini Code Assist stopped serving the individuals, Google AI Pro, and Google AI Ultra tiers; those users are directed to Antigravity, leaving Standard and Enterprise editions.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-18-02" />
+    <summary>Paperclip v2026.618.0 added a Skills Store, self-hostable Kubernetes sandbox execution, per-company tenant isolation, workspace artifact viewing, and opt-in OpenTelemetry instrumentation.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, deprecation, medium" />
+    <category term="control-planes, release, high" />
     <source>
-      <id>https://docs.cloud.google.com/gemini/docs/codeassist/overview</id>
-      <title>Gemini Code Assist overview · Google Cloud</title>
-      <link href="https://docs.cloud.google.com/gemini/docs/codeassist/overview" />
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.618.0</id>
+      <title>Release v2026.618.0 · paperclipai/paperclip</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.618.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-18-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-06-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-18-01" />
+    <summary>Microsoft Agent Framework Python 1.9.0 added tool-approval middleware, integrated approvals into Harness agents, denied MCP server-initiated sampling by default, and promoted orchestrations to stable.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.9.0</id>
+      <title>Release python-1.9.0 · microsoft/agent-framework</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.9.0" />
     </source>
   </entry>
   <entry>
@@ -5621,20 +5579,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-13-04</id>
-    <title>Mastra — release</title>
-    <updated>2026-06-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-13-04" />
-    <summary>Mastra 1.42.0 added trusted system-actor execution for background workflows, tool suspension primitives across agents, thread-state durability, and new observability/storage options for production agent operations.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
-    <source>
-      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.42.0</id>
-      <title>June 12, 2026 · @mastra/core@1.42.0 · mastra-ai/mastra</title>
-      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.42.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-06-13-05</id>
     <title>Amazon Bedrock — deprecation</title>
     <updated>2026-06-12T00:00:00.000Z</updated>
@@ -5646,6 +5590,20 @@
       <id>https://aws.amazon.com/about-aws/whats-new/2026/06/claude-fable-5-aws/</id>
       <title>AWS announces Claude Fable 5, the first generally available Mythos-class model</title>
       <link href="https://aws.amazon.com/about-aws/whats-new/2026/06/claude-fable-5-aws/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-13-04</id>
+    <title>Mastra — release</title>
+    <updated>2026-06-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-13-04" />
+    <summary>Mastra 1.42.0 added trusted system-actor execution for background workflows, tool suspension primitives across agents, thread-state durability, and new observability/storage options for production agent operations.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.42.0</id>
+      <title>June 12, 2026 · @mastra/core@1.42.0 · mastra-ai/mastra</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.42.0" />
     </source>
   </entry>
   <entry>
@@ -5663,20 +5621,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-13-01</id>
-    <title>LangFlow — release</title>
-    <updated>2026-06-09T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-13-01" />
-    <summary>LangFlow 1.10.0 added memory base APIs and UI components, sandboxed file-system support for agents, and native structured output on its Agent component.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, medium" />
-    <source>
-      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.10.0</id>
-      <title>Release 1.10.0 · langflow-ai/langflow</title>
-      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.10.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-06-13-02</id>
     <title>Microsoft Agent Framework — release</title>
     <updated>2026-06-09T00:00:00.000Z</updated>
@@ -5691,17 +5635,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-07-01</id>
-    <title>Microsoft Foundry — feature</title>
-    <updated>2026-06-07T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-07-01" />
-    <summary>Microsoft announced Foundry Managed Compute, adding a managed GPU platform for hosting open-source and custom models through the same Foundry endpoint, SDKs, and billing surface used for frontier-model deployments.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-13-01</id>
+    <title>LangFlow — release</title>
+    <updated>2026-06-09T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-13-01" />
+    <summary>LangFlow 1.10.0 added memory base APIs and UI components, sandboxed file-system support for agents, and native structured output on its Agent component.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="platforms, feature, high" />
+    <category term="orchestration, release, medium" />
     <source>
-      <id>https://devblogs.microsoft.com/foundry/announcing-foundry-managed-compute/</id>
-      <title>Announcing Foundry Managed Compute: Run open models in Microsoft Foundry</title>
-      <link href="https://devblogs.microsoft.com/foundry/announcing-foundry-managed-compute/" />
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.10.0</id>
+      <title>Release 1.10.0 · langflow-ai/langflow</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.10.0" />
     </source>
   </entry>
   <entry>
@@ -5719,6 +5663,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-07-01</id>
+    <title>Microsoft Foundry — feature</title>
+    <updated>2026-06-07T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-07-01" />
+    <summary>Microsoft announced Foundry Managed Compute, adding a managed GPU platform for hosting open-source and custom models through the same Foundry endpoint, SDKs, and billing surface used for frontier-model deployments.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, high" />
+    <source>
+      <id>https://devblogs.microsoft.com/foundry/announcing-foundry-managed-compute/</id>
+      <title>Announcing Foundry Managed Compute: Run open models in Microsoft Foundry</title>
+      <link href="https://devblogs.microsoft.com/foundry/announcing-foundry-managed-compute/" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-06-02-01</id>
     <title>Devin Desktop — rename</title>
     <updated>2026-06-02T00:00:00.000Z</updated>
@@ -5730,34 +5688,6 @@
       <id>https://devin.ai/blog/windsurf-is-now-devin-desktop</id>
       <title>Windsurf is now Devin Desktop · Devin</title>
       <link href="https://devin.ai/blog/windsurf-is-now-devin-desktop" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-01</id>
-    <title>Gemini Enterprise Agent Platform — deprecation</title>
-    <updated>2026-05-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-28-01" />
-    <summary>Google deprecated Vertex AI Extensions and said the service will shut down after 2026-11-26, directing teams to migrate agent integrations to Agent Platform to avoid disruption.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="platforms, deprecation, high" />
-    <source>
-      <id>https://cloud.google.com/vertex-ai/docs/release-notes</id>
-      <title>Vertex AI release notes</title>
-      <link href="https://cloud.google.com/vertex-ai/docs/release-notes" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-02</id>
-    <title>Amazon Bedrock — model-addition</title>
-    <updated>2026-05-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-28-02" />
-    <summary>AWS added Anthropic Claude Opus 4.8 to Amazon Bedrock, giving Bedrock customers access to Anthropic&apos;s latest high-end model inside AWS-managed security and regional controls.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="platforms, model-addition, medium" />
-    <source>
-      <id>https://aws.amazon.com/blogs/machine-learning/claude-opus-4-8-is-now-available-on-aws/</id>
-      <title>Claude Opus 4.8 is now available on AWS</title>
-      <link href="https://aws.amazon.com/blogs/machine-learning/claude-opus-4-8-is-now-available-on-aws/" />
     </source>
   </entry>
   <entry>
@@ -5775,6 +5705,34 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-02</id>
+    <title>Amazon Bedrock — model-addition</title>
+    <updated>2026-05-28T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-28-02" />
+    <summary>AWS added Anthropic Claude Opus 4.8 to Amazon Bedrock, giving Bedrock customers access to Anthropic&apos;s latest high-end model inside AWS-managed security and regional controls.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://aws.amazon.com/blogs/machine-learning/claude-opus-4-8-is-now-available-on-aws/</id>
+      <title>Claude Opus 4.8 is now available on AWS</title>
+      <link href="https://aws.amazon.com/blogs/machine-learning/claude-opus-4-8-is-now-available-on-aws/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-28-01</id>
+    <title>Gemini Enterprise Agent Platform — deprecation</title>
+    <updated>2026-05-28T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-28-01" />
+    <summary>Google deprecated Vertex AI Extensions and said the service will shut down after 2026-11-26, directing teams to migrate agent integrations to Agent Platform to avoid disruption.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, deprecation, high" />
+    <source>
+      <id>https://cloud.google.com/vertex-ai/docs/release-notes</id>
+      <title>Vertex AI release notes</title>
+      <link href="https://cloud.google.com/vertex-ai/docs/release-notes" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-05-27-01</id>
     <title>Amazon Bedrock Agents — feature</title>
     <updated>2026-05-27T00:00:00.000Z</updated>
@@ -5786,34 +5744,6 @@
       <id>https://aws.amazon.com/blogs/machine-learning/agents-that-transact-introducing-amazon-bedrock-agentcore-payments-built-with-coinbase-and-stripe/</id>
       <title>Agents that transact: Introducing Amazon Bedrock AgentCore payments, built with Coinbase and Stripe</title>
       <link href="https://aws.amazon.com/blogs/machine-learning/agents-that-transact-introducing-amazon-bedrock-agentcore-payments-built-with-coinbase-and-stripe/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-15-01</id>
-    <title>Google Vertex AI — model-addition</title>
-    <updated>2026-05-15T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-15-01" />
-    <summary>Google announced Gemini 3.1 Flash-Lite general availability on Gemini Enterprise Agent Platform, adding a lower-latency, lower-cost production model option for agent and orchestration workloads.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="platforms, model-addition, medium" />
-    <source>
-      <id>https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-lite-is-now-generally-available</id>
-      <title>Gemini 3.1 Flash-Lite is now generally available</title>
-      <link href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-lite-is-now-generally-available" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-15-02</id>
-    <title>LangFlow — release</title>
-    <updated>2026-05-15T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-15-02" />
-    <summary>LangFlow 1.9.3 shipped as a critical security release with SSRF protection, DNS rebinding prevention, dependency CVE fixes, and an explicit immediate-upgrade recommendation.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.9.3</id>
-      <title>Release 1.9.3 · langflow-ai/langflow · GitHub</title>
-      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.9.3" />
     </source>
   </entry>
   <entry>
@@ -5831,31 +5761,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-12-01</id>
-    <title>Microsoft Foundry — feature</title>
-    <updated>2026-05-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-12-01" />
-    <summary>Foundry Local 1.1 added live transcription, embeddings, and Responses API support, expanding Microsoft’s local/no-cloud deployment path for speech, RAG, and tool-calling workloads.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-15-02</id>
+    <title>LangFlow — release</title>
+    <updated>2026-05-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-15-02" />
+    <summary>LangFlow 1.9.3 shipped as a critical security release with SSRF protection, DNS rebinding prevention, dependency CVE fixes, and an explicit immediate-upgrade recommendation.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="platforms, feature, medium" />
+    <category term="orchestration, release, high" />
     <source>
-      <id>https://devblogs.microsoft.com/foundry/foundry-local-v1-1/</id>
-      <title>Foundry Local 1.1: Live Transcription, Embeddings, and Responses API</title>
-      <link href="https://devblogs.microsoft.com/foundry/foundry-local-v1-1/" />
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.9.3</id>
+      <title>Release 1.9.3 · langflow-ai/langflow · GitHub</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.9.3" />
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-12-02</id>
-    <title>LangGraph — release</title>
-    <updated>2026-05-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-12-02" />
-    <summary>LangGraph 1.2.0 promoted its alpha packages to official releases and added durable error-handler resume across host crashes, improving reliability for stateful production agent workflows.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-15-01</id>
+    <title>Google Vertex AI — model-addition</title>
+    <updated>2026-05-15T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-15-01" />
+    <summary>Google announced Gemini 3.1 Flash-Lite general availability on Gemini Enterprise Agent Platform, adding a lower-latency, lower-cost production model option for agent and orchestration workloads.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
+    <category term="platforms, model-addition, medium" />
     <source>
-      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.2.0</id>
-      <title>Release langgraph==1.2.0 · langchain-ai/langgraph · GitHub</title>
-      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.0" />
+      <id>https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-lite-is-now-generally-available</id>
+      <title>Gemini 3.1 Flash-Lite is now generally available</title>
+      <link href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-lite-is-now-generally-available" />
     </source>
   </entry>
   <entry>
@@ -5873,17 +5803,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-08-01</id>
-    <title>OpenAI Agents SDK — release</title>
-    <updated>2026-05-08T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-08-01" />
-    <summary>OpenAI Agents SDK 0.16.0 changed the default model to gpt-5.4-mini for runs without an explicit model, altering baseline behavior, reasoning defaults, and potential cost/perf expectations.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-12-02</id>
+    <title>LangGraph — release</title>
+    <updated>2026-05-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-12-02" />
+    <summary>LangGraph 1.2.0 promoted its alpha packages to official releases and added durable error-handler resume across host crashes, improving reliability for stateful production agent workflows.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.16.0</id>
-      <title>Release v0.16.0 · openai/openai-agents-python · GitHub</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.16.0" />
+      <id>https://github.com/langchain-ai/langgraph/releases/tag/1.2.0</id>
+      <title>Release langgraph==1.2.0 · langchain-ai/langgraph · GitHub</title>
+      <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-12-01</id>
+    <title>Microsoft Foundry — feature</title>
+    <updated>2026-05-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-12-01" />
+    <summary>Foundry Local 1.1 added live transcription, embeddings, and Responses API support, expanding Microsoft’s local/no-cloud deployment path for speech, RAG, and tool-calling workloads.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, medium" />
+    <source>
+      <id>https://devblogs.microsoft.com/foundry/foundry-local-v1-1/</id>
+      <title>Foundry Local 1.1: Live Transcription, Embeddings, and Responses API</title>
+      <link href="https://devblogs.microsoft.com/foundry/foundry-local-v1-1/" />
     </source>
   </entry>
   <entry>
@@ -5898,6 +5842,20 @@
       <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.3.0</id>
       <title>Release python-1.3.0 · microsoft/agent-framework · GitHub</title>
       <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.3.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-08-01</id>
+    <title>OpenAI Agents SDK — release</title>
+    <updated>2026-05-08T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-08-01" />
+    <summary>OpenAI Agents SDK 0.16.0 changed the default model to gpt-5.4-mini for runs without an explicit model, altering baseline behavior, reasoning defaults, and potential cost/perf expectations.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.16.0</id>
+      <title>Release v0.16.0 · openai/openai-agents-python · GitHub</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.16.0" />
     </source>
   </entry>
   <entry>
@@ -5929,17 +5887,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-01-01</id>
-    <title>OpenAI Agents SDK — release</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-01-03</id>
+    <title>AWS Bedrock Agents — feature</title>
     <updated>2026-05-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-01-01" />
-    <summary>OpenAI Agents SDK 0.15.0 changed refusal handling to raise ModelRefusalError explicitly instead of surfacing empty outputs, a behavior change that can affect run-loop integrations.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-01-03" />
+    <summary>AWS announced Amazon Bedrock AgentCore availability in the South America (São Paulo) Region, extending managed agent runtime coverage into an additional geography.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
+    <category term="agents, feature, medium" />
     <source>
-      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.15.0</id>
-      <title>Release v0.15.0 · openai/openai-agents-python · GitHub</title>
-      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.15.0" />
+      <id>https://aws.amazon.com/about-aws/whats-new/2026/05/agentcore-sao-paulo-region/</id>
+      <title>Amazon Bedrock AgentCore is now available in the South America (São Paulo) Region</title>
+      <link href="https://aws.amazon.com/about-aws/whats-new/2026/05/agentcore-sao-paulo-region/" />
     </source>
   </entry>
   <entry>
@@ -5957,31 +5915,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-05-01-03</id>
-    <title>AWS Bedrock Agents — feature</title>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-05-01-01</id>
+    <title>OpenAI Agents SDK — release</title>
     <updated>2026-05-01T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-01-03" />
-    <summary>AWS announced Amazon Bedrock AgentCore availability in the South America (São Paulo) Region, extending managed agent runtime coverage into an additional geography.</summary>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-05-01-01" />
+    <summary>OpenAI Agents SDK 0.15.0 changed refusal handling to raise ModelRefusalError explicitly instead of surfacing empty outputs, a behavior change that can affect run-loop integrations.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, feature, medium" />
+    <category term="agents, release, high" />
     <source>
-      <id>https://aws.amazon.com/about-aws/whats-new/2026/05/agentcore-sao-paulo-region/</id>
-      <title>Amazon Bedrock AgentCore is now available in the South America (São Paulo) Region</title>
-      <link href="https://aws.amazon.com/about-aws/whats-new/2026/05/agentcore-sao-paulo-region/" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-30-01</id>
-    <title>CrewAI — release</title>
-    <updated>2026-04-30T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-30-01" />
-    <summary>CrewAI 1.14.4 added Azure OpenAI Responses API support, Azure AI Inference credential-scope forwarding, Vertex AI workload identity guidance, and new research/search tools integrations.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
-    <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.14.4</id>
-      <title>Release 1.14.4 · crewAIInc/crewAI · GitHub</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.14.4" />
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.15.0</id>
+      <title>Release v0.15.0 · openai/openai-agents-python · GitHub</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.15.0" />
     </source>
   </entry>
   <entry>
@@ -5999,17 +5943,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-29-01</id>
-    <title>Microsoft Agent Framework — release</title>
-    <updated>2026-04-29T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-29-01" />
-    <summary>Microsoft Agent Framework Python 1.2.2 added an Azure AI Content Understanding context provider for documents, images, audio, and video, expanding enterprise attachment analysis paths.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-30-01</id>
+    <title>CrewAI — release</title>
+    <updated>2026-04-30T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-30-01" />
+    <summary>CrewAI 1.14.4 added Azure OpenAI Responses API support, Azure AI Inference credential-scope forwarding, Vertex AI workload identity guidance, and new research/search tools integrations.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.2.2</id>
-      <title>Release python-1.2.2 · microsoft/agent-framework · GitHub</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.2.2" />
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.14.4</id>
+      <title>Release 1.14.4 · crewAIInc/crewAI · GitHub</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.14.4" />
     </source>
   </entry>
   <entry>
@@ -6027,17 +5971,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-28-01</id>
-    <title>Semantic Kernel — release</title>
-    <updated>2026-04-28T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-28-01" />
-    <summary>Semantic Kernel Python 1.41.3 added SQL Server field and table name escaping and extended in-memory collection filter blocklists, tightening connector safety for production use.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-29-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-04-29T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-29-01" />
+    <summary>Microsoft Agent Framework Python 1.2.2 added an Azure AI Content Understanding context provider for documents, images, audio, and video, expanding enterprise attachment analysis paths.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/microsoft/semantic-kernel/releases/tag/python-1.41.3</id>
-      <title>Release python-1.41.3 · microsoft/semantic-kernel · GitHub</title>
-      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/python-1.41.3" />
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.2.2</id>
+      <title>Release python-1.2.2 · microsoft/agent-framework · GitHub</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.2.2" />
     </source>
   </entry>
   <entry>
@@ -6055,31 +5999,17 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-24-01</id>
-    <title>Microsoft Agent Framework — release</title>
-    <updated>2026-04-24T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-24-01" />
-    <summary>Microsoft Agent Framework Python 1.2.0 added a functional workflow API, OpenTelemetry support for GitHubCopilotAgent, and an A2A bridge, extending interoperability and observability for production agent deployments.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, high" />
-    <source>
-      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.2.0</id>
-      <title>Release python-1.2.0 · microsoft/agent-framework · GitHub</title>
-      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.2.0" />
-    </source>
-  </entry>
-  <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-24-02</id>
-    <title>CrewAI — release</title>
-    <updated>2026-04-24T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-24-02" />
-    <summary>CrewAI 1.14.3 added Bedrock V4 support, checkpoint and fork support for standalone agents, Azure DefaultAzureCredential fallback, and security dependency patches.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-28-01</id>
+    <title>Semantic Kernel — release</title>
+    <updated>2026-04-28T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-28-01" />
+    <summary>Semantic Kernel Python 1.41.3 added SQL Server field and table name escaping and extended in-memory collection filter blocklists, tightening connector safety for production use.</summary>
     <author><name>enterpriseai.tools</name></author>
     <category term="agents, release, medium" />
     <source>
-      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.14.3</id>
-      <title>Release 1.14.3 · crewAIInc/crewAI · GitHub</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.14.3" />
+      <id>https://github.com/microsoft/semantic-kernel/releases/tag/python-1.41.3</id>
+      <title>Release python-1.41.3 · microsoft/semantic-kernel · GitHub</title>
+      <link href="https://github.com/microsoft/semantic-kernel/releases/tag/python-1.41.3" />
     </source>
   </entry>
   <entry>
@@ -6097,17 +6027,31 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-22-01</id>
-    <title>Google Agent Builder + ADK — rename</title>
-    <updated>2026-04-22T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-22-01" />
-    <summary>Google launched Gemini Enterprise Agent Platform, folding Vertex AI and Agent Builder capabilities under a renamed platform with Agent Runtime, Agent Registry, Agent Identity, and related governance surfaces.</summary>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-24-02</id>
+    <title>CrewAI — release</title>
+    <updated>2026-04-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-24-02" />
+    <summary>CrewAI 1.14.3 added Bedrock V4 support, checkpoint and fork support for standalone agents, Azure DefaultAzureCredential fallback, and security dependency patches.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="agents, rename, high" />
+    <category term="agents, release, medium" />
     <source>
-      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
-      <title>Gemini Enterprise Agent Platform release notes</title>
-      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+      <id>https://github.com/crewAIInc/crewAI/releases/tag/1.14.3</id>
+      <title>Release 1.14.3 · crewAIInc/crewAI · GitHub</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases/tag/1.14.3" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-24-01</id>
+    <title>Microsoft Agent Framework — release</title>
+    <updated>2026-04-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-24-01" />
+    <summary>Microsoft Agent Framework Python 1.2.0 added a functional workflow API, OpenTelemetry support for GitHubCopilotAgent, and an A2A bridge, extending interoperability and observability for production agent deployments.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.2.0</id>
+      <title>Release python-1.2.0 · microsoft/agent-framework · GitHub</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.2.0" />
     </source>
   </entry>
   <entry>
@@ -6125,6 +6069,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-22-01</id>
+    <title>Google Agent Builder + ADK — rename</title>
+    <updated>2026-04-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-22-01" />
+    <summary>Google launched Gemini Enterprise Agent Platform, folding Vertex AI and Agent Builder capabilities under a renamed platform with Agent Runtime, Agent Registry, Agent Identity, and related governance surfaces.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, rename, high" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-04-20-01</id>
     <title>Haystack — release</title>
     <updated>2026-04-20T00:00:00.000Z</updated>
@@ -6139,20 +6097,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-04-14-01</id>
-    <title>CrewAI pre-release adds Bedrock strict-mode fixes</title>
-    <updated>2026-04-14T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-14-01" />
-    <summary>CrewAI posted a new pre-release on April 14 with resume hints for devtools failure handling and a Bedrock Converse API strict-mode fix, extending its agent runtime integrations.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="agents, release, medium" />
-    <source>
-      <id>https://github.com/crewAIInc/crewAI/releases</id>
-      <title>Releases · crewAIInc/crewAI</title>
-      <link href="https://github.com/crewAIInc/crewAI/releases" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-04-14-02</id>
     <title>Flowise release tightens security around CORS and MCP config</title>
     <updated>2026-04-14T00:00:00.000Z</updated>
@@ -6164,6 +6108,20 @@
       <id>https://github.com/FlowiseAI/Flowise/releases</id>
       <title>Releases · FlowiseAI/Flowise</title>
       <link href="https://github.com/FlowiseAI/Flowise/releases" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-04-14-01</id>
+    <title>CrewAI pre-release adds Bedrock strict-mode fixes</title>
+    <updated>2026-04-14T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-04-14-01" />
+    <summary>CrewAI posted a new pre-release on April 14 with resume hints for devtools failure handling and a Bedrock Converse API strict-mode fix, extending its agent runtime integrations.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/crewAIInc/crewAI/releases</id>
+      <title>Releases · crewAIInc/crewAI</title>
+      <link href="https://github.com/crewAIInc/crewAI/releases" />
     </source>
   </entry>
   <entry>

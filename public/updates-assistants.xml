@@ -134,12 +134,12 @@
   </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-07</id>
-    <title>OpenAI Skydive brings 10x-faster computer use to macOS</title>
+    <title>OpenAI Skydive brings faster computer use to ChatGPT on macOS</title>
     <updated>2026-12-14T00:00:00.000Z</updated>
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-07" />
-    <summary>OpenAI launched Skydive December 14, 2026, a ChatGPT macOS desktop interface that sees the screen, clicks, types, and navigates apps at over 10x the speed of previous computer use. Rolling out to Pro users outside the EEA, UK, and Switzerland, and Business Premium globally.</summary>
+    <summary>OpenAI launched Skydive in the ChatGPT macOS app on December 14, 2026, claiming computer use over 10x faster than before. It is rolling out to Business Premium users globally and to Pro users outside the EEA, UK and Switzerland.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, high" />
+    <category term="assistants, feature, medium" />
     <source>
       <id>https://openai.com/index/meet-skydive/</id>
       <title>Meet Skydive | OpenAI</title>
@@ -637,20 +637,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-01</id>
-    <title>Genie ZeroOps is available in beta</title>
-    <updated>2026-11-12T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-12-01" />
-    <summary>Databricks Genie ZeroOps, in beta, runs in the background to watch jobs, pipelines and tables, detects failures and data quality issues, finds root causes and proposes fixes.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, medium" />
-    <source>
-      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
-      <title>Databricks release notes, November 2026</title>
-      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-03</id>
     <title>Claude Meetings rolls out in beta for Team and Enterprise</title>
     <updated>2026-11-12T00:00:00.000Z</updated>
@@ -662,6 +648,20 @@
       <id>https://support.claude.com/en/articles/18325154-use-claude-meetings</id>
       <title>Use Claude Meetings</title>
       <link href="https://support.claude.com/en/articles/18325154-use-claude-meetings" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-12-01</id>
+    <title>Genie ZeroOps is available in beta</title>
+    <updated>2026-11-12T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-12-01" />
+    <summary>Databricks Genie ZeroOps, in beta, runs in the background to watch jobs, pipelines and tables, detects failures and data quality issues, finds root causes and proposes fixes.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
+      <title>Databricks release notes, November 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
     </source>
   </entry>
   <entry>
@@ -1729,20 +1729,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-02</id>
-    <title>Cursor — feature</title>
-    <updated>2026-09-10T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-02" />
-    <summary>Cursor launched Projects in beta for long-lived bodies of work, with a coordinator that delegates to parallel cloud and local agents, shared project context, and scheduled or event-driven subscriptions.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="assistants, feature, high" />
-    <source>
-      <id>https://cursor.com/changelog/projects</id>
-      <title>Cursor Projects · Cursor changelog</title>
-      <link href="https://cursor.com/changelog/projects" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-03</id>
     <title>GitHub Copilot — feature</title>
     <updated>2026-09-10T00:00:00.000Z</updated>
@@ -1754,6 +1740,20 @@
       <id>https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/</id>
       <title>GitHub Copilot weekly releases — September 7</title>
       <link href="https://github.blog/changelog/2026-09-10-github-copilot-weekly-releases-september-7/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-09-10-02</id>
+    <title>Cursor — feature</title>
+    <updated>2026-09-10T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-09-10-02" />
+    <summary>Cursor launched Projects in beta for long-lived bodies of work, with a coordinator that delegates to parallel cloud and local agents, shared project context, and scheduled or event-driven subscriptions.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://cursor.com/changelog/projects</id>
+      <title>Cursor Projects · Cursor changelog</title>
+      <link href="https://cursor.com/changelog/projects" />
     </source>
   </entry>
   <entry>

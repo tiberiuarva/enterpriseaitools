@@ -13,7 +13,7 @@
     <link href="https://www.enterpriseai.tools/updates/#update-2026-12-15-05" />
     <summary>Langfuse v4.99.0, released December 15, 2026, adds a stateless MCP 2026-07-28 gateway foundation for public servers and an MCP Gateway UI, lets Halo dock to the right with an auto approval mode, and offers post-quantum TLS key exchange in web and worker images.</summary>
     <author><name>enterpriseai.tools</name></author>
-    <category term="observability, feature, medium" />
+    <category term="observability, release, medium" />
     <source>
       <id>https://github.com/langfuse/langfuse/releases/tag/v4.99.0</id>
       <title>Langfuse v4.99.0 release notes</title>

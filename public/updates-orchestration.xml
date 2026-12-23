@@ -7,20 +7,6 @@
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-11</id>
-    <title>n8n 3.6.4 fixes AI Assistant, OAuth2 and credential execution-data bugs</title>
-    <updated>2026-12-14T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-14-11" />
-    <summary>n8n 3.6.4, released December 14, 2026, is a bug-fix release. It lets the Assistant continue after a user connects an MCP server, rejects HTTP 200 OAuth2 token responses that contain an error, and lets project viewers see execution data for project credentials.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
-    <source>
-      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4</id>
-      <title>Release n8n@3.6.4 · n8n-io/n8n</title>
-      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-05</id>
     <title>Dify 1.21.0 adds MCP access for personal agents and A2A agents</title>
     <updated>2026-12-11T00:00:00.000Z</updated>
@@ -147,20 +133,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-01</id>
-    <title>Langflow 1.13.1 ships about 20 security fixes</title>
-    <updated>2026-11-04T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-04-01" />
-    <summary>Langflow 1.13.1 lists about 20 security fixes, including MCP reserved-field protection and destination policy, confining Git and Oracle loader file access, and credential redaction in logs. 1.13.0 (October 22, 2026) added admin team and user APIs.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.13.1</id>
-      <title>Release 1.13.1 · langflow-ai/langflow</title>
-      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.13.1" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-05</id>
     <title>Lakeflow Jobs adds AI Function tasks in beta</title>
     <updated>2026-11-04T00:00:00.000Z</updated>
@@ -172,6 +144,20 @@
       <id>https://docs.databricks.com/aws/en/release-notes/product/2026/november</id>
       <title>Databricks release notes, November 2026</title>
       <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-04-01</id>
+    <title>Langflow 1.13.1 ships about 20 security fixes</title>
+    <updated>2026-11-04T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-04-01" />
+    <summary>Langflow 1.13.1 lists about 20 security fixes, including MCP reserved-field protection and destination policy, confining Git and Oracle loader file access, and credential redaction in logs. 1.13.0 (October 22, 2026) added admin team and user APIs.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langflow-ai/langflow/releases/tag/v1.13.1</id>
+      <title>Release 1.13.1 · langflow-ai/langflow</title>
+      <link href="https://github.com/langflow-ai/langflow/releases/tag/v1.13.1" />
     </source>
   </entry>
   <entry>
@@ -441,20 +427,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-03</id>
-    <title>n8n — release</title>
-    <updated>2026-07-17T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-03" />
-    <summary>n8n 2.30.7 added provenance-attested source linting for community packages and fixed SES request signing.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, low" />
-    <source>
-      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7</id>
-      <title>Release n8n@2.30.7 · n8n-io/n8n</title>
-      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-04</id>
     <title>Dify — release</title>
     <updated>2026-07-17T00:00:00.000Z</updated>
@@ -466,6 +438,20 @@
       <id>https://github.com/langgenius/dify/releases/tag/1.16.0</id>
       <title>Release 1.16.0 · langgenius/dify</title>
       <link href="https://github.com/langgenius/dify/releases/tag/1.16.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-07-17-03</id>
+    <title>n8n — release</title>
+    <updated>2026-07-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-07-17-03" />
+    <summary>n8n 2.30.7 added provenance-attested source linting for community packages and fixed SES request signing.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, low" />
+    <source>
+      <id>https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7</id>
+      <title>Release n8n@2.30.7 · n8n-io/n8n</title>
+      <link href="https://github.com/n8n-io/n8n/releases/tag/n8n%402.30.7" />
     </source>
   </entry>
   <entry>
@@ -539,20 +525,6 @@
     </source>
   </entry>
   <entry>
-    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-02</id>
-    <title>Dify — release</title>
-    <updated>2026-06-25T00:00:00.000Z</updated>
-    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-02" />
-    <summary>Dify 1.15.0 introduced difyctl for terminal, script, and CI workflow runs, added richer human-in-the-loop workflow forms, and fixed CVE-2026-41948 in plugin-daemon forwarding.</summary>
-    <author><name>enterpriseai.tools</name></author>
-    <category term="orchestration, release, high" />
-    <source>
-      <id>https://github.com/langgenius/dify/releases/tag/1.15.0</id>
-      <title>Release 1.15.0 · langgenius/dify</title>
-      <link href="https://github.com/langgenius/dify/releases/tag/1.15.0" />
-    </source>
-  </entry>
-  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-03</id>
     <title>Flowise — release</title>
     <updated>2026-06-25T00:00:00.000Z</updated>
@@ -564,6 +536,20 @@
       <id>https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3</id>
       <title>Release flowise@3.1.3 · FlowiseAI/Flowise</title>
       <link href="https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.3" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-06-25-02</id>
+    <title>Dify — release</title>
+    <updated>2026-06-25T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-06-25-02" />
+    <summary>Dify 1.15.0 introduced difyctl for terminal, script, and CI workflow runs, added richer human-in-the-loop workflow forms, and fixed CVE-2026-41948 in plugin-daemon forwarding.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.15.0</id>
+      <title>Release 1.15.0 · langgenius/dify</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.15.0" />
     </source>
   </entry>
   <entry>
