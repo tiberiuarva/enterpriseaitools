@@ -77,6 +77,20 @@
     </source>
   </entry>
   <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-11-26-01</id>
+    <title>n8n 3.0 becomes the stable line and requires Docker to self-host</title>
+    <updated>2026-11-26T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-11-26-01" />
+    <summary>n8n 3.0 became stable with n8n 3.4.1 on November 26, 2026. Breaking: self-hosting now requires a Docker-based deployment, npm installs are no longer supported, workflows using removed nodes fail, and a Content Security Policy is enforced by default.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://docs.n8n.io/changelog/v30-breaking-changes.md</id>
+      <title>n8n v3.0 breaking changes</title>
+      <link href="https://docs.n8n.io/changelog/v30-breaking-changes.md" />
+    </source>
+  </entry>
+  <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-11-17-02</id>
     <title>Langflow 1.13.3 patches dependencies and session handling</title>
     <updated>2026-11-17T00:00:00.000Z</updated>

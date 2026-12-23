@@ -481,7 +481,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 ### n8n
 - Page: https://www.enterpriseai.tools/tools/n8n/
 - Vendor: n8n | Type: opensource | License: Sustainable Use License (caution: n8n uses a Sustainable Use License, not MIT or Apache 2.0. It is more accurately described as source-available.)
-- Status: active | Version: 2.48.7 | Last release: 2026-11-20
+- Status: active | Version: 3.6.4 | Last release: 2026-12-14
 - Workflow automation platform with strong self-hosting support and broad integration coverage.
 - Strengths: Large integration catalog; Strong workflow automation ecosystem; Low-code orchestration builder
 - Governance posture:
@@ -660,7 +660,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
 - Governance reviewed: 2026-05-26
 - Links: docs: https://paperclip.ing/docs | site: https://paperclip.ing/ | repo: https://github.com/paperclipai/paperclip
 
-### ServiceNow AI Control Tower
+### ServiceNow Super Intelligence Control Tower (formerly ServiceNow AI Control Tower, AI Control Tower)
 - Page: https://www.enterpriseai.tools/tools/servicenow-ai-control-tower/
 - Vendor: ServiceNow | Type: vendor | License: Proprietary
 - Status: active
@@ -676,7 +676,7 @@ Edited through a regulated-enterprise delivery lens. Every asserted governance c
   - EU AI Act: not-applicable (role: not-applicable) — Governance tooling that helps assess AI systems against EU AI Act frameworks; not itself a high-risk AI system.
   - License risk: yes (risk: medium) — Proprietary ServiceNow application; governance data lives on the ServiceNow platform. [source: https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-expands-AI-Control-Tower-to-discover-observe-govern-secure-and-measure-AI-deployed-across-any-system-in-the-enterprise/default.aspx]
 - Governance reviewed: 2026-09-30
-- Links: docs: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-control-tower-home-page.html | site: https://www.servicenow.com/products/ai-control-tower.html
+- Links: docs: https://www.servicenow.com/docs/r/intelligent-experiences/ai-control-tower/ai-control-tower-home-page.html | site: https://www.servicenow.com/products/super-intelligence-control-tower.html
 
 ### Workday Agent System of Record
 - Page: https://www.enterpriseai.tools/tools/workday-agent-system-of-record/
@@ -2287,6 +2287,7 @@ Anthropic is a public benefit corporation with a Long-Term Benefit Trust, listed
 - 2026-12-01 — Amazon Bedrock (feature, high impact): AWS launched Claude Managed Agents for Amazon Bedrock in preview on December 1, 2026, a managed service for long-running Claude agents in the customer's AWS environment, available in 14 Regions. There is no added service fee beyond model usage and AWS resources. [source: https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/]
 - 2026-12-01 — agentgateway (release, high impact): agentgateway 1.8.0, released December 1, 2026, fixes an advisory where backend policies allowed cross-namespace backends without ReferenceGrant. Breaking: Bedrock uses native endpoints by default; set AGENTGATEWAY_BEDROCK_RUNTIME_CONVERSE=true to revert. [source: https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0]
 - 2026-11-30 — Datadog Agent Observability (feature, high impact): Datadog announced an AI Control Plane on November 30, 2026. Insights for Agent Observability, AI Guard and AI Costs for Cloud Cost Management are generally available, and AI Gateway is in limited availability. [source: https://www.datadoghq.com/newsroom/press-releases/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/]
+- 2026-11-26 — n8n (release, high impact): n8n 3.0 became stable with n8n 3.4.1 on November 26, 2026. Breaking: self-hosting now requires a Docker-based deployment, npm installs are no longer supported, workflows using removed nodes fail, and a Content Security Policy is enforced by default. [source: https://docs.n8n.io/changelog/v30-breaking-changes.md]
 - 2026-11-17 — Pydantic AI (release, high impact): Pydantic AI 2.70.0, released November 17, 2026, fixes GHSA-m4cr-m4qc-9hh3 (quadratic-time ANSI stripping in ToolOutputLimits) and GHSA-5m5q-5qj4-gx9h (backtracking in the JWT redaction pattern), both rated high, in pydantic-ai-harness 0.70.0. [source: https://github.com/pydantic/pydantic-ai/releases/tag/v2.70.0]
 - 2026-11-17 — Microsoft Entra Agent ID (feature, high impact): Microsoft said on November 17, 2026 that Entra Agent ID for discovered local agents is in preview and automated lifecycle management of agent identities is generally available. An out-of-the-box policy disables agent identities inactive for 60 days. [source: https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-entra-helps-you-stay-ahead-/4556456]
 - 2026-11-17 — Microsoft 365 Copilot (feature, high impact): Microsoft said on November 17, 2026 that Home and Office in Copilot are generally available, while Home's Today feature is in private preview. Copilot Code is due to be generally available in the coming weeks. [source: https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/]
