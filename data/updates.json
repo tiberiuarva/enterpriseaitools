@@ -863,7 +863,7 @@
       "id": "update-2026-12-01-09",
       "date": "2026-12-01",
       "toolId": "servicenow-ai-control-tower",
-      "toolName": "ServiceNow AI Control Tower",
+      "toolName": "ServiceNow Super Intelligence Control Tower",
       "category": "control-planes",
       "type": "feature",
       "title": "ServiceNow Control Tower to connect with Amazon Bedrock AgentCore",
@@ -949,6 +949,19 @@
       "sourceUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "sourceTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
       "impact": "low"
+    },
+    {
+      "id": "update-2026-11-26-01",
+      "date": "2026-11-26",
+      "toolId": "n8n",
+      "toolName": "n8n",
+      "category": "orchestration",
+      "type": "release",
+      "title": "n8n 3.0 becomes the stable line and requires Docker to self-host",
+      "summary": "n8n 3.0 became stable with n8n 3.4.1 on November 26, 2026. Breaking: self-hosting now requires a Docker-based deployment, npm installs are no longer supported, workflows using removed nodes fail, and a Content Security Policy is enforced by default.",
+      "sourceUrl": "https://docs.n8n.io/changelog/v30-breaking-changes.md",
+      "sourceTitle": "n8n v3.0 breaking changes",
+      "impact": "high"
     },
     {
       "id": "update-2026-11-24-01",
@@ -2748,7 +2761,7 @@
       "id": "update-2026-10-21-06",
       "date": "2026-10-21",
       "toolId": "servicenow-ai-control-tower",
-      "toolName": "ServiceNow AI Control Tower",
+      "toolName": "ServiceNow Super Intelligence Control Tower",
       "category": "control-planes",
       "type": "feature",
       "title": "ServiceNow control tower now governs its Arc agent",

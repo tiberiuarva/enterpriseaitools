@@ -3227,8 +3227,8 @@
       "name": "n8n",
       "category": "orchestration",
       "license": "Sustainable Use License",
-      "version": "2.48.7",
-      "lastRelease": "2026-11-20",
+      "version": "3.6.4",
+      "lastRelease": "2026-12-14",
       "status": "active",
       "githubStars": 204144,
       "governance": {
@@ -4027,7 +4027,7 @@
     },
     {
       "id": "servicenow-ai-control-tower",
-      "name": "ServiceNow AI Control Tower",
+      "name": "ServiceNow Super Intelligence Control Tower",
       "category": "control-planes",
       "license": "Proprietary",
       "version": null,
