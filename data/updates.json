@@ -959,7 +959,7 @@
       "type": "release",
       "title": "n8n 3.0 becomes the stable line and requires Docker to self-host",
       "summary": "n8n 3.0 became stable with n8n 3.4.1 on November 26, 2026. Breaking: self-hosting now requires a Docker-based deployment, npm installs are no longer supported, workflows using removed nodes fail, and a Content Security Policy is enforced by default.",
-      "sourceUrl": "https://docs.n8n.io/changelog/v30-breaking-changes.md",
+      "sourceUrl": "https://docs.n8n.io/changelog/v30-breaking-changes",
       "sourceTitle": "n8n v3.0 breaking changes",
       "impact": "high"
     },
