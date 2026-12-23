@@ -138,8 +138,8 @@
       "toolName": "OpenClaw",
       "category": "always-on-agents",
       "type": "release",
-      "title": "OpenClaw 2026.12.12 adds Notion learning and sidebar automation management",
-      "summary": "OpenClaw v2026.12.12, released December 15, 2026, lets Knowledge learn from Notion pages, adds Gemini web search through a Google AI Ultra subscription, bulk session archiving, sidebar automation management, and selective agent participation in group chats.",
+      "title": "OpenClaw 2026.12.12 adds Notion learning and bulk session archiving",
+      "summary": "OpenClaw v2026.12.12, released December 15, 2026, lets Knowledge learn from Notion pages, archives sessions in bulk, helps agents stay quiet in group-chat side conversations, and pilots Gemini web search through a Google AI Ultra plan.",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
       "sourceTitle": "OpenClaw v2026.12.12 release",
       "impact": "low"
