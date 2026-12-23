@@ -3227,8 +3227,8 @@
       "name": "n8n",
       "category": "orchestration",
       "license": "Sustainable Use License",
-      "version": "3.6.4",
-      "lastRelease": "2026-12-14",
+      "version": "2.48.7",
+      "lastRelease": "2026-11-20",
       "status": "active",
       "githubStars": 204144,
       "governance": {

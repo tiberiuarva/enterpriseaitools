@@ -53,26 +53,6 @@
       "highImpact": false
     },
     {
-      "toolId": "n8n",
-      "toolName": "n8n",
-      "from": "2026-12-15",
-      "to": "2026-12-16",
-      "field": "lastRelease",
-      "previous": "2026-11-20",
-      "current": "2026-12-14",
-      "highImpact": false
-    },
-    {
-      "toolId": "n8n",
-      "toolName": "n8n",
-      "from": "2026-12-15",
-      "to": "2026-12-16",
-      "field": "version",
-      "previous": "2.48.7",
-      "current": "3.6.4",
-      "highImpact": false
-    },
-    {
       "toolId": "nvidia-nemoclaw",
       "toolName": "NVIDIA NemoClaw",
       "from": "2026-12-15",

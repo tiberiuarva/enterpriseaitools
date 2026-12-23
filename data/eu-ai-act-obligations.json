@@ -11,8 +11,8 @@
       "riskTiers": ["all"],
       "kind": "mandatory",
       "appliesFrom": "2025-02-02",
-      "summary": "Providers and deployers must take measures to ensure a sufficient level of AI literacy in staff and other persons operating AI systems on their behalf.",
-      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689"
+      "summary": "Providers and deployers must take measures to support the development of AI literacy in staff and other persons operating AI systems on their behalf. As amended by the Digital Omnibus, they need not guarantee any specific level of literacy for any individual.",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
     },
     {
       "id": "prohibited-practices",

@@ -3,7 +3,7 @@
   "name": "Anthropic",
   "title": "Anthropic stack overview",
   "description": "Everything Anthropic offers in one view: Claude models, apps, Claude Code and the Developer Platform, plus open standards, research, safety and programs.",
-  "reviewedAt": "2026-12-16",
+  "reviewedAt": "2026-12-23",
   "primarySourceHosts": [
     "anthropic.com",
     "claude.com",
@@ -2909,15 +2909,15 @@
       "domainId": "claude-apps",
       "groupId": "connect",
       "prominence": "detail",
-      "status": "beta",
+      "status": "ga",
       "audience": [
         "enterprise"
       ],
-      "description": "Plugin that brings a seller's Salesforce accounts, opportunities and pipeline into Claude, with 37 pre-built sales skills.",
+      "description": "Plugin that brings a seller's Salesforce accounts, opportunities and pipeline into Claude, with skills for sales, Marketing, Revenue Cloud and B2B Commerce.",
       "launchedAt": "2026-09-15",
-      "sourceUrl": "https://support.claude.com/en/articles/12138966-release-notes",
-      "verifiedAt": "2026-11-28",
-      "sourceTitle": "Claude release notes"
+      "sourceUrl": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "verifiedAt": "2026-12-23",
+      "sourceTitle": "Salesforce in Claude is now generally available"
     },
     {
       "id": "plugin-developer-portal",
@@ -5362,6 +5362,20 @@
   ],
   "timeline": [
     {
+      "id": "t-salesforce-ga",
+      "date": "2026-12-15",
+      "type": "enterprise",
+      "title": "Salesforce in Claude generally available",
+      "summary": "Generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud and B2B Commerce.",
+      "entryIds": [
+        "salesforce-in-claude"
+      ],
+      "updateId": "update-2026-12-15-01",
+      "sourceUrl": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "verifiedAt": "2026-12-23",
+      "sourceTitle": "Salesforce in Claude is now generally available"
+    },
+    {
       "id": "t-plugins-api-ga",
       "date": "2026-12-14",
       "type": "enterprise",
@@ -5374,6 +5388,17 @@
       "sourceUrl": "https://claude.com/changelog/plugins-api-is-generally-available",
       "verifiedAt": "2026-12-15",
       "sourceTitle": "Plugins API is now generally available"
+    },
+    {
+      "id": "t-aws-ai-factories",
+      "date": "2026-12-02",
+      "type": "enterprise",
+      "title": "Claude via AWS AI Factories",
+      "summary": "Enterprises in approved geographies can run Claude in their own data center through Amazon Bedrock inside an AWS AI Factory.",
+      "updateId": "update-2026-12-02-01",
+      "sourceUrl": "https://claude.com/changelog/claude-via-aws-ai-factories",
+      "verifiedAt": "2026-12-23",
+      "sourceTitle": "Claude via AWS AI Factories is now available"
     },
     {
       "id": "t-sonnet-4-5-retired",
