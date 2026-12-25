@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-25",
   "tools": [
     {
       "id": "microsoft-foundry-agent-service",
@@ -784,7 +784,7 @@
       "license": "MIT",
       "githubUrl": "https://github.com/langchain-ai/langgraph",
       "githubStars": 41553,
-      "version": "1.3.6",
+      "version": "1.3.3",
       "docsUrl": "https://langchain-ai.github.io/langgraph/",
       "pricingModel": "freemium",
       "status": "active",
@@ -803,7 +803,7 @@
       "practitionerNote": "Strong option when teams want explicit stateful control over agent flows instead of opaque black-box autonomy.",
       "logoUrl": "/logos/langgraph.svg",
       "logoSourceUrl": "https://github.com/langchain-ai/langgraph",
-      "lastRelease": "2026-12-22",
+      "lastRelease": "2026-12-12",
       "governance": {
         "dataResidency": {
           "status": "yes",
@@ -4728,8 +4728,8 @@
       "license": "Elastic License 2.0",
       "licenseWarning": "Phoenix uses the Elastic License 2.0, which is source-available rather than OSI open source. It forbids offering Phoenix to third parties as a hosted or managed service and forbids circumventing license-key features. Internal self-hosting is allowed.",
       "githubUrl": "https://github.com/Arize-ai/phoenix",
-      "version": "23.3.0",
-      "lastRelease": "2026-12-23",
+      "version": "23.0.0",
+      "lastRelease": "2026-12-11",
       "docsUrl": "https://arize.com/docs/phoenix",
       "websiteUrl": "https://arize.com/pricing/",
       "pricing": "Self-hosted Phoenix is free under the source-available Elastic License 2.0. The commercial Arize AX has Free ($0), Pro ($50/month) and custom Enterprise tiers.",
@@ -5324,8 +5324,8 @@
       "license": "Apache 2.0 (CLI); Proprietary (cloud)",
       "licenseWarning": "Only the Codex CLI in openai/codex is Apache 2.0. Codex Cloud, the ChatGPT app surfaces and the models it calls are proprietary OpenAI services under ChatGPT or API terms.",
       "githubUrl": "https://github.com/openai/codex",
-      "version": "0.180.0",
-      "lastRelease": "2026-12-23",
+      "version": "0.178.0",
+      "lastRelease": "2026-12-15",
       "docsUrl": "https://learn.chatgpt.com/docs",
       "websiteUrl": "https://learn.chatgpt.com/docs/pricing",
       "pricing": "Included in ChatGPT Free, Go ($8/mo), Plus ($20/mo), Pro (from $100/mo), Business ($20/user/mo annual, 2+ users) and Enterprise/Edu (contact sales); or API-key usage at API rates.",
