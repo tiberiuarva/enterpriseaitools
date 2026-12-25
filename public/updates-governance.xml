@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-governance.xml</id>
   <title>enterpriseai.tools weekly updates — governance</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-governance.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-04</id>
+    <title>Google Model Armor raises quota to 3,000 QPM; retires v1 and v2 filters</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-04" />
+    <summary>December 17, 2026: default ExternalProcessor quota raised from 600 to 3,000 queries per minute per project. Filter versions v1 and v2 are retired; v4 becomes the Stable alias on or before January 15, 2027.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="governance, feature, medium" />
+    <source>
+      <id>https://docs.cloud.google.com/release-notes</id>
+      <title>Google Cloud release notes</title>
+      <link href="https://docs.cloud.google.com/release-notes" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-04-02</id>
     <title>NVIDIA NemoClaw 0.1.0 ships CLI bundled with OpenTofu</title>

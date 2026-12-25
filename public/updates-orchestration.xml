@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-orchestration.xml</id>
   <title>enterpriseai.tools weekly updates — orchestration</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-orchestration.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-25-01</id>
+    <title>Dify 1.21.1 patches two CVEs and adds MCP OAuth access control</title>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-25-01" />
+    <summary>Dify 1.21.1, released December 25, 2026, addresses CVE-2026-145808 and CVE-2026-80047 (also tracked as GHSA-x9r9-c232-4q39) by locking the transformers dependency to 5.27.1. The release also adds OAuth 2.0 access control scopes for MCP server integrations: access is scoped to read-only or read-write, limited to the current workspace or all workspaces.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.21.1</id>
+      <title>Dify v1.21.1 release notes</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.21.1" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-04</id>
+    <title>Databricks Lakeflow Connect Oracle CDC connector is generally available</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-04" />
+    <summary>Databricks Lakeflow Connect&apos;s Oracle CDC (change data capture) connector reached general availability on December 22, 2026. It enables real-time ingestion of Oracle Database transaction logs into Delta Lake without custom ETL pipelines.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-12</id>
+    <title>Databricks Lakeflow System Managed tab for pipelines is generally available</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-12" />
+    <summary>The System Managed tab for Databricks Lakeflow pipelines reached general availability on December 18, 2026. It provides a single view of all system-generated and auto-scheduled pipelines in a workspace, with controls to pause, reschedule, or audit each pipeline.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-01</id>
+    <title>Temporal v1.33.0 brings Nexus Standalone Operations to public preview</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-01" />
+    <summary>Temporal v1.33.0, released December 17, 2026, promotes Nexus Standalone Operations to public preview. Nexus Standalone Operations allow callers to invoke Nexus endpoints that execute arbitrary logic outside a Workflow without binding the caller to the callee&apos;s execution lifetime.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/temporalio/temporal/releases/tag/v1.33.0</id>
+      <title>Temporal v1.33.0 release notes</title>
+      <link href="https://github.com/temporalio/temporal/releases/tag/v1.33.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-05</id>
     <title>Dify 1.21.0 adds MCP access for personal agents and A2A agents</title>

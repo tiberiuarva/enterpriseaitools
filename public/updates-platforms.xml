@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-platforms.xml</id>
   <title>enterpriseai.tools weekly updates — platforms</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-platforms.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-10</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 generally available on Amazon Bedrock</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-10" />
+    <summary>Claude Opus 5.6 and Sonnet 5.6 are generally available on Amazon Bedrock as of December 21, 2026, accessible via the bedrock-runtime endpoint through US, GovCloud (US), and Global cross-region inference profiles. Opus 5.6 requires the aws_review data retention mode and is covered by Enterprise Frontier Safeguards; Sonnet 5.6 is covered by the Cyber Verification Program.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html</id>
+      <title>Amazon Bedrock document history</title>
+      <link href="https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-11</id>
+    <title>OpenAI Daybreak Red GPT-6.2 Cyber added to Amazon Bedrock</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-11" />
+    <summary>Amazon Bedrock added support for OpenAI Daybreak Red: GPT-6.2 Cyber on December 21, 2026, a cybersecurity-specialized model built on GPT-6.2 Astra. Access requires Daybreak Red eligibility and U.S. government approval; it supports Private Safety Processing but is not eligible for zero data retention.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html</id>
+      <title>Amazon Bedrock document history</title>
+      <link href="https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-12</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 added to Gemini Enterprise Model Garden</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-12" />
+    <summary>Claude Opus 5.6 (GA) and Claude Sonnet 5.6 were added to Model Garden in the Gemini Enterprise Agent Platform on December 21, 2026, accessible via standard Vertex AI endpoints.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, low" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-16</id>
+    <title>Gemini Enterprise Agent Platform adds CEL governance policies for MCP tool calls in preview</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-16" />
+    <summary>Google added Common Expression Language (CEL) governance policies in preview to the Gemini Enterprise Agent Platform on December 18, 2026. CEL policies check each MCP tool call&apos;s arguments deterministically, so the same arguments always produce the same governance verdict.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, high" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-11-01</id>
     <title>OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock</title>

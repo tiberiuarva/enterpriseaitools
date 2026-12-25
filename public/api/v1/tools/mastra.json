@@ -1,6 +1,6 @@
 {
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-25",
   "schemaVersion": "1.0.0",
   "datasetLicense": "MIT",
   "tool": {
@@ -29,7 +29,7 @@
     ],
     "githubUrl": "https://github.com/mastra-ai/mastra",
     "githubStars": 27994,
-    "version": "1.89.0",
+    "version": "1.91.0",
     "docsUrl": "https://mastra.ai/docs",
     "pricingModel": "free",
     "status": "active",
@@ -50,7 +50,7 @@
     "practitionerNote": "Promising TypeScript-first framework for product teams that want modern developer ergonomics, but enterprise proof points are still earlier than older stacks.",
     "logoSourceUrl": "https://mastra.ai/",
     "logoUrl": "/logos/mastra.png",
-    "lastRelease": "2026-12-09",
+    "lastRelease": "2026-12-18",
     "governance": {
       "dataResidency": {
         "status": "yes",
