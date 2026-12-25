@@ -2,10 +2,66 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-gateways.xml</id>
   <title>enterpriseai.tools weekly updates — gateways</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-gateways.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-09</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 added to Databricks Unity Gateway</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-09" />
+    <summary>Databricks Unity Gateway added Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026, making both models available through the gateway&apos;s unified routing and policy enforcement layer without requiring direct Anthropic API credentials.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, model-addition, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/unity-gateway/</id>
+      <title>Databricks Unity Gateway release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-19-01</id>
+    <title>Google Gemini Helium added to Databricks Unity Gateway</title>
+    <updated>2026-12-19T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-19-01" />
+    <summary>Databricks Unity Gateway added Google Gemini Helium on December 19, 2026, making it available through the gateway&apos;s unified routing layer alongside other Google models.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, model-addition, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/unity-gateway/</id>
+      <title>Databricks Unity Gateway release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-11</id>
+    <title>Databricks Unity Gateway adds suspend and resume controls</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-11" />
+    <summary>December 18, 2026. Metastore admins, service owners, and users with MANAGE privilege can now suspend any MCP, model, or model provider service to block new requests during an incident. The service&apos;s permissions and settings remain unchanged and it can be resumed later.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-03</id>
+    <title>Databricks Unity Gateway adds request-level cost tracking table in beta</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-03" />
+    <summary>Databricks Unity Gateway added a request-level cost tracking Delta table in beta on December 17, 2026. Use system.ai_gateway.cost to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend, by model, user, or agent session.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/unity-gateway/</id>
+      <title>Databricks Unity Gateway release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-07</id>
     <title>LiteLLM 1.113.5 fixes virtual key auth regression from 1.112.0</title>

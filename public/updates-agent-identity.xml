@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agent-identity.xml</id>
   <title>enterpriseai.tools weekly updates — agent-identity</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agent-identity.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-08</id>
+    <title>Auth0 MCP SDKs for securing MCP server connections are in early release</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-08" />
+    <summary>Auth0 published MCP SDKs in early release on December 22, 2026, providing libraries for securing Model Context Protocol server connections with audience-validated Auth0 access tokens, token exchange scoped to downstream APIs, and user identity propagation. SDKs are available for JavaScript (FastMCP) and Python.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, medium" />
+    <source>
+      <id>https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks</id>
+      <title>Secure MCP servers with Auth0 MCP SDKs</title>
+      <link href="https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-14</id>
+    <title>Auth0 CIBA enables human approval gates for AI agent actions</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-14" />
+    <summary>Auth0 published a December 18, 2026 guide showing how to use Client-Initiated Backchannel Authentication (CIBA) to insert human approval gates into AI agent workflows. Agents pause and push an approval request to a human&apos;s device before executing irreversible actions such as deleting a project or placing an order.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, medium" />
+    <source>
+      <id>https://auth0.com/blog/add-human-approval-ai-agents-ciba</id>
+      <title>Add human approval gates to AI agents with CIBA</title>
+      <link href="https://auth0.com/blog/add-human-approval-ai-agents-ciba" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-06</id>
+    <title>Okta for AI Agents adds Configuration Designer for connection visibility</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-06" />
+    <summary>Okta for AI Agents added the Configuration Designer on December 17, 2026, a visual tool that maps every connection an AI agent makes and shows which OAuth scopes and tokens it uses. Administrators can approve, restrict, or revoke agent connections from a single interface.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, medium" />
+    <source>
+      <id>https://www.okta.com/blog/ai/configuration-designer-govern-ai-agent-connections/</id>
+      <title>Configuration Designer: govern AI agent connections</title>
+      <link href="https://www.okta.com/blog/ai/configuration-designer-govern-ai-agent-connections/" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-07-04</id>
     <title>Saviynt launches Agent Identity Authority for verified agent-to-agent delegation</title>

@@ -2,10 +2,108 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-agents.xml</id>
   <title>enterpriseai.tools weekly updates — agents</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-agents.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-24-01</id>
+    <title>OpenAI Agents SDK v0.30.0 adds live run input queue and reasoning deadlines</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-24-01" />
+    <summary>OpenAI Agents SDK v0.30.0, released December 24, 2026, adds RunInputQueue (via RunConfig input_queue) for injecting follow-up messages and corrections into active agent runs. It also adds reasoning.experimental.persistent.deadline (beta) for persistent reasoning on supported Responses agents, requiring openai&gt;=3.67.0.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.30.0</id>
+      <title>OpenAI Agents SDK v0.30.0 release notes</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.30.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-01</id>
+    <title>Pydantic AI v2.84.0 ships Harness 1.0 and Pax 1.0 with breaking changes</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-01" />
+    <summary>Pydantic AI v2.84.0, released December 22, 2026, ships Harness 1.0 (removes all 0.x deprecation shims from pydantic-ai-harness) and Pax 1.0 (removes deprecated Pax plugin APIs). Breaking changes include removal of the PeerConnection/PeerInbox API, renamed DynamicWorkflow.reveal(), and Pax browser plugin removal. Runs recorded with overlapping background calls may fail replay on Temporal or Azure Durable Task.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0</id>
+      <title>Pydantic AI v2.84.0 release notes</title>
+      <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-02</id>
+    <title>Atomic Agents v2.17.0 adds AtomicDecision and bumps Instructor to 1.18</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-02" />
+    <summary>Atomic Agents v2.17.0, released December 22, 2026, introduces AtomicDecision, a new decision-model class that returns a probability for each defined answer via run() and run_with_probabilities(). Bumps the minimum Instructor requirement to 1.18, which enables strict JSON Schema mode on OpenAI.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/Eigenwise/atomic-agents/releases/tag/v2.17.0</id>
+      <title>Atomic Agents v2.17.0 release notes</title>
+      <link href="https://github.com/Eigenwise/atomic-agents/releases/tag/v2.17.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-08</id>
+    <title>GPT-Ada arrives in Microsoft Foundry Agent Service in private preview</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-08" />
+    <summary>Microsoft made GPT-Ada available in private preview in Microsoft Foundry Agent Service on December 21, 2026. The model is accessible via the Foundry model catalog and targets complex reasoning workloads in multi-step agent pipelines.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, model-addition, medium" />
+    <source>
+      <id>https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/</id>
+      <title>GPT-Ada arrives in Microsoft Foundry in private preview</title>
+      <link href="https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-01</id>
+    <title>Mastra 1.91.0 adds desktop automation and knowledge importer APIs</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-01" />
+    <summary>Mastra 1.91.0, released December 18, 2026, introduces a desktop-automation API enabling agents to control GUI applications via accessibility APIs, and a knowledge-importer API for bulk-loading documents into agent memory at workflow startup.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/mastra-ai/mastra/releases/tag/@mastra/core@1.91.0</id>
+      <title>Mastra @mastra/core@1.91.0 release notes</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/@mastra/core@1.91.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-02</id>
+    <title>Microsoft Agent Framework Python 1.29.0 adds token and cost budgets</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-02" />
+    <summary>Microsoft Agent Framework Python 1.29.0, released December 18, 2026, adds per-agent token, cost, and time budgets on the AgentLoopMiddleware class. Developers can use loop signals to direct autonomous runs and signal when they should stop.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0</id>
+      <title>Microsoft Agent Framework Python 1.29.0 release notes</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-04</id>
+    <title>Databricks raises $4B at $236B valuation with $8B revenue run-rate</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-04" />
+    <summary>Databricks announced on December 16, 2026 that it raised $4 billion in strategic funding at a $236 billion valuation. The company has crossed an $8 billion revenue run-rate and delivered more than 70% year-over-year growth during its Q3.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, funding, high" />
+    <source>
+      <id>https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year</id>
+      <title>Databricks surpasses $8 billion revenue run rate, growing 70% year over year</title>
+      <link href="https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-02</id>
     <title>Claude Agent SDK 0.2.194 adds background agent wait and safety check</title>

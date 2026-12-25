@@ -1,6 +1,6 @@
 {
   "source": "https://www.enterpriseai.tools",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-25",
   "schemaVersion": "1.0.0",
   "datasetLicense": "MIT",
   "tool": {
@@ -18,7 +18,7 @@
     "license": "MIT",
     "githubUrl": "https://github.com/Eigenwise/atomic-agents",
     "githubStars": 6238,
-    "version": "2.16.2",
+    "version": "2.17.0",
     "docsUrl": "https://eigenwise.github.io/atomic-agents/",
     "pricingModel": "free",
     "status": "active",
@@ -81,6 +81,6 @@
       },
       "reviewedAt": "2026-05-26"
     },
-    "lastRelease": "2026-11-17"
+    "lastRelease": "2026-12-22"
   }
 }

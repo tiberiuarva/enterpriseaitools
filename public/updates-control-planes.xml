@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates-control-planes.xml</id>
   <title>enterpriseai.tools weekly updates — control-planes</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates-control-planes.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-03</id>
+    <title>Paperclip v2026.1221.0 adds execution guardrails and security hardening</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-03" />
+    <summary>Paperclip v2026.1221.0, released December 22, 2026, adds attempted-run caps (rolling 24h, 72h, and 7d windows) and an Emergency STOP that cancels all queued and running work and terminates active sandboxes. Adds an AI billing policy allowing companies to restrict connections to subscription-only plans.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, medium" />
+    <source>
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0</id>
+      <title>Paperclip v2026.1221.0 release notes</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-14-12</id>
     <title>Paperclip 2026.1214.0 speeds up board views and paginates task lists</title>

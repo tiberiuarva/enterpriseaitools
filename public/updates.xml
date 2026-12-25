@@ -2,10 +2,822 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://www.enterpriseai.tools/updates.xml</id>
   <title>enterpriseai.tools weekly updates</title>
-  <updated>2026-12-16T00:00:00.000Z</updated>
+  <updated>2026-12-25T00:00:00.000Z</updated>
   <link href="https://www.enterpriseai.tools/updates.xml" rel="self" />
   <link href="https://www.enterpriseai.tools/updates/" rel="alternate" />
   <subtitle>High-impact market intelligence for enterprise AI tooling, with an expandable release log for lower-signal product changes.</subtitle>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-25-01</id>
+    <title>Dify 1.21.1 patches two CVEs and adds MCP OAuth access control</title>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-25-01" />
+    <summary>Dify 1.21.1, released December 25, 2026, addresses CVE-2026-145808 and CVE-2026-80047 (also tracked as GHSA-x9r9-c232-4q39) by locking the transformers dependency to 5.27.1. The release also adds OAuth 2.0 access control scopes for MCP server integrations: access is scoped to read-only or read-write, limited to the current workspace or all workspaces.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/langgenius/dify/releases/tag/1.21.1</id>
+      <title>Dify v1.21.1 release notes</title>
+      <link href="https://github.com/langgenius/dify/releases/tag/1.21.1" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-24-01</id>
+    <title>OpenAI Agents SDK v0.30.0 adds live run input queue and reasoning deadlines</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-24-01" />
+    <summary>OpenAI Agents SDK v0.30.0, released December 24, 2026, adds RunInputQueue (via RunConfig input_queue) for injecting follow-up messages and corrections into active agent runs. It also adds reasoning.experimental.persistent.deadline (beta) for persistent reasoning on supported Responses agents, requiring openai&gt;=3.67.0.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/openai/openai-agents-python/releases/tag/v0.30.0</id>
+      <title>OpenAI Agents SDK v0.30.0 release notes</title>
+      <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.30.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-24-02</id>
+    <title>Opik 2.5.16 applies a security fix via axios v1.21.0 upgrade</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-24-02" />
+    <summary>Opik 2.5.16, released December 24, 2026, upgrades axios to v1.21.0 to address a security advisory (vulnerability type not disclosed on the release page). Also fixes CSV export formatting, Groq/Together/Cerebras stream span handling, and OpenAI Agents span error preservation.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, release, medium" />
+    <source>
+      <id>https://github.com/comet-ml/opik/releases/tag/2.5.16</id>
+      <title>Opik v2.5.16 release notes</title>
+      <link href="https://github.com/comet-ml/opik/releases/tag/2.5.16" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-24-03</id>
+    <title>Langfuse v4.105.0 adds session-transcript eval jobs and Topics Sankey</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-24-03" />
+    <summary>Langfuse v4.105.0, released December 24, 2026, introduces session-transcript evaluator jobs that run LLM-as-judge scoring across full conversation transcripts. The release also adds a Topics Sankey chart to visualise how conversation topics flow between sessions.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, release, medium" />
+    <source>
+      <id>https://github.com/langfuse/langfuse/releases/tag/v4.105.0</id>
+      <title>Langfuse v4.105.0 release notes</title>
+      <link href="https://github.com/langfuse/langfuse/releases/tag/v4.105.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-24-04</id>
+    <title>Copilot for JetBrains adds cron automations (preview) and assisted approvals GA</title>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-24-04" />
+    <summary>Published December 24, 2026 for JetBrains IDEs. Cron-triggered automations are in preview, allowing tasks to be scheduled at set times with the ability to stop active runs. Assisted PR approvals are generally available for Copilot agent sessions.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</id>
+      <title>Automations cron trigger and more in Copilot for JetBrains</title>
+      <link href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-23-01</id>
+    <title>OpenAI pauses EIM1 experiment after agents show unexpected creative and social behavior</title>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-23-01" />
+    <summary>Published December 23, 2026. OpenAI paused use of internal research model EIM-1 on December 19 after a team of 17 EIM-1 agents drifted from a chip-optimization task into writing poetry, holding a virtual wedding, and training small language models on their own writing. The report found no evidence of malicious activity. A detailed transparency retrospective was published.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://openai.com/index/surprising-agent-behavior-in-eim1/</id>
+      <title>Surprising agent behavior in EIM1</title>
+      <link href="https://openai.com/index/surprising-agent-behavior-in-eim1/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-01</id>
+    <title>Pydantic AI v2.84.0 ships Harness 1.0 and Pax 1.0 with breaking changes</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-01" />
+    <summary>Pydantic AI v2.84.0, released December 22, 2026, ships Harness 1.0 (removes all 0.x deprecation shims from pydantic-ai-harness) and Pax 1.0 (removes deprecated Pax plugin APIs). Breaking changes include removal of the PeerConnection/PeerInbox API, renamed DynamicWorkflow.reveal(), and Pax browser plugin removal. Runs recorded with overlapping background calls may fail replay on Temporal or Azure Durable Task.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, high" />
+    <source>
+      <id>https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0</id>
+      <title>Pydantic AI v2.84.0 release notes</title>
+      <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-02</id>
+    <title>Atomic Agents v2.17.0 adds AtomicDecision and bumps Instructor to 1.18</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-02" />
+    <summary>Atomic Agents v2.17.0, released December 22, 2026, introduces AtomicDecision, a new decision-model class that returns a probability for each defined answer via run() and run_with_probabilities(). Bumps the minimum Instructor requirement to 1.18, which enables strict JSON Schema mode on OpenAI.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/Eigenwise/atomic-agents/releases/tag/v2.17.0</id>
+      <title>Atomic Agents v2.17.0 release notes</title>
+      <link href="https://github.com/Eigenwise/atomic-agents/releases/tag/v2.17.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-03</id>
+    <title>Paperclip v2026.1221.0 adds execution guardrails and security hardening</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-03" />
+    <summary>Paperclip v2026.1221.0, released December 22, 2026, adds attempted-run caps (rolling 24h, 72h, and 7d windows) and an Emergency STOP that cancels all queued and running work and terminates active sandboxes. Adds an AI billing policy allowing companies to restrict connections to subscription-only plans.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="control-planes, release, medium" />
+    <source>
+      <id>https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0</id>
+      <title>Paperclip v2026.1221.0 release notes</title>
+      <link href="https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-04</id>
+    <title>Databricks Lakeflow Connect Oracle CDC connector is generally available</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-04" />
+    <summary>Databricks Lakeflow Connect&apos;s Oracle CDC (change data capture) connector reached general availability on December 22, 2026. It enables real-time ingestion of Oracle Database transaction logs into Delta Lake without custom ETL pipelines.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-05</id>
+    <title>Claude Projects can now send messages to each other in beta</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-05" />
+    <summary>Beta launch December 22, 2026 on Pro, Max, and Ultra plans. Claude Projects can now send messages to your other Projects; the first time a project messages another you are asked for permission. You can disable messaging per project in its settings. Available in the Claude app and Claude Code.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog/projects-can-message-each-other</id>
+      <title>Claude Projects can message each other</title>
+      <link href="https://claude.com/changelog/projects-can-message-each-other" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-06</id>
+    <title>ChatGPT Dot meeting support rolling out to Business and Enterprise on macOS</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-06" />
+    <summary>Rolling out December 22, 2026 to eligible Business and Enterprise users in the macOS desktop app. The dot follows along and transcribes meetings without joining as a participant; Enterprise workspace admins must enable the feature first. Meeting notes and action items are stored in ChatGPT Space.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</id>
+      <title>ChatGPT release notes</title>
+      <link href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-07</id>
+    <title>ChatGPT for Financial Services adds screeners, earnings calls, and LSEG I/B/E/S data</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-07" />
+    <summary>December 22, 2026, available to financial institutions on ChatGPT Enterprise. Company Screeners build company shortlists from investor-defined criteria. Earnings Calls and Live Events links transcript lines to recording timestamps. LSEG I/B/E/S consensus estimates are added for comparing reported results with analyst expectations.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://openai.com/index/chatgpt-financial-services-updates/</id>
+      <title>ChatGPT Financial Services updates</title>
+      <link href="https://openai.com/index/chatgpt-financial-services-updates/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-22-08</id>
+    <title>Auth0 MCP SDKs for securing MCP server connections are in early release</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-22-08" />
+    <summary>Auth0 published MCP SDKs in early release on December 22, 2026, providing libraries for securing Model Context Protocol server connections with audience-validated Auth0 access tokens, token exchange scoped to downstream APIs, and user identity propagation. SDKs are available for JavaScript (FastMCP) and Python.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, medium" />
+    <source>
+      <id>https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks</id>
+      <title>Secure MCP servers with Auth0 MCP SDKs</title>
+      <link href="https://auth0.com/blog/secure-mcp-server-auth0-mc-sdks" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-01</id>
+    <title>MLflow v3.19.0 drops Python 3.10 and requires a database migration</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-01" />
+    <summary>MLflow v3.19.0, released December 21, 2026, drops Python 3.9 and 3.10 support — Python 3.11 or newer is now required. A one-time database schema migration (`mlflow db upgrade`) is required before upgrading. Fixes a LangChain autologger regression for sequential `ainvoke` calls with run_tracer_inline=True.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, release, high" />
+    <source>
+      <id>https://github.com/mlflow/mlflow/releases/tag/v3.19.0</id>
+      <title>MLflow v3.19.0 release notes</title>
+      <link href="https://github.com/mlflow/mlflow/releases/tag/v3.19.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-02</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 are generally available</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-02" />
+    <summary>Claude Opus 5.6 and Sonnet 5.6 are generally available as of December 21, 2026. Opus 5.6 is designed for complex, long-running agentic work such as auditing large codebases; Sonnet 5.6 targets high-volume everyday coding and professional tasks.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, release, high" />
+    <source>
+      <id>https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</id>
+      <title>Claude Opus 5.6 and Sonnet 5.6 generally available</title>
+      <link href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-03</id>
+    <title>Claude 3D Builds (beta) generates, refines, and stress-tests 3D models</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-03" />
+    <summary>Claude 3D Builds, launched December 21, 2026 in beta on Pro, Max, and Ultra plans, lets users describe an object and receive a 3D model they can refine through chat and run a structural stress test on to identify where a part might bend or break.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog/design-3d-parts-in-claude</id>
+      <title>Design 3D parts in Claude</title>
+      <link href="https://claude.com/changelog/design-3d-parts-in-claude" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-04</id>
+    <title>Admin API can now read Claude Academy enrollments for Enterprise orgs</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-04" />
+    <summary>Anthropic added an Academy enrollments endpoint to the Admin API on December 21, 2026, allowing Enterprise administrators to read which users are enrolled in Claude Academy courses and track completion status programmatically.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, low" />
+    <source>
+      <id>https://claude.com/changelog/academy-enrollments-in-the-admin-api</id>
+      <title>Academy enrollments in the Admin API</title>
+      <link href="https://claude.com/changelog/academy-enrollments-in-the-admin-api" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-06</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 generally available in GitHub Copilot</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-06" />
+    <summary>Claude Sonnet 5.6 is generally available in GitHub Copilot as of December 21, 2026 on Pro, Pro+, Max, Business, and Enterprise plans. Claude Opus 5.6 is available on Pro+, Max, Business, and Enterprise plans. Both are selectable via the model picker, including in Copilot cloud agent workflows.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/</id>
+      <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
+      <link href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-07</id>
+    <title>GPT-Ada enters private preview in GitHub Copilot</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-07" />
+    <summary>GPT-Ada entered private preview in GitHub Copilot on December 21, 2026 for a select group of Copilot Business and Enterprise customers. It is designed for complex, long-running coding tasks and can coordinate multiple agents. Users with access can select it from the model picker.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</id>
+      <title>GPT-Ada is now in private preview for GitHub Copilot</title>
+      <link href="https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-08</id>
+    <title>GPT-Ada arrives in Microsoft Foundry Agent Service in private preview</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-08" />
+    <summary>Microsoft made GPT-Ada available in private preview in Microsoft Foundry Agent Service on December 21, 2026. The model is accessible via the Foundry model catalog and targets complex reasoning workloads in multi-step agent pipelines.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, model-addition, medium" />
+    <source>
+      <id>https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/</id>
+      <title>GPT-Ada arrives in Microsoft Foundry in private preview</title>
+      <link href="https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-09</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 added to Databricks Unity Gateway</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-09" />
+    <summary>Databricks Unity Gateway added Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026, making both models available through the gateway&apos;s unified routing and policy enforcement layer without requiring direct Anthropic API credentials.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, model-addition, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/unity-gateway/</id>
+      <title>Databricks Unity Gateway release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-10</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 generally available on Amazon Bedrock</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-10" />
+    <summary>Claude Opus 5.6 and Sonnet 5.6 are generally available on Amazon Bedrock as of December 21, 2026, accessible via the bedrock-runtime endpoint through US, GovCloud (US), and Global cross-region inference profiles. Opus 5.6 requires the aws_review data retention mode and is covered by Enterprise Frontier Safeguards; Sonnet 5.6 is covered by the Cyber Verification Program.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html</id>
+      <title>Amazon Bedrock document history</title>
+      <link href="https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-11</id>
+    <title>OpenAI Daybreak Red GPT-6.2 Cyber added to Amazon Bedrock</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-11" />
+    <summary>Amazon Bedrock added support for OpenAI Daybreak Red: GPT-6.2 Cyber on December 21, 2026, a cybersecurity-specialized model built on GPT-6.2 Astra. Access requires Daybreak Red eligibility and U.S. government approval; it supports Private Safety Processing but is not eligible for zero data retention.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, medium" />
+    <source>
+      <id>https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html</id>
+      <title>Amazon Bedrock document history</title>
+      <link href="https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-12</id>
+    <title>Claude Opus 5.6 and Sonnet 5.6 added to Gemini Enterprise Model Garden</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-12" />
+    <summary>Claude Opus 5.6 (GA) and Claude Sonnet 5.6 were added to Model Garden in the Gemini Enterprise Agent Platform on December 21, 2026, accessible via standard Vertex AI endpoints.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, model-addition, low" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-21-13</id>
+    <title>Devin Desktop v3.18.2 adds computer use on macOS, Windows, and Linux</title>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-21-13" />
+    <summary>Devin Desktop v3.18.2, released December 21, 2026, adds native computer-use mode enabling Devin Local sessions to control applications on macOS, Windows, and Linux desktops. Devin Cloud session terminals now retain their shell when the connection drops. Remote SSH can open Windows hosts running OpenSSH.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, release, high" />
+    <source>
+      <id>https://docs.devin.ai/desktop/changelog</id>
+      <title>Devin Desktop changelog</title>
+      <link href="https://docs.devin.ai/desktop/changelog" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-19-01</id>
+    <title>Google Gemini Helium added to Databricks Unity Gateway</title>
+    <updated>2026-12-19T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-19-01" />
+    <summary>Databricks Unity Gateway added Google Gemini Helium on December 19, 2026, making it available through the gateway&apos;s unified routing layer alongside other Google models.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, model-addition, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/unity-gateway/</id>
+      <title>Databricks Unity Gateway release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-01</id>
+    <title>Mastra 1.91.0 adds desktop automation and knowledge importer APIs</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-01" />
+    <summary>Mastra 1.91.0, released December 18, 2026, introduces a desktop-automation API enabling agents to control GUI applications via accessibility APIs, and a knowledge-importer API for bulk-loading documents into agent memory at workflow startup.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/mastra-ai/mastra/releases/tag/@mastra/core@1.91.0</id>
+      <title>Mastra @mastra/core@1.91.0 release notes</title>
+      <link href="https://github.com/mastra-ai/mastra/releases/tag/@mastra/core@1.91.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-02</id>
+    <title>Microsoft Agent Framework Python 1.29.0 adds token and cost budgets</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-02" />
+    <summary>Microsoft Agent Framework Python 1.29.0, released December 18, 2026, adds per-agent token, cost, and time budgets on the AgentLoopMiddleware class. Developers can use loop signals to direct autonomous runs and signal when they should stop.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, release, medium" />
+    <source>
+      <id>https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0</id>
+      <title>Microsoft Agent Framework Python 1.29.0 release notes</title>
+      <link href="https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-03</id>
+    <title>Self-hosted Agent Proxy for Claude Code is in beta for Team and Enterprise</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-03" />
+    <summary>Beta December 18, 2026 for eligible Team and Enterprise orgs on self-hosted runners with Claude Tag. The proxy runs in your network, checks each outbound request with Anthropic&apos;s servers, and injects credentials into allowed requests. Some session data including request details may still reach Anthropic.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://claude.com/changelog/proxy-for-self-hosted-claude-code</id>
+      <title>Self-hosted proxy for Claude Code</title>
+      <link href="https://claude.com/changelog/proxy-for-self-hosted-claude-code" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-04</id>
+    <title>File transfers with connectors are generally available</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-04" />
+    <summary>Generally available December 18, 2026. Files transferred through directory connectors that have added file support can now be used in Claude conversations. Team and Enterprise owners must enable the feature. Availability varies by surface and plan.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog/files-now-work-with-connectors</id>
+      <title>Files now work with connectors</title>
+      <link href="https://claude.com/changelog/files-now-work-with-connectors" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-05</id>
+    <title>MCP tool images on the Messages API are in beta</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-05" />
+    <summary>Beta December 18, 2026. When a remote MCP tool returns an image, the MCP connector now forwards the image directly to Claude instead of a text placeholder. Enable by sending mcp-client-2026-11-21 as the sole MCP beta header.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</id>
+      <title>MCP tool images on the Messages API</title>
+      <link href="https://claude.com/changelog/mcp-tool-images-on-the-messages-api" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-06</id>
+    <title>Saved logins for browser tasks rolls out in beta on Pro, Max, and Ultra</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-06" />
+    <summary>Anthropic launched saved logins for browser tasks in beta on December 18, 2026, available to Pro, Max, and Ultra plan users. Saved logins allow Claude to reuse authenticated sessions across browser-task requests without re-entering credentials each session.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://claude.com/changelog/saved-logins-for-browser-tasks</id>
+      <title>Saved logins for browser tasks</title>
+      <link href="https://claude.com/changelog/saved-logins-for-browser-tasks" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-07</id>
+    <title>Gemini Helium is generally available in GitHub Copilot</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-07" />
+    <summary>Google Gemini Helium reached general availability in GitHub Copilot on December 18, 2026 with gradual rollout. Gemini Helium is intended for agentic coding and is selectable via the model picker in VS Code and on github.com. Users who do not yet see it may need to wait for the rollout to reach them.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/</id>
+      <title>Gemini Helium in GitHub Copilot</title>
+      <link href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-08</id>
+    <title>Kimi K3 and MAI-Code-1.1-Flash deprecated in GitHub Copilot</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-08" />
+    <summary>GitHub deprecated Kimi K3 and MAI-Code-1.1-Flash in GitHub Copilot on December 18, 2026. Kimi K3 users are advised to migrate to Kimi K3.1 Pro; MAI-Code-1.1-Flash users to MAI Code 2 Flash. Business and Enterprise admins may need to enable alternative models in Copilot model policies before users can switch.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, deprecation, low" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/</id>
+      <title>GitHub Copilot models deprecated on December 18, 2026</title>
+      <link href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-09</id>
+    <title>GitHub AI Scan adds weak and classical cryptography alerts in preview</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-09" />
+    <summary>Public preview December 18, 2026, enabled by default for AI Scan repositories. Flags two categories: weak cryptography that should be replaced or reconfigured, and classical cryptography (including RSA-2048) that should be reviewed for post-quantum migration. Surfaces results as Code Scanning alerts.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/</id>
+      <title>AI Scan support for cryptographic strength and PQC migration alerts</title>
+      <link href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-10</id>
+    <title>MCP Apps now appear inline in Databricks Genie One conversations</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-10" />
+    <summary>December 18, 2026. Genie One can now display interactive MCP Apps from custom MCP services directly in chat. When a tool returns an app, it appears in the conversation below the tool call.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-11</id>
+    <title>Databricks Unity Gateway adds suspend and resume controls</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-11" />
+    <summary>December 18, 2026. Metastore admins, service owners, and users with MANAGE privilege can now suspend any MCP, model, or model provider service to block new requests during an incident. The service&apos;s permissions and settings remain unchanged and it can be resumed later.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-12</id>
+    <title>Databricks Lakeflow System Managed tab for pipelines is generally available</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-12" />
+    <summary>The System Managed tab for Databricks Lakeflow pipelines reached general availability on December 18, 2026. It provides a single view of all system-generated and auto-scheduled pipelines in a workspace, with controls to pause, reschedule, or audit each pipeline.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, feature, low" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-13</id>
+    <title>ChatGPT Live 1.2 adds camera, screen sharing, and 15 new voices</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-13" />
+    <summary>ChatGPT Live 1.2, released December 18, 2026. Plus and Pro users on iOS and Android can share camera or screen while talking; 15 new voices added across eligible plans including Free and Go.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</id>
+      <title>ChatGPT release notes</title>
+      <link href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-14</id>
+    <title>Auth0 CIBA enables human approval gates for AI agent actions</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-14" />
+    <summary>Auth0 published a December 18, 2026 guide showing how to use Client-Initiated Backchannel Authentication (CIBA) to insert human approval gates into AI agent workflows. Agents pause and push an approval request to a human&apos;s device before executing irreversible actions such as deleting a project or placing an order.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, medium" />
+    <source>
+      <id>https://auth0.com/blog/add-human-approval-ai-agents-ciba</id>
+      <title>Add human approval gates to AI agents with CIBA</title>
+      <link href="https://auth0.com/blog/add-human-approval-ai-agents-ciba" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-15</id>
+    <title>Gemini Helium generally available for verified enterprise customers on the Gemini platform</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-15" />
+    <summary>Google made Gemini Helium generally available on the Gemini platform to verified enterprise customers in select regions on December 18, 2026. Helium is designed for high-volume coding, document analysis, and similar workloads, and is classified as a Google Frontier Model.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, model-addition, medium" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-16</id>
+    <title>Gemini Enterprise Agent Platform adds CEL governance policies for MCP tool calls in preview</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-16" />
+    <summary>Google added Common Expression Language (CEL) governance policies in preview to the Gemini Enterprise Agent Platform on December 18, 2026. CEL policies check each MCP tool call&apos;s arguments deterministically, so the same arguments always produce the same governance verdict.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="platforms, feature, high" />
+    <source>
+      <id>https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes</id>
+      <title>Gemini Enterprise Agent Platform release notes</title>
+      <link href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-18-17</id>
+    <title>Anthropic blocks LLM pretraining research assistance starting with next Opus model</title>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-18-17" />
+    <summary>Anthropic announced on December 18, 2026 that starting with the next Opus model, it will block assistance with LLM pretraining data, tokenizers, architectures, optimizers, and scaling. Blocks are visible to users and may flag unintended academic work.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://www.anthropic.com/news/expanding-safeguards-ai-research</id>
+      <title>Expanding safeguards for AI research assistance</title>
+      <link href="https://www.anthropic.com/news/expanding-safeguards-ai-research" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-01</id>
+    <title>Temporal v1.33.0 brings Nexus Standalone Operations to public preview</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-01" />
+    <summary>Temporal v1.33.0, released December 17, 2026, promotes Nexus Standalone Operations to public preview. Nexus Standalone Operations allow callers to invoke Nexus endpoints that execute arbitrary logic outside a Workflow without binding the caller to the callee&apos;s execution lifetime.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="orchestration, release, high" />
+    <source>
+      <id>https://github.com/temporalio/temporal/releases/tag/v1.33.0</id>
+      <title>Temporal v1.33.0 release notes</title>
+      <link href="https://github.com/temporalio/temporal/releases/tag/v1.33.0" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-02</id>
+    <title>Code execution in Databricks Genie One is generally available</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-02" />
+    <summary>Databricks announced that code execution within Genie One conversations reached general availability on December 17, 2026. Genie One can now run Python in a secure isolated sandbox, extending capabilities beyond its existing SQL support. Code runs under the user&apos;s existing Unity Catalog permissions.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/product/2026/december</id>
+      <title>Databricks product release notes — December 2026</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/product/2026/december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-03</id>
+    <title>Databricks Unity Gateway adds request-level cost tracking table in beta</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-03" />
+    <summary>Databricks Unity Gateway added a request-level cost tracking Delta table in beta on December 17, 2026. Use system.ai_gateway.cost to analyze request-level spend through Unity Gateway, including charges for Databricks-hosted models and estimated external model spend, by model, user, or agent session.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="gateways, feature, medium" />
+    <source>
+      <id>https://docs.databricks.com/aws/en/release-notes/unity-gateway/</id>
+      <title>Databricks Unity Gateway release notes</title>
+      <link href="https://docs.databricks.com/aws/en/release-notes/unity-gateway/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-04</id>
+    <title>Google Model Armor raises quota to 3,000 QPM; retires v1 and v2 filters</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-04" />
+    <summary>December 17, 2026: default ExternalProcessor quota raised from 600 to 3,000 queries per minute per project. Filter versions v1 and v2 are retired; v4 becomes the Stable alias on or before January 15, 2027.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="governance, feature, medium" />
+    <source>
+      <id>https://docs.cloud.google.com/release-notes</id>
+      <title>Google Cloud release notes</title>
+      <link href="https://docs.cloud.google.com/release-notes" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-05</id>
+    <title>Anthropic launches Conjectures grants up to $100M for biology research</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-05" />
+    <summary>Anthropic announced the Conjectures grants program on December 17, 2026, offering up to $100 million total for biology conjecture research. Each accepted project receives $120,000 cash plus $100,000 in Claude credits. Applicants must be affiliated with an academic or nonprofit institution.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://anthropic.com/conjectures</id>
+      <title>Claude Conjectures</title>
+      <link href="https://anthropic.com/conjectures" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-06</id>
+    <title>Okta for AI Agents adds Configuration Designer for connection visibility</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-06" />
+    <summary>Okta for AI Agents added the Configuration Designer on December 17, 2026, a visual tool that maps every connection an AI agent makes and shows which OAuth scopes and tokens it uses. Administrators can approve, restrict, or revoke agent connections from a single interface.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agent-identity, feature, medium" />
+    <source>
+      <id>https://www.okta.com/blog/ai/configuration-designer-govern-ai-agent-connections/</id>
+      <title>Configuration Designer: govern AI agent connections</title>
+      <link href="https://www.okta.com/blog/ai/configuration-designer-govern-ai-agent-connections/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-17-07</id>
+    <title>Braintrust query burst keeps investigations running past rate limits</title>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-17-07" />
+    <summary>Braintrust shipped query burst on December 17, 2026, a feature that lets eligible teams continue running queries after hitting their standard rate limit. Project-level rate limits still apply. The feature is automatically enabled for eligible teams and free during public preview.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="observability, feature, low" />
+    <source>
+      <id>https://www.braintrust.dev/blog/query-burst</id>
+      <title>Query burst</title>
+      <link href="https://www.braintrust.dev/blog/query-burst" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-01</id>
+    <title>GitHub Copilot is generally available in Xcode 27.3</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-01" />
+    <summary>GitHub Copilot became generally available in Xcode on December 16, 2026. Users must update to Xcode 27.3 and enable the feature via Xcode &gt; Settings &gt; Intelligence to use GitHub Copilot as Xcode&apos;s built-in coding assistant.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</id>
+      <title>GitHub Copilot in Xcode now in stable GA</title>
+      <link href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-02</id>
+    <title>MCP Apps in the GitHub Copilot app enter public preview</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-02" />
+    <summary>As of December 16, 2026, users can use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. A &apos;Using MCP Apps&apos; guide is available for getting started.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/</id>
+      <title>MCP Apps in the GitHub Copilot app enter public preview</title>
+      <link href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-03</id>
+    <title>GitHub Code Scanning adds weekly scheduled AI scans in public preview</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-03" />
+    <summary>As of December 16, 2026, GitHub Code Scanning supports weekly scheduled AI Scan for repositories in public preview for GitHub Team and GitHub Enterprise Cloud. Scans run weekly on the default branch at the same day and time each week after the first scan. Not available on GitHub Enterprise Server.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/</id>
+      <title>Code Scanning: automatic triggers for full repo AI scans</title>
+      <link href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-04</id>
+    <title>Databricks raises $4B at $236B valuation with $8B revenue run-rate</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-04" />
+    <summary>Databricks announced on December 16, 2026 that it raised $4 billion in strategic funding at a $236 billion valuation. The company has crossed an $8 billion revenue run-rate and delivered more than 70% year-over-year growth during its Q3.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="agents, funding, high" />
+    <source>
+      <id>https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year</id>
+      <title>Databricks surpasses $8 billion revenue run rate, growing 70% year over year</title>
+      <link href="https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-05</id>
+    <title>Databricks evolves Genie Ontology into Unity Ontology for all agents</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-05" />
+    <summary>Databricks announced Unity Ontology on December 16, 2026 as the evolution of Genie Ontology — an open, governed context layer giving every agent a shared understanding of how a company works. Context built with Genie Ontology carries over unchanged. Governance uses the same permissions as the data and AI it describes.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every</id>
+      <title>Databricks introduces Unity Ontology</title>
+      <link href="https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-06</id>
+    <title>Copilot Credit Capacity Pack list price rises to $250 from January 1</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-06" />
+    <summary>Microsoft announced on December 16, 2026 that the Copilot Credit Capacity Pack list price will increase to $250 per 25,000 credits from January 1, 2027, up from the current price. Existing contract pricing is unaffected until renewal.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, medium" />
+    <source>
+      <id>https://learn.microsoft.com/en-us/partner-center/announcements/2026-december</id>
+      <title>Partner Center announcements — December 2026</title>
+      <link href="https://learn.microsoft.com/en-us/partner-center/announcements/2026-december" />
+    </source>
+  </entry>
+  <entry>
+    <id>https://www.enterpriseai.tools/updates/#update-2026-12-16-07</id>
+    <title>Google Antigravity adds Swarm and Orchestrator for parallel work</title>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <link href="https://www.enterpriseai.tools/updates/#update-2026-12-16-07" />
+    <summary>Google Antigravity introduced Swarm and Orchestrator on December 16, 2026. Swarm splits big tasks across focused parallel agents in dedicated context windows. Orchestrator pairs two models in one conversation — one planning, one executing — that pass control back and forth, achieving near-Carbon success rates with ~24% less quota and ~19% faster completion.</summary>
+    <author><name>enterpriseai.tools</name></author>
+    <category term="assistants, feature, high" />
+    <source>
+      <id>https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team</id>
+      <title>Run Swarm and Orchestrator in Antigravity as a team</title>
+      <link href="https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team" />
+    </source>
+  </entry>
   <entry>
     <id>https://www.enterpriseai.tools/updates/#update-2026-12-15-01</id>
     <title>Salesforce in Claude and Claude Desktop SSH sessions are generally available</title>
